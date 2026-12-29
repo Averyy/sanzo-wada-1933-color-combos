@@ -1,0 +1,130 @@
+---
+import Page from "../../layouts/Page.astro";
+import { TOTAL, colors } from "../../lib/book";
+import { families } from "../../lib/families";
+import { trail } from "../../lib/schema";
+import { typeset } from "../../lib/typeset";
+import "../../styles/plain.css";
+---
+
+<Page
+  title="Sanzo Wada's colors, with hex values and Japanese names"
+  description={`The ${TOTAL.colors} named colors of Haishoku Sōkan (1933-35), the book behind A Dictionary of Color Combinations, with hex values measured from the original paper and what each Japanese name says.`}
+  path="/colors"
+  about={[trail(["Colors", "/colors"]), { "@type": "DefinedTermSet", name: "The colors of Haishoku Sōkan" }]}
+>
+  <div class="head">
+    <h1>Colors</h1>
+  </div>
+  <nav class="bar" aria-label="Go to a color">
+    <ul>{families.map(({ id, name, fill }) => <li><a href={`#${id}`} title={name} aria-label={name} style={`--fill:${fill}`}></a></li>)}</ul>
+  </nav>
+  {families.map(f => (
+    <section class="block" id={f.id}>
+      <h2>{f.name}</h2>
+      <ul class="chips">
+        {colors.filter(c => c.family === f.id).map(c => (
+          <li><a href={`/colors/${c.id}`}><i class="chip" style={`--color:${c.hex}`}></i><b>{typeset(c.english)}</b><span class="line"><span lang="ja">{c.japanese}</span> <span>{c.hex}</span></span></a></li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</Page>
+
+<script>
+  import "../../scripts/sections";
+</script>
+
+<style>
+  .bar {
+    position: sticky;
+    z-index: 2;
+    top: 0;
+    margin-top: 10px;
+    padding: 11px var(--margin);
+    border-block: 1px solid var(--frame);
+    background: var(--paper) url("../../art/table-paper.webp") 0 0 / 800px 800px;
+  }
+
+  .bar ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    max-width: 440px;
+    margin: 0 auto;
+  }
+
+  .bar li {
+    flex: 0 0 calc((100% - 72px) / 7);
+  }
+
+  .bar a {
+    display: block;
+    height: 26px;
+    background: var(--fill);
+    box-shadow: inset 0 0 0 1px rgb(82 45 20 / 0.28);
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    transition: outline-color 0.12s;
+  }
+
+  .bar a[aria-current] {
+    outline-color: var(--ink);
+  }
+
+  .bar a:focus-visible {
+    outline-color: var(--blue);
+  }
+
+  section {
+    padding-top: 22px;
+    scroll-margin-top: 110px;
+  }
+
+  section > h2 {
+    margin-bottom: 13px;
+  }
+
+  @media (min-width: 656px) {
+    .bar {
+      margin-top: 24px;
+    }
+
+    .bar ul {
+      flex-wrap: nowrap;
+      gap: clamp(12px, 1.6vw, 28px);
+      max-width: 1240px;
+    }
+
+    .bar li {
+      flex: 1;
+    }
+
+    section {
+      scroll-margin-top: 60px;
+    }
+  }
+
+  @media (min-width: 1000px) {
+    .bar ul {
+      max-width: calc(1240 * var(--u));
+    }
+
+    .bar a {
+      height: 34px;
+    }
+  }
+
+  @media (hover: hover) {
+    .bar a:not([aria-current], :focus-visible):hover {
+      outline-color: var(--frame);
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    :global(html) {
+      scroll-behavior: smooth;
+    }
+  }
+</style>

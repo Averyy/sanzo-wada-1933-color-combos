@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Haishoku Sōkan, measured</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23252a44'/%3E%3Crect x='5' y='9' width='11' height='14' fill='%23c8a95a'/%3E%3Crect x='16' y='9' width='11' height='14' fill='%23bd5128'/%3E%3C/svg%3E">
+<style>
+@font-face { font-family: "Shippori Mincho"; src: url("names.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+:root {
+  color-scheme: light;
+  --board: #bbbbbb;
+  --sheet: #cbcbcb;
+  --ink: #1c1a19;
+  --quiet: #45413f;
+  --print: #6b3a28;
+  --cloth: #252a44;
+  --gold: #c8a95a;
+  --names: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
+  --plain: -apple-system, "Hiragino Sans", "Noto Sans", "Noto Sans JP", system-ui, sans-serif;
+  --unit: 0.152px;
+  --spine: 88px;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+body { margin: 0; background: var(--board); color: var(--ink); font: 15px/1.45 var(--plain); font-variant-numeric: tabular-nums; -webkit-text-size-adjust: 100%; }
+button, input, select { font: inherit; color: inherit; }
+button { background: none; border: 0; padding: 0; cursor: pointer; text-align: inherit; }
+a { color: var(--print); text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+[lang="ja"] { font-family: var(--names); font-weight: 500; }
+
+.spine { position: fixed; inset: 0 auto 0 0; width: var(--spine); background: var(--cloth); color: var(--gold); display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 22px 0 18px; z-index: 5; }
+.spine h1 { margin: 0; font-size: 35px; line-height: 1; letter-spacing: 0.16em; writing-mode: vertical-rl; text-orientation: upright; font-family: var(--names); font-weight: 500; }
+.spine nav { display: grid; gap: 12px; }
+.spine nav a { color: inherit; text-decoration: none; text-align: center; font-size: 12px; line-height: 1.3; padding: 4px 6px; }
+.spine nav span { display: block; font-size: 18px; }
+.spine nav a:hover { color: #fff; }
+
+main { margin-left: var(--spine); padding: 0 28px 90px; }
+.bar { position: sticky; top: 0; z-index: 4; background: var(--board); display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; padding: 16px 0 14px; }
+.bar input[type="search"] { flex: 1 1 230px; max-width: 380px; height: 44px; padding: 0 14px; border: 1px solid var(--print); border-radius: 0; background: #d9d9d9; -webkit-appearance: none; appearance: none; }
+.bar input::placeholder { color: var(--quiet); }
+.bar label { display: flex; align-items: center; gap: 10px; }
+.bar select { height: 44px; padding: 0 10px; border: 1px solid var(--print); border-radius: 0; background: #d9d9d9; max-width: 60vw; }
+.held { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; }
+.held i { width: 30px; height: 30px; }
+.held button { text-decoration: underline; text-underline-offset: 3px; padding: 10px 0; }
+.count { color: var(--quiet); }
+
+.near { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 14px 18px; padding: 6px 0 20px; }
+.near p { flex-basis: 100%; margin: 0; }
+.near button { width: 116px; font-size: 13px; line-height: 1.35; }
+.near i { display: block; height: 64px; margin-bottom: 6px; }
+
+section > h2 { font: 500 27px/1.2 var(--names); margin: 34px 0 20px; display: flex; gap: 14px; align-items: baseline; }
+section > p { margin: -10px 0 22px; max-width: 66ch; color: var(--quiet); }
+.wall { display: grid; gap: 34px 22px; grid-template-columns: repeat(auto-fill, minmax(calc(1337 * var(--unit)), 1fr)); justify-items: center; align-items: start; }
+.wall.triple { grid-template-columns: repeat(auto-fill, minmax(calc(1515 * var(--unit)), 1fr)); }
+.combo { display: block; }
+.combo b { display: block; text-align: center; font: 500 14px/1 var(--names); color: var(--print); margin-bottom: 8px; }
+.combo svg { display: block; margin: 0 auto; overflow: visible; }
+.combo small { display: block; margin-top: 9px; font: 500 12.5px/1.35 var(--names); max-width: calc(1337 * var(--unit)); }
+.triple .combo small { max-width: calc(1515 * var(--unit)); }
+.combo:hover b { text-decoration: underline; text-underline-offset: 4px; }
+svg .frame { fill: none; stroke: var(--print); stroke-width: 7; }
+svg .ring { fill: none; stroke: #8c7440; }
+svg .hole { fill: var(--board); }
+
+.year { display: grid; grid-template-columns: repeat(auto-fill, minmax(430px, 1fr)); gap: 44px 40px; }
+.month h3 { font: 500 18px/1 var(--names); margin: 0 0 16px; display: flex; gap: 10px; align-items: baseline; }
+.month div { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
+.month .combo { width: 100%; }
+.month .combo svg { width: 100%; height: auto; }
+
+.index { display: grid; grid-template-columns: repeat(auto-fill, minmax(122px, 1fr)); gap: 20px 16px; align-items: start; }
+.index button { font: 500 13px/1.35 var(--names); }
+.index i { display: block; height: 74px; margin-bottom: 7px; }
+.index small { display: block; font: 12px/1.3 var(--plain); color: var(--quiet); }
+
+dialog { border: 0; padding: 0; margin: 0; width: 100vw; height: 100dvh; max-width: none; max-height: none; background: var(--sheet); color: var(--ink); }
+dialog::backdrop { background: var(--sheet); }
+.sheet { max-width: 1180px; margin: 0 auto; padding: 18px 30px 80px; }
+.top { display: flex; align-items: center; gap: 22px; min-height: 52px; }
+.top h2 { font: 500 22px/1.2 var(--names); margin: 0; flex: 1; }
+.top button { min-height: 44px; min-width: 44px; text-decoration: underline; text-underline-offset: 4px; }
+.top button[disabled] { visibility: hidden; }
+.open { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(300px, 1fr); gap: 44px; align-items: start; margin-top: 20px; }
+.open > svg { width: 100%; height: auto; max-height: 74vh; }
+.names { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; }
+.names li { display: grid; grid-template-columns: 66px 1fr; gap: 18px; }
+.names i { display: block; height: 66px; }
+.names .kana { font-size: 12px; letter-spacing: 0.22em; line-height: 1.4; display: block; }
+.names .kanji { font-size: 25px; line-height: 1.25; letter-spacing: 0.06em; }
+.names button.link { font: 500 17px/1.35 var(--names); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--print); }
+.names p { margin: 3px 0 0; font-size: 14px; }
+.names .hex { font-weight: 600; letter-spacing: 0.02em; }
+.names .aside { color: var(--quiet); font-size: 13.5px; }
+.copies { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 40px 34px; margin-top: 46px; }
+.copies h3, .used h3 { font: 500 19px/1.3 var(--names); margin: 0 0 12px; }
+.pics { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.pics.tall { grid-template-columns: repeat(2, minmax(0, 130px)); }
+.pics figure { margin: 0; font-size: 13px; }
+.pics img { display: block; width: 100%; height: auto; margin-bottom: 5px; background: var(--board); }
+.read { width: 100%; border-collapse: collapse; margin: 14px 0 10px; font-size: 14px; }
+.read td { padding: 5px 10px 5px 0; vertical-align: top; }
+.read i { display: inline-block; width: 36px; height: 20px; vertical-align: middle; }
+.used { margin-top: 48px; }
+.big { height: 250px; }
+.done { position: fixed; left: 50%; bottom: 26px; transform: translateX(-50%); background: var(--ink); color: #fff; padding: 11px 18px; font-size: 14px; }
+
+@media (max-width: 760px) {
+  :root { --unit: 0.124px; }
+  .spine { position: static; width: auto; flex-direction: row; padding: 14px 18px; gap: 16px; }
+  .spine h1 { writing-mode: horizontal-tb; font-size: 23px; letter-spacing: 0.08em; }
+  .spine nav { display: flex; gap: 2px; }
+  .spine nav a { padding: 4px 5px; font-size: 11px; }
+  .spine nav span { font-size: 15px; }
+  main { margin-left: 0; padding: 0 16px 70px; }
+  .wall { gap: 28px 14px; }
+  .year { grid-template-columns: 1fr; }
+  .month div { gap: 9px; }
+  .sheet { padding: 10px 16px 60px; }
+  .open { grid-template-columns: 1fr; gap: 28px; }
+  .open.strip { grid-template-columns: 84px 1fr; gap: 22px; }
+  .top { gap: 14px; }
+  .top h2 { font-size: 18px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header class="spine">
+  <h1 lang="ja" aria-label="Haishoku Sōkan">配色總鑑</h1>
+  <nav aria-label="Sections">
+    <a href="#two"><span lang="ja">二色</span>Two</a>
+    <a href="#three"><span lang="ja">三色</span>Three</a>
+    <a href="#four"><span lang="ja">四色</span>Four</a>
+    <a href="#months"><span lang="ja">十二月</span>Months</a>
+    <a href="#colors"><span lang="ja">色名</span>Colors</a>
+  </nav>
+</header>
+<main>
+  <div class="bar">
+    <input type="search" id="find" placeholder="Name, number or #hex" aria-label="Find by name, number or hex value" autocomplete="off" spellcheck="false">
+    <label>Colors from
+      <select id="from">
+        <option value="best">best estimate, all copies</option>
+        <option value="2011">boxed and cased copies</option>
+        <option value="2010">first edition and reprint</option>
+      </select>
+    </label>
+    <span class="held" id="held" hidden></span>
+    <span class="count" id="count" role="status"></span>
+  </div>
+  <div class="near" id="near" hidden></div>
+  <div id="book"></div>
+</main>
+<dialog id="detail" aria-label="Details"></dialog>
+<div class="done" id="done" role="status" hidden></div>
+<script src="data.js"></script>
+<script>
+const { colors, combinations, copies, geometry } = window.WADA;
+const byId = new Map(colors.map(c => [c.id, c]));
+const comboById = new Map(combinations.map(c => [c.id, c]));
+const $ = id => document.getElementById(id);
+const COPY = { "a-boxed": "Boxed copy, 1934-35", "a-first": "First edition, 1933-34", "b-cased": "Cased copy, 1934-35", "b-reprint": "Bound reprint, 1935" };
+const EDITION = { boxed: "boxed copy", first: "first edition", cased: "cased copy", reprint: "reprint" };
+const CAMERA = { "2011": ["a-boxed", "b-cased"], "2010": ["a-first", "b-reprint"] };
+const TYPE = { "two-color": "Two colors", "three-color": "Three colors", "four-color": "Four colors", monthly: "Monthly scheme", composition: "Composition" };
+const shapeOf = c => ({ monthly: "card", composition: "plate" })[c.type] || c.type;
+const escape = t => String(t).replace(/[&<>"]/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[m]));
+const state = { text: "", from: "best", color: null };
+
+const shared = new Set(colors.map(c => c.english).filter((name, i, all) => all.indexOf(name) !== i));
+const full = k => shared.has(k.english) ? `${k.english} (${k.romaji})` : k.english;
+const css = c => c.in_srgb === false && c.lab ? `lab(${c.lab[0]}% ${c.lab[1]} ${c.lab[2]})` : c.hex;
+function shown(swatch) {
+  if (state.from === "best") return css(byId.get(swatch.color));
+  const copy = CAMERA[state.from].find(k => swatch.measured[k]);
+  return copy ? swatch.measured[copy].hex : null;
+}
+const inCopy = c => state.from === "best" || c.colors.some(s => CAMERA[state.from].some(k => s.measured[k]));
+
+function drawing(c, fills, wide) {
+  const shape = shapeOf(c);
+  if (shape === "card") {
+    const total = 390, width = 100;
+    let y = 0, body = "";
+    c.colors.forEach((s, i) => { const h = s.share * total; body += `<rect x="0" y="${y}" width="${width}" height="${h + 0.4}" fill="${fills[i] || "none"}"${fills[i] ? "" : ' stroke="#6b3a28" stroke-dasharray="4 4"'}/>`; y += h; });
+    return `<svg viewBox="0 0 ${width} ${total}" aria-hidden="true">${body}<circle cx="50" cy="19" r="6" class="hole"/><circle cx="50" cy="19" r="7.5" class="ring" stroke-width="3"/></svg>`;
+  }
+  const g = geometry[shape === "plate" ? c.id : shape];
+  const [w, h] = g.size;
+  const scale = shape === "plate" ? 0.62 : 1;
+  const rects = c.colors.map((s, i) => { const [x0, y0, x1, y1] = g.chips[s.position]; return `<rect x="${x0 * w}" y="${y0 * h}" width="${(x1 - x0) * w + 1}" height="${(y1 - y0) * h + 1}" fill="${fills[i] || "none"}"/>`; }).join("");
+  const frame = g.outline ? `<path class="frame" d="M${g.outline.map(p => `${p[0] * w} ${p[1] * h}`).join("L")}Z"/>` : "";
+  const size = wide ? "" : ` style="width:calc(${w * scale} * var(--unit));height:calc(${h * scale} * var(--unit))"`;
+  return `<svg viewBox="-4 -4 ${w + 8} ${h + 8}" aria-hidden="true"${size}>${rects}${frame}</svg>`;
+}
+const label = c => c.type === "composition" ? `Composition ${c.number}` : c.id.endsWith("-first") ? `( ${c.number} ) first edition` : `( ${c.number} )`;
+const title = c => c.type === "monthly" ? `${c.month_name}, no. ${c.number}` : c.type === "composition" ? `Composition ${c.number}` : `${TYPE[c.type]}, no. ${c.number}${c.id.endsWith("-first") ? " in the first edition" : ""}`;
+function cell(c) {
+  const names = c.colors.map(s => s.english).join(", ");
+  const fills = c.colors.map(shown);
+  const caption = c.type === "monthly" ? "" : `<small>${escape(names)}</small>`;
+  return `<button class="combo" data-combo="${c.id}" aria-label="${escape(title(c))}: ${escape(names)}"><b>${label(c)}</b>${drawing(c, fills)}${caption}</button>`;
+}
+
+const index = new Map(combinations.map(c => [c.id, [c.id, c.type, c.month_name || "", ...c.colors.flatMap(s => { const k = byId.get(s.color); return [k.english, k.romaji, k.kana, k.kanji, k.kanji_modern, ...(s.printed_as || []).map(p => p.english || "")]; })].join(" ").toLowerCase()]));
+const isHex = t => /^#?[0-9a-f]{6}$/i.test(t);
+function matches(c) {
+  if (!inCopy(c)) return false;
+  if (state.color && !c.colors.some(s => s.color === state.color)) return false;
+  const t = state.text.trim().toLowerCase();
+  if (!t) return true;
+  if (isHex(t)) return c.colors.some(s => s.color === closest(t)[0][1].id);
+  if (/^\d+$/.test(t)) return c.number === +t || c.modern_number === +t;
+  return t.split(/\s+/).every(w => index.get(c.id).includes(w));
+}
+
+function toLab(hex) {
+  const v = [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16) / 255).map(u => u <= 0.04045 ? u / 12.92 : ((u + 0.055) / 1.055) ** 2.4);
+  const m = [[0.4360747, 0.3850649, 0.1430804], [0.2225045, 0.7168786, 0.0606169], [0.0139322, 0.0971045, 0.7141733]];
+  const [x, y, z] = m.map((r, i) => r.reduce((s, k, j) => s + k * v[j], 0) / [0.96422, 1, 0.82521][i]).map(t => t > 216 / 24389 ? Math.cbrt(t) : (24389 / 27 * t + 16) / 116);
+  return [116 * y - 16, 500 * (x - y), 200 * (y - z)];
+}
+function deltaE([l1, a1, b1], [l2, a2, b2]) {
+  const rad = Math.PI / 180, cm = (Math.hypot(a1, b1) + Math.hypot(a2, b2)) / 2, g = 0.5 * (1 - Math.sqrt(cm ** 7 / (cm ** 7 + 25 ** 7)));
+  const p1 = a1 * (1 + g), p2 = a2 * (1 + g), c1 = Math.hypot(p1, b1), c2 = Math.hypot(p2, b2);
+  const h1 = (Math.atan2(b1, p1) / rad + 360) % 360, h2 = (Math.atan2(b2, p2) / rad + 360) % 360;
+  let dh = c1 * c2 ? h2 - h1 : 0; if (dh > 180) dh -= 360; if (dh < -180) dh += 360;
+  const dl = l2 - l1, dc = c2 - c1, dH = 2 * Math.sqrt(c1 * c2) * Math.sin(dh / 2 * rad), lm = (l1 + l2) / 2, c = (c1 + c2) / 2;
+  let hm = h1 + h2; if (c1 * c2) hm = Math.abs(h1 - h2) <= 180 ? hm / 2 : hm < 360 ? hm / 2 + 180 : hm / 2 - 180;
+  const t = 1 - 0.17 * Math.cos((hm - 30) * rad) + 0.24 * Math.cos(2 * hm * rad) + 0.32 * Math.cos((3 * hm + 6) * rad) - 0.2 * Math.cos((4 * hm - 63) * rad);
+  const sl = 1 + 0.015 * (lm - 50) ** 2 / Math.sqrt(20 + (lm - 50) ** 2), sc = 1 + 0.045 * c, sh = 1 + 0.015 * c * t;
+  const rt = -2 * Math.sqrt(c ** 7 / (c ** 7 + 25 ** 7)) * Math.sin(60 * Math.exp(-(((hm - 275) / 25) ** 2)) * rad);
+  return Math.sqrt((dl / sl) ** 2 + (dc / sc) ** 2 + (dH / sh) ** 2 + rt * (dc / sc) * (dH / sh));
+}
+
+let ranked = { hex: "", list: [] };
+function closest(text) {
+  const hex = "#" + text.replace("#", "").toUpperCase();
+  if (ranked.hex !== hex) {
+    const lab = toLab(hex);
+    ranked = { hex, list: colors.map(k => [deltaE(lab, k.lab), k]).sort((a, b) => a[0] - b[0]).slice(0, 8) };
+  }
+  return ranked.list;
+}
+
+const MONTHS = ["一月", "二月", "三月", "四月", "五月", "六月", "七月", "八月", "九月", "十月", "十一月", "十二月"];
+const order = c => c.oklch[1] < 0.035 ? 1000 + c.oklch[0] : Math.round(((c.oklch[2] + 340) % 360) / 24) * 10 + c.oklch[0];
+function render() {
+  const found = combinations.filter(matches);
+  const wall = (id, kanji, name, type, kind) => {
+    const list = found.filter(c => c.type === type);
+    return list.length ? `<section id="${id}"><h2><span lang="ja">${kanji}</span>${name}</h2><div class="wall ${kind}">${list.map(cell).join("")}</div></section>` : "";
+  };
+  const monthly = found.filter(c => c.type === "monthly");
+  const year = MONTHS.map((kanji, i) => { const list = monthly.filter(c => c.month === i + 1); return list.length ? `<div class="month"><h3><span lang="ja">${kanji}</span>${list[0].month_name}</h3><div>${list.map(cell).join("")}</div></div>` : ""; }).join("");
+  const palette = [...colors].sort((a, b) => order(a) - order(b)).map(c => `<button data-color="${c.id}"><i style="background:${css(c)}"></i>${escape(full(c))}<small>${c.hex}</small></button>`).join("");
+  $("book").innerHTML =
+    wall("two", "二色", "Two colors", "two-color", "pair") +
+    wall("three", "三色", "Three colors", "three-color", "triple") +
+    wall("four", "四色", "Four colors", "four-color", "fourfold") +
+    wall("plates", "多色", "Compositions", "composition", "fourfold") +
+    (year ? `<section id="months"><h2><span lang="ja">十二月</span>Twelve months</h2><div class="year">${year}</div></section>` : "") +
+    (state.text || state.color ? "" : `<section id="colors"><h2><span lang="ja">色名</span>All ${colors.length} colors</h2><div class="index">${palette}</div></section>`) +
+    (found.length ? "" : `<p>No combination matches. Try a color name such as "violet", a number from 1 to 120, or a hex value.</p>`);
+  $("count").textContent = `${found.length} combination${found.length === 1 ? "" : "s"}`;
+  const held = $("held"), c = state.color && byId.get(state.color);
+  held.hidden = !c;
+  if (c) held.innerHTML = `<i style="background:${css(c)}"></i>with ${escape(full(c))} <button data-clear>Show all</button>`;
+  const t = state.text.trim(), near = $("near");
+  near.hidden = !isHex(t);
+  if (isHex(t)) {
+    const list = closest(t), hex = ranked.hex;
+    near.innerHTML = `<p>Closest colors in the book to ${hex}. The combinations below use ${escape(full(list[0][1]))}.</p>` + list.map(([d, k]) => `<button data-color="${k.id}"><i style="background:linear-gradient(90deg, ${hex} 30%, ${css(k)} 30%)"></i>${escape(full(k))}<br>${d.toFixed(1)} ΔE away</button>`).join("");
+  }
+}
+
+const labText = v => `lab(${v[0]} ${v[1]} ${v[2]})`;
+function printedNote(s) {
+  return (s.printed_as || []).map(p => {
+    const words = [p.english, p.kanji, p.kana].filter(Boolean).join(", ");
+    return words ? `<p class="aside">Printed as <span lang="ja">${escape(words)}</span> in the ${p.editions.map(e => EDITION[e]).join(" and ")}</p>` : "";
+  }).join("");
+}
+function comboSheet(c) {
+  const order = combinations.filter(k => k.type === c.type), at = order.indexOf(c), strip = c.type === "monthly";
+  const names = c.colors.map(s => { const k = byId.get(s.color); return `<li><i style="background:${css(k)}"></i><div><span class="kana" lang="ja">${k.kana}</span><span class="kanji" lang="ja">${k.kanji}</span><br><button class="link" data-color="${k.id}">${escape(k.english)}</button><p><button class="hex" data-copy="${k.hex}">${k.hex}</button> ${labText(k.lab)}</p><p class="aside">${k.romaji}${c.type === "composition" ? `, matched by color (${s.match_delta_e} ΔE away)` : ""}</p>${printedNote(s)}</div></li>`; }).join("");
+  const parts = Object.entries(c.scans).map(([copy, scan]) => {
+    const rows = c.colors.filter(s => s.measured[copy]).map(s => { const m = s.measured[copy]; return `<tr><td><i style="background:${m.hex}"></i></td><td><button data-copy="${m.hex}">${m.hex}</button></td><td>${m.delta_e} ΔE from ${escape(s.english)}${m.looks_like ? `; the paint matches ${escape(byId.get(m.looks_like).english)}` : ""}${m.note ? `; ${escape(m.note)}` : ""}</td></tr>`; }).join("");
+    const file = `scans/${copy}/${c.id.replace("-first", "")}`;
+    return `<div><h3>${COPY[copy]}</h3><div class="pics${strip ? " tall" : ""}"><figure><img loading="lazy" src="${file}-scan.webp" alt="Scan as published">Scan as published</figure><figure><img loading="lazy" src="${file}-calibrated.webp" alt="Same scan after calibration">After calibration</figure></div><table class="read">${rows}</table><a href="${scan.page}" target="_blank" rel="noopener">See this page at the National Diet Library</a></div>`;
+  }).join("");
+  const modern = c.modern_number ? `<p class="aside">No. ${c.modern_number} in the modern A Dictionary of Color Combinations</p>` : "";
+  return `<div class="sheet"><div class="top"><button data-close>Close</button><h2>${title(c)}</h2><button data-go="${at > 0 ? order[at - 1].id : ""}"${at > 0 ? "" : " disabled"}>Previous</button><button data-go="${at < order.length - 1 ? order[at + 1].id : ""}"${at < order.length - 1 ? "" : " disabled"}>Next</button></div><div class="open${strip ? " strip" : ""}">${drawing(c, c.colors.map(s => css(byId.get(s.color))), true)}<div><ol class="names">${names}</ol>${modern}</div></div><div class="copies">${parts}</div></div>`;
+}
+function colorSheet(k) {
+  const rows = Object.entries(k.copies).map(([copy, m]) => `<tr><td><i style="background:${m.hex};width:120px;height:52px"></i></td><td><button data-copy="${m.hex}">${m.hex}</button><br>${labText(m.lab)}</td><td>${COPY[copy]}<br>${m.chips} chip${m.chips === 1 ? "" : "s"}, ${m.delta_e} ΔE from the best estimate</td></tr>`).join("");
+  const differs = k.differs_in.length ? `<p>The paint is clearly different in the ${k.differs_in.map(c => COPY[c].split(",")[0].toLowerCase()).join(" and the ")}, so it counts less towards the best estimate.</p>` : "";
+  const gamut = k.in_srgb ? "" : `<p class="aside">Slightly outside sRGB; the hex is the closest displayable color.</p>`;
+  return `<div class="sheet"><div class="top"><button data-close>Close</button><h2>${escape(full(k))}</h2><button data-only="${k.id}">Show only its combinations</button></div><div class="open"><div><i class="big" style="display:block;background:${css(k)}"></i></div><div><ol class="names"><li style="display:block"><span class="kana" lang="ja">${k.kana}</span><span class="kanji" lang="ja">${k.kanji}</span><p class="aside">${k.romaji}</p><p><button class="hex" data-copy="${k.hex}">${k.hex}</button></p><p><button data-copy="${labText(k.lab)}">${labText(k.lab)}</button></p><p><button data-copy="oklch(${k.oklch.join(" ")})">oklch(${k.oklch.join(" ")})</button></p>${gamut}</li></ol></div></div><div class="copies"><div><h3>In each copy</h3><table class="read">${rows}</table>${differs}</div></div><div class="used"><h3>Used in ${k.used_in.length} combination${k.used_in.length === 1 ? "" : "s"}</h3><div class="wall">${k.used_in.map(id => cell(comboById.get(id))).join("")}</div></div></div>`;
+}
+const detail = $("detail");
+function route() {
+  const id = decodeURIComponent(location.hash.slice(1)), color = id.startsWith("color/") && byId.get(id.slice(6)), combo = comboById.get(id);
+  if (!color && !combo) { if (detail.open) detail.close(); return; }
+  detail.innerHTML = combo ? comboSheet(combo) : colorSheet(color);
+  detail.setAttribute("aria-label", combo ? title(combo) : full(color));
+  if (!detail.open) detail.showModal();
+  detail.scrollTop = 0;
+}
+const leave = () => { const y = scrollY; history.pushState(null, "", location.pathname + location.search); route(); scrollTo({ top: y, behavior: "instant" }); };
+let timer;
+async function copyText(text) {
+  try { await navigator.clipboard.writeText(text); } catch { const area = document.createElement("textarea"); area.value = text; (detail.open ? detail : document.body).append(area); area.select(); document.execCommand("copy"); area.remove(); }
+  const done = $("done");
+  (detail.open ? detail : document.body).append(done);
+  done.textContent = `Copied ${text}`; done.hidden = false;
+  clearTimeout(timer); timer = setTimeout(() => { done.hidden = true; }, 1600);
+}
+document.addEventListener("click", e => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  const d = b.dataset;
+  if (d.combo) location.hash = d.combo;
+  else if (d.color) location.hash = `color/${d.color}`;
+  else if (d.go) location.replace(`#${d.go}`);
+  else if (d.copy) copyText(d.copy);
+  else if ("close" in d) leave();
+  else if (d.only) { state.color = d.only; state.text = ""; $("find").value = ""; render(); leave(); scrollTo(0, 0); }
+  else if ("clear" in d) { state.color = null; render(); }
+});
+detail.addEventListener("cancel", e => { e.preventDefault(); leave(); });
+detail.addEventListener("keydown", e => {
+  const go = [...detail.querySelectorAll("[data-go]")].filter(b => b.dataset.go);
+  if (e.key === "ArrowLeft") go.find(b => b.textContent === "Previous")?.click();
+  if (e.key === "ArrowRight") go.find(b => b.textContent === "Next")?.click();
+});
+$("find").addEventListener("input", e => { state.text = e.target.value; render(); });
+$("from").addEventListener("change", e => { state.from = e.target.value; render(); });
+addEventListener("hashchange", route);
+render();
+route();
+</script>
+</body>
+</html>

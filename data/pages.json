@@ -1,0 +1,3718 @@
+{
+ "a-boxed": {
+  "pair-1": {
+   "pid": "1903618",
+   "frame": 3
+  },
+  "pair-2": {
+   "pid": "1903618",
+   "frame": 5
+  },
+  "pair-3": {
+   "pid": "1903618",
+   "frame": 7
+  },
+  "pair-4": {
+   "pid": "1903618",
+   "frame": 9
+  },
+  "pair-5": {
+   "pid": "1903618",
+   "frame": 11
+  },
+  "pair-6": {
+   "pid": "1903618",
+   "frame": 13
+  },
+  "pair-7": {
+   "pid": "1903618",
+   "frame": 15
+  },
+  "pair-8": {
+   "pid": "1903618",
+   "frame": 17
+  },
+  "pair-9": {
+   "pid": "1903618",
+   "frame": 19
+  },
+  "pair-10": {
+   "pid": "1903618",
+   "frame": 21
+  },
+  "pair-11": {
+   "pid": "1903618",
+   "frame": 23
+  },
+  "pair-12": {
+   "pid": "1903618",
+   "frame": 25
+  },
+  "pair-13": {
+   "pid": "1903618",
+   "frame": 27
+  },
+  "pair-14": {
+   "pid": "1903618",
+   "frame": 29
+  },
+  "pair-15": {
+   "pid": "1903618",
+   "frame": 31
+  },
+  "pair-16": {
+   "pid": "1903618",
+   "frame": 33
+  },
+  "pair-17": {
+   "pid": "1903618",
+   "frame": 35
+  },
+  "pair-18": {
+   "pid": "1903618",
+   "frame": 37
+  },
+  "pair-19": {
+   "pid": "1903618",
+   "frame": 39
+  },
+  "pair-20": {
+   "pid": "1903618",
+   "frame": 41
+  },
+  "pair-21": {
+   "pid": "1903618",
+   "frame": 43
+  },
+  "pair-22": {
+   "pid": "1903618",
+   "frame": 45
+  },
+  "pair-23": {
+   "pid": "1903618",
+   "frame": 47
+  },
+  "pair-24": {
+   "pid": "1903618",
+   "frame": 49
+  },
+  "pair-25": {
+   "pid": "1903618",
+   "frame": 51
+  },
+  "pair-26": {
+   "pid": "1903618",
+   "frame": 53
+  },
+  "pair-27": {
+   "pid": "1903618",
+   "frame": 55
+  },
+  "pair-28": {
+   "pid": "1903618",
+   "frame": 57
+  },
+  "pair-29": {
+   "pid": "1903618",
+   "frame": 59
+  },
+  "pair-30": {
+   "pid": "1903618",
+   "frame": 61
+  },
+  "pair-31": {
+   "pid": "1903622",
+   "frame": 3
+  },
+  "pair-32": {
+   "pid": "1903622",
+   "frame": 5
+  },
+  "pair-33": {
+   "pid": "1903622",
+   "frame": 7
+  },
+  "pair-34": {
+   "pid": "1903622",
+   "frame": 9
+  },
+  "pair-35": {
+   "pid": "1903622",
+   "frame": 11
+  },
+  "pair-36": {
+   "pid": "1903622",
+   "frame": 13
+  },
+  "pair-37": {
+   "pid": "1903622",
+   "frame": 15
+  },
+  "pair-38": {
+   "pid": "1903622",
+   "frame": 17
+  },
+  "pair-39": {
+   "pid": "1903622",
+   "frame": 19
+  },
+  "pair-40": {
+   "pid": "1903622",
+   "frame": 21
+  },
+  "pair-41": {
+   "pid": "1903622",
+   "frame": 23
+  },
+  "pair-42": {
+   "pid": "1903622",
+   "frame": 25
+  },
+  "pair-43": {
+   "pid": "1903622",
+   "frame": 27
+  },
+  "pair-44": {
+   "pid": "1903622",
+   "frame": 29
+  },
+  "pair-45": {
+   "pid": "1903622",
+   "frame": 31
+  },
+  "pair-46": {
+   "pid": "1903622",
+   "frame": 33
+  },
+  "pair-47": {
+   "pid": "1903622",
+   "frame": 35
+  },
+  "pair-48": {
+   "pid": "1903622",
+   "frame": 37
+  },
+  "pair-49": {
+   "pid": "1903622",
+   "frame": 39
+  },
+  "pair-50": {
+   "pid": "1903622",
+   "frame": 41
+  },
+  "pair-51": {
+   "pid": "1903622",
+   "frame": 43
+  },
+  "pair-52": {
+   "pid": "1903622",
+   "frame": 45
+  },
+  "pair-53": {
+   "pid": "1903622",
+   "frame": 47
+  },
+  "pair-54": {
+   "pid": "1903622",
+   "frame": 49
+  },
+  "pair-55": {
+   "pid": "1903622",
+   "frame": 51
+  },
+  "pair-56": {
+   "pid": "1903622",
+   "frame": 53
+  },
+  "pair-57": {
+   "pid": "1903622",
+   "frame": 55
+  },
+  "pair-58": {
+   "pid": "1903622",
+   "frame": 57
+  },
+  "pair-59": {
+   "pid": "1903622",
+   "frame": 59
+  },
+  "pair-60": {
+   "pid": "1903622",
+   "frame": 61
+  },
+  "pair-61": {
+   "pid": "1903631",
+   "frame": 4
+  },
+  "pair-62": {
+   "pid": "1903631",
+   "frame": 6
+  },
+  "pair-63": {
+   "pid": "1903631",
+   "frame": 8
+  },
+  "pair-64": {
+   "pid": "1903631",
+   "frame": 10
+  },
+  "pair-65": {
+   "pid": "1903631",
+   "frame": 12
+  },
+  "pair-66": {
+   "pid": "1903631",
+   "frame": 14
+  },
+  "pair-67": {
+   "pid": "1903631",
+   "frame": 16
+  },
+  "pair-68": {
+   "pid": "1903631",
+   "frame": 18
+  },
+  "pair-69": {
+   "pid": "1903631",
+   "frame": 20
+  },
+  "pair-70": {
+   "pid": "1903631",
+   "frame": 22
+  },
+  "pair-71": {
+   "pid": "1903631",
+   "frame": 24
+  },
+  "pair-72": {
+   "pid": "1903631",
+   "frame": 26
+  },
+  "pair-73": {
+   "pid": "1903631",
+   "frame": 28
+  },
+  "pair-74": {
+   "pid": "1903631",
+   "frame": 30
+  },
+  "pair-75": {
+   "pid": "1903631",
+   "frame": 32
+  },
+  "pair-76": {
+   "pid": "1903631",
+   "frame": 34
+  },
+  "pair-77": {
+   "pid": "1903631",
+   "frame": 36
+  },
+  "pair-78": {
+   "pid": "1903631",
+   "frame": 38
+  },
+  "pair-79": {
+   "pid": "1903631",
+   "frame": 40
+  },
+  "pair-80": {
+   "pid": "1903631",
+   "frame": 42
+  },
+  "pair-81": {
+   "pid": "1903631",
+   "frame": 44
+  },
+  "pair-82": {
+   "pid": "1903631",
+   "frame": 46
+  },
+  "pair-83": {
+   "pid": "1903631",
+   "frame": 48
+  },
+  "pair-84": {
+   "pid": "1903631",
+   "frame": 50
+  },
+  "pair-85": {
+   "pid": "1903631",
+   "frame": 52
+  },
+  "pair-86": {
+   "pid": "1903631",
+   "frame": 54
+  },
+  "pair-87": {
+   "pid": "1903631",
+   "frame": 56
+  },
+  "pair-88": {
+   "pid": "1903631",
+   "frame": 58
+  },
+  "pair-89": {
+   "pid": "1903631",
+   "frame": 60
+  },
+  "pair-90": {
+   "pid": "1903631",
+   "frame": 62
+  },
+  "pair-91": {
+   "pid": "1903636",
+   "frame": 4
+  },
+  "pair-92": {
+   "pid": "1903636",
+   "frame": 6
+  },
+  "pair-93": {
+   "pid": "1903636",
+   "frame": 8
+  },
+  "pair-94": {
+   "pid": "1903636",
+   "frame": 10
+  },
+  "pair-95": {
+   "pid": "1903636",
+   "frame": 12
+  },
+  "pair-96": {
+   "pid": "1903636",
+   "frame": 14
+  },
+  "pair-97": {
+   "pid": "1903636",
+   "frame": 16
+  },
+  "pair-98": {
+   "pid": "1903636",
+   "frame": 18
+  },
+  "pair-99": {
+   "pid": "1903636",
+   "frame": 20
+  },
+  "pair-100": {
+   "pid": "1903636",
+   "frame": 22
+  },
+  "pair-101": {
+   "pid": "1903636",
+   "frame": 24
+  },
+  "pair-102": {
+   "pid": "1903636",
+   "frame": 26
+  },
+  "pair-103": {
+   "pid": "1903636",
+   "frame": 28
+  },
+  "pair-104": {
+   "pid": "1903636",
+   "frame": 30
+  },
+  "pair-105": {
+   "pid": "1903636",
+   "frame": 32
+  },
+  "pair-106": {
+   "pid": "1903636",
+   "frame": 34
+  },
+  "pair-107": {
+   "pid": "1903636",
+   "frame": 36
+  },
+  "pair-108": {
+   "pid": "1903636",
+   "frame": 38
+  },
+  "pair-109": {
+   "pid": "1903636",
+   "frame": 40
+  },
+  "pair-110": {
+   "pid": "1903636",
+   "frame": 42
+  },
+  "pair-111": {
+   "pid": "1903636",
+   "frame": 44
+  },
+  "pair-112": {
+   "pid": "1903636",
+   "frame": 46
+  },
+  "pair-113": {
+   "pid": "1903636",
+   "frame": 48
+  },
+  "pair-114": {
+   "pid": "1903636",
+   "frame": 50
+  },
+  "pair-115": {
+   "pid": "1903636",
+   "frame": 52
+  },
+  "pair-116": {
+   "pid": "1903636",
+   "frame": 54
+  },
+  "pair-117": {
+   "pid": "1903636",
+   "frame": 56
+  },
+  "pair-118": {
+   "pid": "1903636",
+   "frame": 58
+  },
+  "pair-119": {
+   "pid": "1903636",
+   "frame": 60
+  },
+  "pair-120": {
+   "pid": "1903636",
+   "frame": 62
+  },
+  "triple-1": {
+   "pid": "1903642",
+   "frame": 4
+  },
+  "triple-2": {
+   "pid": "1903642",
+   "frame": 6
+  },
+  "triple-3": {
+   "pid": "1903642",
+   "frame": 8
+  },
+  "triple-4": {
+   "pid": "1903642",
+   "frame": 10
+  },
+  "triple-5": {
+   "pid": "1903642",
+   "frame": 12
+  },
+  "triple-6": {
+   "pid": "1903642",
+   "frame": 14
+  },
+  "triple-7": {
+   "pid": "1903642",
+   "frame": 16
+  },
+  "triple-8": {
+   "pid": "1903642",
+   "frame": 18
+  },
+  "triple-9": {
+   "pid": "1903642",
+   "frame": 20
+  },
+  "triple-10": {
+   "pid": "1903642",
+   "frame": 22
+  },
+  "triple-11": {
+   "pid": "1903642",
+   "frame": 24
+  },
+  "triple-12": {
+   "pid": "1903642",
+   "frame": 26
+  },
+  "triple-13": {
+   "pid": "1903642",
+   "frame": 28
+  },
+  "triple-14": {
+   "pid": "1903642",
+   "frame": 30
+  },
+  "triple-15": {
+   "pid": "1903642",
+   "frame": 32
+  },
+  "triple-16": {
+   "pid": "1903642",
+   "frame": 34
+  },
+  "triple-17": {
+   "pid": "1903642",
+   "frame": 36
+  },
+  "triple-18": {
+   "pid": "1903642",
+   "frame": 38
+  },
+  "triple-19": {
+   "pid": "1903642",
+   "frame": 40
+  },
+  "triple-20": {
+   "pid": "1903642",
+   "frame": 42
+  },
+  "triple-21": {
+   "pid": "1903642",
+   "frame": 44
+  },
+  "triple-22": {
+   "pid": "1903642",
+   "frame": 46
+  },
+  "triple-23": {
+   "pid": "1903642",
+   "frame": 48
+  },
+  "triple-24": {
+   "pid": "1903642",
+   "frame": 50
+  },
+  "triple-25": {
+   "pid": "1903642",
+   "frame": 52
+  },
+  "triple-26": {
+   "pid": "1903642",
+   "frame": 54
+  },
+  "triple-27": {
+   "pid": "1903642",
+   "frame": 56
+  },
+  "triple-28": {
+   "pid": "1903642",
+   "frame": 58
+  },
+  "triple-29": {
+   "pid": "1903642",
+   "frame": 60
+  },
+  "triple-30": {
+   "pid": "1903642",
+   "frame": 62
+  },
+  "triple-31": {
+   "pid": "1903647",
+   "frame": 4
+  },
+  "triple-32": {
+   "pid": "1903647",
+   "frame": 6
+  },
+  "triple-33": {
+   "pid": "1903647",
+   "frame": 8
+  },
+  "triple-34": {
+   "pid": "1903647",
+   "frame": 10
+  },
+  "triple-35": {
+   "pid": "1903647",
+   "frame": 12
+  },
+  "triple-36": {
+   "pid": "1903647",
+   "frame": 14
+  },
+  "triple-37": {
+   "pid": "1903647",
+   "frame": 16
+  },
+  "triple-38": {
+   "pid": "1903647",
+   "frame": 18
+  },
+  "triple-39": {
+   "pid": "1903647",
+   "frame": 20
+  },
+  "triple-40": {
+   "pid": "1903647",
+   "frame": 22
+  },
+  "triple-41": {
+   "pid": "1903647",
+   "frame": 24
+  },
+  "triple-42": {
+   "pid": "1903647",
+   "frame": 26
+  },
+  "triple-43": {
+   "pid": "1903647",
+   "frame": 28
+  },
+  "triple-44": {
+   "pid": "1903647",
+   "frame": 30
+  },
+  "triple-45": {
+   "pid": "1903647",
+   "frame": 32
+  },
+  "triple-46": {
+   "pid": "1903647",
+   "frame": 34
+  },
+  "triple-47": {
+   "pid": "1903647",
+   "frame": 36
+  },
+  "triple-48": {
+   "pid": "1903647",
+   "frame": 38
+  },
+  "triple-49": {
+   "pid": "1903647",
+   "frame": 40
+  },
+  "triple-50": {
+   "pid": "1903647",
+   "frame": 42
+  },
+  "triple-51": {
+   "pid": "1903647",
+   "frame": 44
+  },
+  "triple-52": {
+   "pid": "1903647",
+   "frame": 46
+  },
+  "triple-53": {
+   "pid": "1903647",
+   "frame": 48
+  },
+  "triple-54": {
+   "pid": "1903647",
+   "frame": 50
+  },
+  "triple-55": {
+   "pid": "1903647",
+   "frame": 52
+  },
+  "triple-56": {
+   "pid": "1903647",
+   "frame": 54
+  },
+  "triple-57": {
+   "pid": "1903647",
+   "frame": 56
+  },
+  "triple-58": {
+   "pid": "1903647",
+   "frame": 58
+  },
+  "triple-59": {
+   "pid": "1903647",
+   "frame": 60
+  },
+  "triple-60": {
+   "pid": "1903647",
+   "frame": 62
+  },
+  "triple-61": {
+   "pid": "1903651",
+   "frame": 4
+  },
+  "triple-62": {
+   "pid": "1903651",
+   "frame": 6
+  },
+  "triple-63": {
+   "pid": "1903651",
+   "frame": 8
+  },
+  "triple-64": {
+   "pid": "1903651",
+   "frame": 10
+  },
+  "triple-65": {
+   "pid": "1903651",
+   "frame": 12
+  },
+  "triple-66": {
+   "pid": "1903651",
+   "frame": 14
+  },
+  "triple-67": {
+   "pid": "1903651",
+   "frame": 16
+  },
+  "triple-68": {
+   "pid": "1903651",
+   "frame": 18
+  },
+  "triple-69": {
+   "pid": "1903651",
+   "frame": 20
+  },
+  "triple-70": {
+   "pid": "1903651",
+   "frame": 22
+  },
+  "triple-71": {
+   "pid": "1903651",
+   "frame": 24
+  },
+  "triple-72": {
+   "pid": "1903651",
+   "frame": 26
+  },
+  "triple-73": {
+   "pid": "1903651",
+   "frame": 28
+  },
+  "triple-74": {
+   "pid": "1903651",
+   "frame": 30
+  },
+  "triple-75": {
+   "pid": "1903651",
+   "frame": 32
+  },
+  "triple-76": {
+   "pid": "1903651",
+   "frame": 34
+  },
+  "triple-77": {
+   "pid": "1903651",
+   "frame": 36
+  },
+  "triple-78": {
+   "pid": "1903651",
+   "frame": 38
+  },
+  "triple-79": {
+   "pid": "1903651",
+   "frame": 40
+  },
+  "triple-80": {
+   "pid": "1903651",
+   "frame": 42
+  },
+  "triple-81": {
+   "pid": "1903651",
+   "frame": 44
+  },
+  "triple-82": {
+   "pid": "1903651",
+   "frame": 46
+  },
+  "triple-83": {
+   "pid": "1903651",
+   "frame": 48
+  },
+  "triple-84": {
+   "pid": "1903651",
+   "frame": 50
+  },
+  "triple-85": {
+   "pid": "1903651",
+   "frame": 52
+  },
+  "triple-86": {
+   "pid": "1903651",
+   "frame": 54
+  },
+  "triple-87": {
+   "pid": "1903651",
+   "frame": 56
+  },
+  "triple-88": {
+   "pid": "1903651",
+   "frame": 58
+  },
+  "triple-89": {
+   "pid": "1903651",
+   "frame": 60
+  },
+  "triple-90": {
+   "pid": "1903651",
+   "frame": 62
+  },
+  "triple-91": {
+   "pid": "1903656",
+   "frame": 4
+  },
+  "triple-92": {
+   "pid": "1903656",
+   "frame": 6
+  },
+  "triple-93": {
+   "pid": "1903656",
+   "frame": 8
+  },
+  "triple-94": {
+   "pid": "1903656",
+   "frame": 10
+  },
+  "triple-95": {
+   "pid": "1903656",
+   "frame": 12
+  },
+  "triple-96": {
+   "pid": "1903656",
+   "frame": 14
+  },
+  "triple-97": {
+   "pid": "1903656",
+   "frame": 16
+  },
+  "triple-98": {
+   "pid": "1903656",
+   "frame": 18
+  },
+  "triple-99": {
+   "pid": "1903656",
+   "frame": 20
+  },
+  "triple-100": {
+   "pid": "1903656",
+   "frame": 22
+  },
+  "triple-101": {
+   "pid": "1903656",
+   "frame": 24
+  },
+  "triple-102": {
+   "pid": "1903656",
+   "frame": 26
+  },
+  "triple-103": {
+   "pid": "1903656",
+   "frame": 28
+  },
+  "triple-104": {
+   "pid": "1903656",
+   "frame": 30
+  },
+  "triple-105": {
+   "pid": "1903656",
+   "frame": 32
+  },
+  "triple-106": {
+   "pid": "1903656",
+   "frame": 34
+  },
+  "triple-107": {
+   "pid": "1903656",
+   "frame": 36
+  },
+  "triple-108": {
+   "pid": "1903656",
+   "frame": 38
+  },
+  "triple-109": {
+   "pid": "1903656",
+   "frame": 40
+  },
+  "triple-110": {
+   "pid": "1903656",
+   "frame": 42
+  },
+  "triple-111": {
+   "pid": "1903656",
+   "frame": 44
+  },
+  "triple-112": {
+   "pid": "1903656",
+   "frame": 46
+  },
+  "triple-113": {
+   "pid": "1903656",
+   "frame": 48
+  },
+  "triple-114": {
+   "pid": "1903656",
+   "frame": 50
+  },
+  "triple-115": {
+   "pid": "1903656",
+   "frame": 52
+  },
+  "triple-116": {
+   "pid": "1903656",
+   "frame": 54
+  },
+  "triple-117": {
+   "pid": "1903656",
+   "frame": 56
+  },
+  "triple-118": {
+   "pid": "1903656",
+   "frame": 58
+  },
+  "triple-119": {
+   "pid": "1903656",
+   "frame": 60
+  },
+  "triple-120": {
+   "pid": "1903656",
+   "frame": 62
+  },
+  "fourfold-1": {
+   "pid": "1903659",
+   "frame": 4
+  },
+  "fourfold-2": {
+   "pid": "1903659",
+   "frame": 6
+  },
+  "fourfold-3": {
+   "pid": "1903659",
+   "frame": 8
+  },
+  "fourfold-4": {
+   "pid": "1903659",
+   "frame": 10
+  },
+  "fourfold-5": {
+   "pid": "1903659",
+   "frame": 12
+  },
+  "fourfold-6": {
+   "pid": "1903659",
+   "frame": 14
+  },
+  "fourfold-7": {
+   "pid": "1903659",
+   "frame": 16
+  },
+  "fourfold-8": {
+   "pid": "1903659",
+   "frame": 18
+  },
+  "fourfold-9": {
+   "pid": "1903659",
+   "frame": 20
+  },
+  "fourfold-10": {
+   "pid": "1903659",
+   "frame": 22
+  },
+  "fourfold-11": {
+   "pid": "1903659",
+   "frame": 24
+  },
+  "fourfold-12": {
+   "pid": "1903659",
+   "frame": 26
+  },
+  "fourfold-13": {
+   "pid": "1903659",
+   "frame": 28
+  },
+  "fourfold-14": {
+   "pid": "1903659",
+   "frame": 30
+  },
+  "fourfold-15": {
+   "pid": "1903659",
+   "frame": 32
+  },
+  "fourfold-16": {
+   "pid": "1903659",
+   "frame": 34
+  },
+  "fourfold-17": {
+   "pid": "1903659",
+   "frame": 36
+  },
+  "fourfold-18": {
+   "pid": "1903659",
+   "frame": 38
+  },
+  "fourfold-19": {
+   "pid": "1903659",
+   "frame": 40
+  },
+  "fourfold-20": {
+   "pid": "1903659",
+   "frame": 42
+  },
+  "fourfold-21": {
+   "pid": "1903659",
+   "frame": 44
+  },
+  "fourfold-22": {
+   "pid": "1903659",
+   "frame": 46
+  },
+  "fourfold-23": {
+   "pid": "1903659",
+   "frame": 48
+  },
+  "fourfold-24": {
+   "pid": "1903659",
+   "frame": 50
+  },
+  "fourfold-25": {
+   "pid": "1903659",
+   "frame": 52
+  },
+  "fourfold-26": {
+   "pid": "1903659",
+   "frame": 54
+  },
+  "fourfold-27": {
+   "pid": "1903659",
+   "frame": 56
+  },
+  "fourfold-28": {
+   "pid": "1903659",
+   "frame": 58
+  },
+  "fourfold-29": {
+   "pid": "1903659",
+   "frame": 60
+  },
+  "fourfold-30": {
+   "pid": "1903659",
+   "frame": 62
+  },
+  "fourfold-31": {
+   "pid": "1903664",
+   "frame": 4
+  },
+  "fourfold-32": {
+   "pid": "1903664",
+   "frame": 6
+  },
+  "fourfold-33": {
+   "pid": "1903664",
+   "frame": 8
+  },
+  "fourfold-34": {
+   "pid": "1903664",
+   "frame": 10
+  },
+  "fourfold-35": {
+   "pid": "1903664",
+   "frame": 12
+  },
+  "fourfold-36": {
+   "pid": "1903664",
+   "frame": 14
+  },
+  "fourfold-37": {
+   "pid": "1903664",
+   "frame": 16
+  },
+  "fourfold-38": {
+   "pid": "1903664",
+   "frame": 18
+  },
+  "fourfold-39": {
+   "pid": "1903664",
+   "frame": 20
+  },
+  "fourfold-40": {
+   "pid": "1903664",
+   "frame": 22
+  },
+  "fourfold-41": {
+   "pid": "1903664",
+   "frame": 24
+  },
+  "fourfold-42": {
+   "pid": "1903664",
+   "frame": 26
+  },
+  "fourfold-43": {
+   "pid": "1903664",
+   "frame": 28
+  },
+  "fourfold-44": {
+   "pid": "1903664",
+   "frame": 30
+  },
+  "fourfold-45": {
+   "pid": "1903664",
+   "frame": 32
+  },
+  "fourfold-46": {
+   "pid": "1903664",
+   "frame": 34
+  },
+  "fourfold-47": {
+   "pid": "1903664",
+   "frame": 36
+  },
+  "fourfold-48": {
+   "pid": "1903664",
+   "frame": 38
+  },
+  "fourfold-49": {
+   "pid": "1903664",
+   "frame": 40
+  },
+  "fourfold-50": {
+   "pid": "1903664",
+   "frame": 42
+  },
+  "fourfold-51": {
+   "pid": "1903664",
+   "frame": 44
+  },
+  "fourfold-52": {
+   "pid": "1903664",
+   "frame": 46
+  },
+  "fourfold-53": {
+   "pid": "1903664",
+   "frame": 48
+  },
+  "fourfold-54": {
+   "pid": "1903664",
+   "frame": 50
+  },
+  "fourfold-55": {
+   "pid": "1903664",
+   "frame": 52
+  },
+  "fourfold-56": {
+   "pid": "1903664",
+   "frame": 54
+  },
+  "fourfold-57": {
+   "pid": "1903664",
+   "frame": 56
+  },
+  "fourfold-58": {
+   "pid": "1903664",
+   "frame": 58
+  },
+  "fourfold-59": {
+   "pid": "1903664",
+   "frame": 60
+  },
+  "fourfold-60": {
+   "pid": "1903664",
+   "frame": 62
+  },
+  "fourfold-61": {
+   "pid": "1903667",
+   "frame": 4
+  },
+  "fourfold-62": {
+   "pid": "1903667",
+   "frame": 6
+  },
+  "fourfold-63": {
+   "pid": "1903667",
+   "frame": 8
+  },
+  "fourfold-64": {
+   "pid": "1903667",
+   "frame": 10
+  },
+  "fourfold-65": {
+   "pid": "1903667",
+   "frame": 12
+  },
+  "fourfold-66": {
+   "pid": "1903667",
+   "frame": 14
+  },
+  "fourfold-67": {
+   "pid": "1903667",
+   "frame": 16
+  },
+  "fourfold-68": {
+   "pid": "1903667",
+   "frame": 18
+  },
+  "fourfold-69": {
+   "pid": "1903667",
+   "frame": 20
+  },
+  "fourfold-70": {
+   "pid": "1903667",
+   "frame": 22
+  },
+  "fourfold-71": {
+   "pid": "1903667",
+   "frame": 24
+  },
+  "fourfold-72": {
+   "pid": "1903667",
+   "frame": 26
+  },
+  "fourfold-73": {
+   "pid": "1903667",
+   "frame": 28
+  },
+  "fourfold-74": {
+   "pid": "1903667",
+   "frame": 30
+  },
+  "fourfold-75": {
+   "pid": "1903667",
+   "frame": 32
+  },
+  "fourfold-76": {
+   "pid": "1903667",
+   "frame": 34
+  },
+  "fourfold-77": {
+   "pid": "1903667",
+   "frame": 36
+  },
+  "fourfold-78": {
+   "pid": "1903667",
+   "frame": 38
+  },
+  "fourfold-79": {
+   "pid": "1903667",
+   "frame": 40
+  },
+  "fourfold-80": {
+   "pid": "1903667",
+   "frame": 42
+  },
+  "fourfold-81": {
+   "pid": "1903667",
+   "frame": 44
+  },
+  "fourfold-82": {
+   "pid": "1903667",
+   "frame": 46
+  },
+  "fourfold-83": {
+   "pid": "1903667",
+   "frame": 48
+  },
+  "fourfold-84": {
+   "pid": "1903667",
+   "frame": 50
+  },
+  "fourfold-85": {
+   "pid": "1903667",
+   "frame": 52
+  },
+  "fourfold-86": {
+   "pid": "1903667",
+   "frame": 54
+  },
+  "fourfold-87": {
+   "pid": "1903667",
+   "frame": 56
+  },
+  "fourfold-88": {
+   "pid": "1903667",
+   "frame": 58
+  },
+  "fourfold-89": {
+   "pid": "1903667",
+   "frame": 60
+  },
+  "fourfold-90": {
+   "pid": "1903667",
+   "frame": 62
+  },
+  "fourfold-91": {
+   "pid": "1903671",
+   "frame": 4
+  },
+  "fourfold-92": {
+   "pid": "1903671",
+   "frame": 6
+  },
+  "fourfold-93": {
+   "pid": "1903671",
+   "frame": 8
+  },
+  "fourfold-94": {
+   "pid": "1903671",
+   "frame": 10
+  },
+  "fourfold-95": {
+   "pid": "1903671",
+   "frame": 12
+  },
+  "fourfold-96": {
+   "pid": "1903671",
+   "frame": 14
+  },
+  "fourfold-97": {
+   "pid": "1903671",
+   "frame": 16
+  },
+  "fourfold-98": {
+   "pid": "1903671",
+   "frame": 18
+  },
+  "fourfold-99": {
+   "pid": "1903671",
+   "frame": 20
+  },
+  "fourfold-100": {
+   "pid": "1903671",
+   "frame": 22
+  },
+  "fourfold-101": {
+   "pid": "1903671",
+   "frame": 24
+  },
+  "fourfold-102": {
+   "pid": "1903671",
+   "frame": 26
+  },
+  "fourfold-103": {
+   "pid": "1903671",
+   "frame": 28
+  },
+  "fourfold-104": {
+   "pid": "1903671",
+   "frame": 30
+  },
+  "fourfold-105": {
+   "pid": "1903671",
+   "frame": 32
+  },
+  "fourfold-106": {
+   "pid": "1903671",
+   "frame": 34
+  },
+  "fourfold-107": {
+   "pid": "1903671",
+   "frame": 36
+  },
+  "fourfold-108": {
+   "pid": "1903671",
+   "frame": 38
+  },
+  "fourfold-109": {
+   "pid": "1903671",
+   "frame": 40
+  },
+  "fourfold-110": {
+   "pid": "1903671",
+   "frame": 42
+  },
+  "fourfold-111": {
+   "pid": "1903671",
+   "frame": 44
+  },
+  "fourfold-112": {
+   "pid": "1903671",
+   "frame": 46
+  },
+  "fourfold-113": {
+   "pid": "1903671",
+   "frame": 48
+  },
+  "fourfold-114": {
+   "pid": "1903671",
+   "frame": 50
+  },
+  "fourfold-115": {
+   "pid": "1903671",
+   "frame": 52
+  },
+  "fourfold-116": {
+   "pid": "1903671",
+   "frame": 54
+  },
+  "fourfold-117": {
+   "pid": "1903671",
+   "frame": 56
+  },
+  "fourfold-118": {
+   "pid": "1903671",
+   "frame": 58
+  },
+  "fourfold-119": {
+   "pid": "1903671",
+   "frame": 60
+  },
+  "fourfold-120": {
+   "pid": "1903671",
+   "frame": 62
+  }
+ },
+ "a-first": {
+  "pair-1": {
+   "pid": "1191854",
+   "frame": 2,
+   "window": "LT"
+  },
+  "pair-2": {
+   "pid": "1191854",
+   "frame": 2,
+   "window": "LB"
+  },
+  "pair-3": {
+   "pid": "1191854",
+   "frame": 3,
+   "window": "RT"
+  },
+  "pair-4": {
+   "pid": "1191854",
+   "frame": 3,
+   "window": "RB"
+  },
+  "pair-5": {
+   "pid": "1191854",
+   "frame": 3,
+   "window": "LT"
+  },
+  "pair-6": {
+   "pid": "1191854",
+   "frame": 3,
+   "window": "LB"
+  },
+  "pair-7": {
+   "pid": "1191854",
+   "frame": 4,
+   "window": "RT"
+  },
+  "pair-8": {
+   "pid": "1191854",
+   "frame": 4,
+   "window": "RB"
+  },
+  "pair-9": {
+   "pid": "1191854",
+   "frame": 5,
+   "window": "LT"
+  },
+  "pair-10": {
+   "pid": "1191854",
+   "frame": 5,
+   "window": "LB"
+  },
+  "pair-11": {
+   "pid": "1191854",
+   "frame": 6,
+   "window": "RT"
+  },
+  "pair-12": {
+   "pid": "1191854",
+   "frame": 6,
+   "window": "RB"
+  },
+  "pair-13": {
+   "pid": "1191854",
+   "frame": 7,
+   "window": "LT"
+  },
+  "pair-14": {
+   "pid": "1191854",
+   "frame": 7,
+   "window": "LB"
+  },
+  "pair-15": {
+   "pid": "1191854",
+   "frame": 8,
+   "window": "RT"
+  },
+  "pair-16": {
+   "pid": "1191854",
+   "frame": 8,
+   "window": "RB"
+  },
+  "pair-17": {
+   "pid": "1191854",
+   "frame": 9,
+   "window": "LT"
+  },
+  "pair-18": {
+   "pid": "1191854",
+   "frame": 9,
+   "window": "LB"
+  },
+  "pair-19": {
+   "pid": "1191854",
+   "frame": 10,
+   "window": "RT"
+  },
+  "pair-20": {
+   "pid": "1191854",
+   "frame": 10,
+   "window": "RB"
+  },
+  "pair-21": {
+   "pid": "1191854",
+   "frame": 11,
+   "window": "LT"
+  },
+  "pair-22": {
+   "pid": "1191854",
+   "frame": 11,
+   "window": "LB"
+  },
+  "pair-23": {
+   "pid": "1191854",
+   "frame": 12,
+   "window": "RT"
+  },
+  "pair-24": {
+   "pid": "1191854",
+   "frame": 12,
+   "window": "RB"
+  },
+  "pair-25": {
+   "pid": "1191854",
+   "frame": 13,
+   "window": "LT"
+  },
+  "pair-26": {
+   "pid": "1191854",
+   "frame": 13,
+   "window": "LB"
+  },
+  "pair-27": {
+   "pid": "1191854",
+   "frame": 14,
+   "window": "RT"
+  },
+  "pair-28": {
+   "pid": "1191854",
+   "frame": 14,
+   "window": "RB"
+  },
+  "pair-29": {
+   "pid": "1191854",
+   "frame": 15,
+   "window": "LT"
+  },
+  "pair-30": {
+   "pid": "1191854",
+   "frame": 15,
+   "window": "LB"
+  },
+  "pair-31": {
+   "pid": "1191854",
+   "frame": 16,
+   "window": "RT"
+  },
+  "pair-32": {
+   "pid": "1191854",
+   "frame": 16,
+   "window": "RB"
+  },
+  "pair-33": {
+   "pid": "1191854",
+   "frame": 17,
+   "window": "LT"
+  },
+  "pair-34": {
+   "pid": "1191854",
+   "frame": 17,
+   "window": "LB"
+  },
+  "pair-35": {
+   "pid": "1191854",
+   "frame": 18,
+   "window": "RT"
+  },
+  "pair-36": {
+   "pid": "1191854",
+   "frame": 18,
+   "window": "RB"
+  },
+  "pair-37": {
+   "pid": "1191854",
+   "frame": 19,
+   "window": "LT"
+  },
+  "pair-38": {
+   "pid": "1191854",
+   "frame": 19,
+   "window": "LB"
+  },
+  "pair-39": {
+   "pid": "1191854",
+   "frame": 20,
+   "window": "RT"
+  },
+  "pair-40": {
+   "pid": "1191854",
+   "frame": 20,
+   "window": "RB"
+  },
+  "pair-41": {
+   "pid": "1191854",
+   "frame": 21,
+   "window": "LT"
+  },
+  "pair-42": {
+   "pid": "1191854",
+   "frame": 21,
+   "window": "LB"
+  },
+  "pair-43": {
+   "pid": "1191854",
+   "frame": 22,
+   "window": "RT"
+  },
+  "pair-44": {
+   "pid": "1191854",
+   "frame": 22,
+   "window": "RB"
+  },
+  "pair-45": {
+   "pid": "1191854",
+   "frame": 23,
+   "window": "LT"
+  },
+  "pair-46": {
+   "pid": "1191854",
+   "frame": 23,
+   "window": "LB"
+  },
+  "pair-47": {
+   "pid": "1191854",
+   "frame": 24,
+   "window": "RT"
+  },
+  "pair-48": {
+   "pid": "1191854",
+   "frame": 24,
+   "window": "RB"
+  },
+  "pair-49": {
+   "pid": "1191854",
+   "frame": 25,
+   "window": "LT"
+  },
+  "pair-50": {
+   "pid": "1191854",
+   "frame": 25,
+   "window": "LB"
+  },
+  "pair-51": {
+   "pid": "1191854",
+   "frame": 26,
+   "window": "RT"
+  },
+  "pair-52": {
+   "pid": "1191854",
+   "frame": 26,
+   "window": "RB"
+  },
+  "pair-53": {
+   "pid": "1191854",
+   "frame": 27,
+   "window": "LT"
+  },
+  "pair-54": {
+   "pid": "1191854",
+   "frame": 27,
+   "window": "LB"
+  },
+  "pair-55": {
+   "pid": "1191854",
+   "frame": 28,
+   "window": "RT"
+  },
+  "pair-56": {
+   "pid": "1191854",
+   "frame": 28,
+   "window": "RB"
+  },
+  "pair-57": {
+   "pid": "1191854",
+   "frame": 29,
+   "window": "LT"
+  },
+  "pair-58": {
+   "pid": "1191854",
+   "frame": 29,
+   "window": "LB"
+  },
+  "pair-59": {
+   "pid": "1191854",
+   "frame": 30,
+   "window": "RT"
+  },
+  "pair-60": {
+   "pid": "1191854",
+   "frame": 30,
+   "window": "RB"
+  },
+  "pair-61": {
+   "pid": "1191860",
+   "frame": 2,
+   "window": "LT"
+  },
+  "pair-62": {
+   "pid": "1191860",
+   "frame": 2,
+   "window": "LB"
+  },
+  "pair-63": {
+   "pid": "1191860",
+   "frame": 3,
+   "window": "RT"
+  },
+  "pair-64": {
+   "pid": "1191860",
+   "frame": 3,
+   "window": "RB"
+  },
+  "pair-65": {
+   "pid": "1191860",
+   "frame": 3,
+   "window": "LT"
+  },
+  "pair-66": {
+   "pid": "1191860",
+   "frame": 3,
+   "window": "LB"
+  },
+  "pair-67": {
+   "pid": "1191860",
+   "frame": 4,
+   "window": "RT"
+  },
+  "pair-68": {
+   "pid": "1191860",
+   "frame": 4,
+   "window": "RB"
+  },
+  "pair-69": {
+   "pid": "1191860",
+   "frame": 4,
+   "window": "LT"
+  },
+  "pair-70": {
+   "pid": "1191860",
+   "frame": 4,
+   "window": "LB"
+  },
+  "pair-71": {
+   "pid": "1191860",
+   "frame": 5,
+   "window": "RT"
+  },
+  "pair-72": {
+   "pid": "1191860",
+   "frame": 5,
+   "window": "RB"
+  },
+  "pair-73": {
+   "pid": "1191860",
+   "frame": 5,
+   "window": "LT"
+  },
+  "pair-74": {
+   "pid": "1191860",
+   "frame": 5,
+   "window": "LB"
+  },
+  "pair-75": {
+   "pid": "1191860",
+   "frame": 6,
+   "window": "RT"
+  },
+  "pair-76": {
+   "pid": "1191860",
+   "frame": 6,
+   "window": "RB"
+  },
+  "pair-77": {
+   "pid": "1191860",
+   "frame": 6,
+   "window": "LT"
+  },
+  "pair-78": {
+   "pid": "1191860",
+   "frame": 6,
+   "window": "LB"
+  },
+  "pair-79": {
+   "pid": "1191860",
+   "frame": 7,
+   "window": "RT"
+  },
+  "pair-80": {
+   "pid": "1191860",
+   "frame": 7,
+   "window": "RB"
+  },
+  "pair-81": {
+   "pid": "1191860",
+   "frame": 8,
+   "window": "LT"
+  },
+  "pair-82": {
+   "pid": "1191860",
+   "frame": 8,
+   "window": "LB"
+  },
+  "pair-83": {
+   "pid": "1191860",
+   "frame": 9,
+   "window": "RT"
+  },
+  "pair-84": {
+   "pid": "1191860",
+   "frame": 9,
+   "window": "RB"
+  },
+  "pair-85": {
+   "pid": "1191860",
+   "frame": 10,
+   "window": "LT"
+  },
+  "pair-86": {
+   "pid": "1191860",
+   "frame": 10,
+   "window": "LB"
+  },
+  "pair-87": {
+   "pid": "1191860",
+   "frame": 11,
+   "window": "RT"
+  },
+  "pair-88": {
+   "pid": "1191860",
+   "frame": 11,
+   "window": "RB"
+  },
+  "pair-89": {
+   "pid": "1191860",
+   "frame": 12,
+   "window": "LT"
+  },
+  "pair-90": {
+   "pid": "1191860",
+   "frame": 12,
+   "window": "LB"
+  },
+  "pair-91": {
+   "pid": "1191860",
+   "frame": 13,
+   "window": "RT"
+  },
+  "pair-92": {
+   "pid": "1191860",
+   "frame": 13,
+   "window": "RB"
+  },
+  "pair-93": {
+   "pid": "1191860",
+   "frame": 14,
+   "window": "LT"
+  },
+  "pair-94": {
+   "pid": "1191860",
+   "frame": 14,
+   "window": "LB"
+  },
+  "pair-95": {
+   "pid": "1191860",
+   "frame": 15,
+   "window": "RT"
+  },
+  "pair-96": {
+   "pid": "1191860",
+   "frame": 15,
+   "window": "RB"
+  },
+  "pair-97": {
+   "pid": "1191860",
+   "frame": 16,
+   "window": "LT"
+  },
+  "pair-98": {
+   "pid": "1191860",
+   "frame": 16,
+   "window": "LB"
+  },
+  "pair-99": {
+   "pid": "1191860",
+   "frame": 17,
+   "window": "RT"
+  },
+  "pair-100": {
+   "pid": "1191860",
+   "frame": 17,
+   "window": "RB"
+  },
+  "pair-101": {
+   "pid": "1191860",
+   "frame": 18,
+   "window": "LT"
+  },
+  "pair-102": {
+   "pid": "1191860",
+   "frame": 18,
+   "window": "LB"
+  },
+  "pair-103": {
+   "pid": "1191860",
+   "frame": 19,
+   "window": "RT"
+  },
+  "pair-104": {
+   "pid": "1191860",
+   "frame": 19,
+   "window": "RB"
+  },
+  "pair-105": {
+   "pid": "1191860",
+   "frame": 20,
+   "window": "LT"
+  },
+  "pair-106": {
+   "pid": "1191860",
+   "frame": 20,
+   "window": "LB"
+  },
+  "pair-107": {
+   "pid": "1191860",
+   "frame": 21,
+   "window": "RT"
+  },
+  "pair-108": {
+   "pid": "1191860",
+   "frame": 21,
+   "window": "RB"
+  },
+  "pair-109": {
+   "pid": "1191860",
+   "frame": 21,
+   "window": "LT"
+  },
+  "pair-110": {
+   "pid": "1191860",
+   "frame": 21,
+   "window": "LB"
+  },
+  "pair-111": {
+   "pid": "1191860",
+   "frame": 22,
+   "window": "RT"
+  },
+  "pair-112": {
+   "pid": "1191860",
+   "frame": 22,
+   "window": "RB"
+  },
+  "pair-113": {
+   "pid": "1191860",
+   "frame": 23,
+   "window": "LT"
+  },
+  "pair-114": {
+   "pid": "1191860",
+   "frame": 23,
+   "window": "LB"
+  },
+  "pair-115": {
+   "pid": "1191860",
+   "frame": 24,
+   "window": "RT"
+  },
+  "pair-116": {
+   "pid": "1191860",
+   "frame": 24,
+   "window": "RB"
+  },
+  "pair-117": {
+   "pid": "1191860",
+   "frame": 25,
+   "window": "LT"
+  },
+  "pair-118": {
+   "pid": "1191860",
+   "frame": 25,
+   "window": "LB"
+  },
+  "pair-119": {
+   "pid": "1191860",
+   "frame": 26,
+   "window": "RT"
+  },
+  "pair-120": {
+   "pid": "1191860",
+   "frame": 26,
+   "window": "RB"
+  },
+  "triple-1": {
+   "pid": "1191862",
+   "frame": 2,
+   "window": "LT"
+  },
+  "triple-2": {
+   "pid": "1191862",
+   "frame": 2,
+   "window": "LB"
+  },
+  "triple-3": {
+   "pid": "1191862",
+   "frame": 3,
+   "window": "RT"
+  },
+  "triple-4": {
+   "pid": "1191862",
+   "frame": 3,
+   "window": "RB"
+  },
+  "triple-5": {
+   "pid": "1191862",
+   "frame": 3,
+   "window": "LT"
+  },
+  "triple-6": {
+   "pid": "1191862",
+   "frame": 3,
+   "window": "LB"
+  },
+  "triple-7": {
+   "pid": "1191862",
+   "frame": 4,
+   "window": "RT"
+  },
+  "triple-8": {
+   "pid": "1191862",
+   "frame": 4,
+   "window": "RB"
+  },
+  "triple-9": {
+   "pid": "1191862",
+   "frame": 5,
+   "window": "LT"
+  },
+  "triple-10": {
+   "pid": "1191862",
+   "frame": 5,
+   "window": "LB"
+  },
+  "triple-11": {
+   "pid": "1191862",
+   "frame": 6,
+   "window": "RT"
+  },
+  "triple-12": {
+   "pid": "1191862",
+   "frame": 6,
+   "window": "RB"
+  },
+  "triple-13": {
+   "pid": "1191862",
+   "frame": 7,
+   "window": "LT"
+  },
+  "triple-14": {
+   "pid": "1191862",
+   "frame": 7,
+   "window": "LB"
+  },
+  "triple-15": {
+   "pid": "1191862",
+   "frame": 8,
+   "window": "RT"
+  },
+  "triple-16": {
+   "pid": "1191862",
+   "frame": 8,
+   "window": "RB"
+  },
+  "triple-17": {
+   "pid": "1191862",
+   "frame": 9,
+   "window": "LT"
+  },
+  "triple-18": {
+   "pid": "1191862",
+   "frame": 9,
+   "window": "LB"
+  },
+  "triple-19": {
+   "pid": "1191862",
+   "frame": 10,
+   "window": "RT"
+  },
+  "triple-20": {
+   "pid": "1191862",
+   "frame": 10,
+   "window": "RB"
+  },
+  "triple-21": {
+   "pid": "1191862",
+   "frame": 11,
+   "window": "LT"
+  },
+  "triple-22": {
+   "pid": "1191862",
+   "frame": 11,
+   "window": "LB"
+  },
+  "triple-23": {
+   "pid": "1191862",
+   "frame": 12,
+   "window": "RT"
+  },
+  "triple-24": {
+   "pid": "1191862",
+   "frame": 12,
+   "window": "RB"
+  },
+  "triple-25": {
+   "pid": "1191862",
+   "frame": 13,
+   "window": "LT"
+  },
+  "triple-26": {
+   "pid": "1191862",
+   "frame": 13,
+   "window": "LB"
+  },
+  "triple-27": {
+   "pid": "1191862",
+   "frame": 14,
+   "window": "RT"
+  },
+  "triple-28": {
+   "pid": "1191862",
+   "frame": 14,
+   "window": "RB"
+  },
+  "triple-29": {
+   "pid": "1191862",
+   "frame": 15,
+   "window": "LT"
+  },
+  "triple-30": {
+   "pid": "1191862",
+   "frame": 15,
+   "window": "LB"
+  },
+  "triple-31": {
+   "pid": "1191862",
+   "frame": 16,
+   "window": "RT"
+  },
+  "triple-32": {
+   "pid": "1191862",
+   "frame": 16,
+   "window": "RB"
+  },
+  "triple-33": {
+   "pid": "1191862",
+   "frame": 17,
+   "window": "LT"
+  },
+  "triple-34": {
+   "pid": "1191862",
+   "frame": 17,
+   "window": "LB"
+  },
+  "triple-35": {
+   "pid": "1191862",
+   "frame": 18,
+   "window": "RT"
+  },
+  "triple-36": {
+   "pid": "1191862",
+   "frame": 18,
+   "window": "RB"
+  },
+  "triple-37": {
+   "pid": "1191862",
+   "frame": 19,
+   "window": "LT"
+  },
+  "triple-38": {
+   "pid": "1191862",
+   "frame": 19,
+   "window": "LB"
+  },
+  "triple-39": {
+   "pid": "1191862",
+   "frame": 20,
+   "window": "RT"
+  },
+  "triple-40": {
+   "pid": "1191862",
+   "frame": 20,
+   "window": "RB"
+  },
+  "triple-41": {
+   "pid": "1191862",
+   "frame": 21,
+   "window": "LT"
+  },
+  "triple-42": {
+   "pid": "1191862",
+   "frame": 21,
+   "window": "LB"
+  },
+  "triple-43": {
+   "pid": "1191862",
+   "frame": 22,
+   "window": "RT"
+  },
+  "triple-44": {
+   "pid": "1191862",
+   "frame": 22,
+   "window": "RB"
+  },
+  "triple-45": {
+   "pid": "1191862",
+   "frame": 23,
+   "window": "LT"
+  },
+  "triple-46": {
+   "pid": "1191862",
+   "frame": 23,
+   "window": "LB"
+  },
+  "triple-47": {
+   "pid": "1191862",
+   "frame": 24,
+   "window": "RT"
+  },
+  "triple-48": {
+   "pid": "1191862",
+   "frame": 24,
+   "window": "RB"
+  },
+  "triple-49": {
+   "pid": "1191862",
+   "frame": 25,
+   "window": "LT"
+  },
+  "triple-50": {
+   "pid": "1191862",
+   "frame": 25,
+   "window": "LB"
+  },
+  "triple-51": {
+   "pid": "1191862",
+   "frame": 26,
+   "window": "RT"
+  },
+  "triple-52": {
+   "pid": "1191862",
+   "frame": 26,
+   "window": "RB"
+  },
+  "triple-53": {
+   "pid": "1191862",
+   "frame": 27,
+   "window": "LT"
+  },
+  "triple-54": {
+   "pid": "1191862",
+   "frame": 27,
+   "window": "LB"
+  },
+  "triple-55": {
+   "pid": "1191862",
+   "frame": 28,
+   "window": "RT"
+  },
+  "triple-56": {
+   "pid": "1191862",
+   "frame": 28,
+   "window": "RB"
+  },
+  "triple-57": {
+   "pid": "1191862",
+   "frame": 29,
+   "window": "LT"
+  },
+  "triple-58": {
+   "pid": "1191862",
+   "frame": 29,
+   "window": "LB"
+  },
+  "triple-59": {
+   "pid": "1191862",
+   "frame": 30,
+   "window": "RT"
+  },
+  "triple-60": {
+   "pid": "1191862",
+   "frame": 30,
+   "window": "RB"
+  },
+  "triple-61": {
+   "pid": "1191866",
+   "frame": 2,
+   "window": "LT"
+  },
+  "triple-62": {
+   "pid": "1191866",
+   "frame": 2,
+   "window": "LB"
+  },
+  "triple-63": {
+   "pid": "1191866",
+   "frame": 3,
+   "window": "RT"
+  },
+  "triple-64": {
+   "pid": "1191866",
+   "frame": 3,
+   "window": "RB"
+  },
+  "triple-65": {
+   "pid": "1191866",
+   "frame": 4,
+   "window": "LT"
+  },
+  "triple-66": {
+   "pid": "1191866",
+   "frame": 4,
+   "window": "LB"
+  },
+  "triple-67": {
+   "pid": "1191866",
+   "frame": 5,
+   "window": "RT"
+  },
+  "triple-68": {
+   "pid": "1191866",
+   "frame": 5,
+   "window": "RB"
+  },
+  "triple-69": {
+   "pid": "1191866",
+   "frame": 6,
+   "window": "LT"
+  },
+  "triple-70": {
+   "pid": "1191866",
+   "frame": 6,
+   "window": "LB"
+  },
+  "triple-71": {
+   "pid": "1191866",
+   "frame": 7,
+   "window": "RT"
+  },
+  "triple-72": {
+   "pid": "1191866",
+   "frame": 7,
+   "window": "RB"
+  },
+  "triple-73": {
+   "pid": "1191866",
+   "frame": 10,
+   "window": "LT"
+  },
+  "triple-74": {
+   "pid": "1191866",
+   "frame": 10,
+   "window": "LB"
+  },
+  "triple-75": {
+   "pid": "1191866",
+   "frame": 11,
+   "window": "RT"
+  },
+  "triple-76": {
+   "pid": "1191866",
+   "frame": 11,
+   "window": "RB"
+  },
+  "triple-77": {
+   "pid": "1191866",
+   "frame": 12,
+   "window": "LT"
+  },
+  "triple-78": {
+   "pid": "1191866",
+   "frame": 12,
+   "window": "LB"
+  },
+  "triple-79": {
+   "pid": "1191866",
+   "frame": 13,
+   "window": "RT"
+  },
+  "triple-80": {
+   "pid": "1191866",
+   "frame": 13,
+   "window": "RB"
+  },
+  "triple-81": {
+   "pid": "1191866",
+   "frame": 14,
+   "window": "LT"
+  },
+  "triple-82": {
+   "pid": "1191866",
+   "frame": 14,
+   "window": "LB"
+  },
+  "triple-83": {
+   "pid": "1191866",
+   "frame": 15,
+   "window": "RT"
+  },
+  "triple-84": {
+   "pid": "1191866",
+   "frame": 15,
+   "window": "RB"
+  },
+  "triple-85": {
+   "pid": "1191866",
+   "frame": 15,
+   "window": "LT"
+  },
+  "triple-86": {
+   "pid": "1191866",
+   "frame": 15,
+   "window": "LB"
+  },
+  "triple-87": {
+   "pid": "1191866",
+   "frame": 16,
+   "window": "RT"
+  },
+  "triple-88": {
+   "pid": "1191866",
+   "frame": 16,
+   "window": "RB"
+  },
+  "triple-89": {
+   "pid": "1191866",
+   "frame": 17,
+   "window": "LT"
+  },
+  "triple-90": {
+   "pid": "1191866",
+   "frame": 17,
+   "window": "LB"
+  },
+  "triple-91": {
+   "pid": "1191866",
+   "frame": 18,
+   "window": "RT"
+  },
+  "triple-92": {
+   "pid": "1191866",
+   "frame": 18,
+   "window": "RB"
+  },
+  "triple-93": {
+   "pid": "1191866",
+   "frame": 19,
+   "window": "LT"
+  },
+  "triple-94": {
+   "pid": "1191866",
+   "frame": 19,
+   "window": "LB"
+  },
+  "triple-95": {
+   "pid": "1191866",
+   "frame": 20,
+   "window": "RT"
+  },
+  "triple-96": {
+   "pid": "1191866",
+   "frame": 20,
+   "window": "RB"
+  },
+  "triple-97": {
+   "pid": "1191866",
+   "frame": 20,
+   "window": "LT"
+  },
+  "triple-98": {
+   "pid": "1191866",
+   "frame": 20,
+   "window": "LB"
+  },
+  "triple-99": {
+   "pid": "1191866",
+   "frame": 21,
+   "window": "RT"
+  },
+  "triple-100": {
+   "pid": "1191866",
+   "frame": 21,
+   "window": "RB"
+  },
+  "triple-101": {
+   "pid": "1191866",
+   "frame": 22,
+   "window": "LT"
+  },
+  "triple-102": {
+   "pid": "1191866",
+   "frame": 22,
+   "window": "LB"
+  },
+  "triple-103": {
+   "pid": "1191866",
+   "frame": 23,
+   "window": "RT"
+  },
+  "triple-104": {
+   "pid": "1191866",
+   "frame": 23,
+   "window": "RB"
+  },
+  "triple-105": {
+   "pid": "1191866",
+   "frame": 24,
+   "window": "LT"
+  },
+  "triple-106": {
+   "pid": "1191866",
+   "frame": 24,
+   "window": "LB"
+  },
+  "triple-107": {
+   "pid": "1191866",
+   "frame": 25,
+   "window": "RT"
+  },
+  "triple-108": {
+   "pid": "1191866",
+   "frame": 25,
+   "window": "RB"
+  },
+  "triple-109": {
+   "pid": "1191866",
+   "frame": 26,
+   "window": "LT"
+  },
+  "triple-110": {
+   "pid": "1191866",
+   "frame": 26,
+   "window": "LB"
+  },
+  "triple-111": {
+   "pid": "1191866",
+   "frame": 27,
+   "window": "RT"
+  },
+  "triple-112": {
+   "pid": "1191866",
+   "frame": 27,
+   "window": "RB"
+  },
+  "triple-113": {
+   "pid": "1191866",
+   "frame": 28,
+   "window": "LT"
+  },
+  "triple-114": {
+   "pid": "1191866",
+   "frame": 28,
+   "window": "LB"
+  },
+  "triple-115": {
+   "pid": "1191866",
+   "frame": 29,
+   "window": "RT"
+  },
+  "triple-116": {
+   "pid": "1191866",
+   "frame": 29,
+   "window": "RB"
+  },
+  "triple-117": {
+   "pid": "1191866",
+   "frame": 30,
+   "window": "LT"
+  },
+  "triple-118": {
+   "pid": "1191866",
+   "frame": 30,
+   "window": "LB"
+  },
+  "triple-119": {
+   "pid": "1191866",
+   "frame": 31,
+   "window": "RT"
+  },
+  "triple-120": {
+   "pid": "1191866",
+   "frame": 31,
+   "window": "RB"
+  },
+  "fourfold-1": {
+   "pid": "1191868",
+   "frame": 2,
+   "window": "LT"
+  },
+  "fourfold-2": {
+   "pid": "1191868",
+   "frame": 2,
+   "window": "LB"
+  },
+  "fourfold-3": {
+   "pid": "1191868",
+   "frame": 3,
+   "window": "RT"
+  },
+  "fourfold-4": {
+   "pid": "1191868",
+   "frame": 3,
+   "window": "RB"
+  },
+  "fourfold-5": {
+   "pid": "1191868",
+   "frame": 4,
+   "window": "LT"
+  },
+  "fourfold-6": {
+   "pid": "1191868",
+   "frame": 4,
+   "window": "LB"
+  },
+  "fourfold-7": {
+   "pid": "1191868",
+   "frame": 5,
+   "window": "RT"
+  },
+  "fourfold-8": {
+   "pid": "1191868",
+   "frame": 5,
+   "window": "RB"
+  },
+  "fourfold-9": {
+   "pid": "1191868",
+   "frame": 6,
+   "window": "LT"
+  },
+  "fourfold-10": {
+   "pid": "1191868",
+   "frame": 6,
+   "window": "LB"
+  },
+  "fourfold-11": {
+   "pid": "1191868",
+   "frame": 7,
+   "window": "RT"
+  },
+  "fourfold-12": {
+   "pid": "1191868",
+   "frame": 7,
+   "window": "RB"
+  },
+  "fourfold-13": {
+   "pid": "1191868",
+   "frame": 8,
+   "window": "LT"
+  },
+  "fourfold-14": {
+   "pid": "1191868",
+   "frame": 8,
+   "window": "LB"
+  },
+  "fourfold-15": {
+   "pid": "1191868",
+   "frame": 9,
+   "window": "RT"
+  },
+  "fourfold-16": {
+   "pid": "1191868",
+   "frame": 9,
+   "window": "RB"
+  },
+  "fourfold-17": {
+   "pid": "1191868",
+   "frame": 10,
+   "window": "LT"
+  },
+  "fourfold-18": {
+   "pid": "1191868",
+   "frame": 10,
+   "window": "LB"
+  },
+  "fourfold-19": {
+   "pid": "1191868",
+   "frame": 11,
+   "window": "RT"
+  },
+  "fourfold-20": {
+   "pid": "1191868",
+   "frame": 11,
+   "window": "RB"
+  },
+  "fourfold-21": {
+   "pid": "1191868",
+   "frame": 12,
+   "window": "LT"
+  },
+  "fourfold-22": {
+   "pid": "1191868",
+   "frame": 12,
+   "window": "LB"
+  },
+  "fourfold-23": {
+   "pid": "1191868",
+   "frame": 13,
+   "window": "RT"
+  },
+  "fourfold-24": {
+   "pid": "1191868",
+   "frame": 13,
+   "window": "RB"
+  },
+  "fourfold-25": {
+   "pid": "1191868",
+   "frame": 14,
+   "window": "LT"
+  },
+  "fourfold-26": {
+   "pid": "1191868",
+   "frame": 14,
+   "window": "LB"
+  },
+  "fourfold-27": {
+   "pid": "1191868",
+   "frame": 15,
+   "window": "RT"
+  },
+  "fourfold-28": {
+   "pid": "1191868",
+   "frame": 15,
+   "window": "RB"
+  },
+  "fourfold-29": {
+   "pid": "1191868",
+   "frame": 16,
+   "window": "LT"
+  },
+  "fourfold-30": {
+   "pid": "1191868",
+   "frame": 16,
+   "window": "LB"
+  },
+  "fourfold-31": {
+   "pid": "1191868",
+   "frame": 17,
+   "window": "RT"
+  },
+  "fourfold-32": {
+   "pid": "1191868",
+   "frame": 17,
+   "window": "RB"
+  },
+  "fourfold-33": {
+   "pid": "1191868",
+   "frame": 18,
+   "window": "LT"
+  },
+  "fourfold-34": {
+   "pid": "1191868",
+   "frame": 18,
+   "window": "LB"
+  },
+  "fourfold-35": {
+   "pid": "1191868",
+   "frame": 19,
+   "window": "RT"
+  },
+  "fourfold-36": {
+   "pid": "1191868",
+   "frame": 19,
+   "window": "RB"
+  },
+  "fourfold-37": {
+   "pid": "1191868",
+   "frame": 20,
+   "window": "LT"
+  },
+  "fourfold-38": {
+   "pid": "1191868",
+   "frame": 20,
+   "window": "LB"
+  },
+  "fourfold-39": {
+   "pid": "1191868",
+   "frame": 21,
+   "window": "RT"
+  },
+  "fourfold-40": {
+   "pid": "1191868",
+   "frame": 21,
+   "window": "RB"
+  },
+  "fourfold-41": {
+   "pid": "1191868",
+   "frame": 22,
+   "window": "LT"
+  },
+  "fourfold-42": {
+   "pid": "1191868",
+   "frame": 22,
+   "window": "LB"
+  },
+  "fourfold-43": {
+   "pid": "1191868",
+   "frame": 23,
+   "window": "RT"
+  },
+  "fourfold-44": {
+   "pid": "1191868",
+   "frame": 23,
+   "window": "RB"
+  },
+  "fourfold-45": {
+   "pid": "1191868",
+   "frame": 24,
+   "window": "LT"
+  },
+  "fourfold-46": {
+   "pid": "1191868",
+   "frame": 24,
+   "window": "LB"
+  },
+  "fourfold-47": {
+   "pid": "1191868",
+   "frame": 25,
+   "window": "RT"
+  },
+  "fourfold-48": {
+   "pid": "1191868",
+   "frame": 25,
+   "window": "RB"
+  },
+  "fourfold-49": {
+   "pid": "1191868",
+   "frame": 26,
+   "window": "LT"
+  },
+  "fourfold-50": {
+   "pid": "1191868",
+   "frame": 26,
+   "window": "LB"
+  },
+  "fourfold-51": {
+   "pid": "1191868",
+   "frame": 27,
+   "window": "RT"
+  },
+  "fourfold-52": {
+   "pid": "1191868",
+   "frame": 27,
+   "window": "RB"
+  },
+  "fourfold-53": {
+   "pid": "1191868",
+   "frame": 28,
+   "window": "LT"
+  },
+  "fourfold-54": {
+   "pid": "1191868",
+   "frame": 28,
+   "window": "LB"
+  },
+  "fourfold-55": {
+   "pid": "1191868",
+   "frame": 29,
+   "window": "RT"
+  },
+  "fourfold-56": {
+   "pid": "1191868",
+   "frame": 29,
+   "window": "RB"
+  },
+  "fourfold-57": {
+   "pid": "1191874",
+   "frame": 2,
+   "window": "LT"
+  },
+  "fourfold-58": {
+   "pid": "1191874",
+   "frame": 2,
+   "window": "LB"
+  },
+  "fourfold-59": {
+   "pid": "1191874",
+   "frame": 3,
+   "window": "RT"
+  },
+  "fourfold-60": {
+   "pid": "1191874",
+   "frame": 3,
+   "window": "RB"
+  },
+  "fourfold-61": {
+   "pid": "1191874",
+   "frame": 3,
+   "window": "LT"
+  },
+  "fourfold-62": {
+   "pid": "1191874",
+   "frame": 3,
+   "window": "LB"
+  },
+  "fourfold-63": {
+   "pid": "1191874",
+   "frame": 4,
+   "window": "RT"
+  },
+  "fourfold-64": {
+   "pid": "1191874",
+   "frame": 4,
+   "window": "RB"
+  },
+  "fourfold-65": {
+   "pid": "1191874",
+   "frame": 4,
+   "window": "LT"
+  },
+  "fourfold-66": {
+   "pid": "1191874",
+   "frame": 4,
+   "window": "LB"
+  },
+  "fourfold-67": {
+   "pid": "1191874",
+   "frame": 5,
+   "window": "RT"
+  },
+  "fourfold-68": {
+   "pid": "1191874",
+   "frame": 5,
+   "window": "RB"
+  },
+  "fourfold-69": {
+   "pid": "1191874",
+   "frame": 5,
+   "window": "LT"
+  },
+  "fourfold-70": {
+   "pid": "1191874",
+   "frame": 5,
+   "window": "LB"
+  },
+  "fourfold-71": {
+   "pid": "1191874",
+   "frame": 6,
+   "window": "RT"
+  },
+  "fourfold-72": {
+   "pid": "1191874",
+   "frame": 6,
+   "window": "RB"
+  },
+  "fourfold-73": {
+   "pid": "1191874",
+   "frame": 6,
+   "window": "LT"
+  },
+  "fourfold-74": {
+   "pid": "1191874",
+   "frame": 6,
+   "window": "LB"
+  },
+  "fourfold-75": {
+   "pid": "1191874",
+   "frame": 7,
+   "window": "RT"
+  },
+  "fourfold-76": {
+   "pid": "1191874",
+   "frame": 7,
+   "window": "RB"
+  },
+  "fourfold-77": {
+   "pid": "1191874",
+   "frame": 7,
+   "window": "LT"
+  },
+  "fourfold-78": {
+   "pid": "1191874",
+   "frame": 7,
+   "window": "LB"
+  },
+  "fourfold-79": {
+   "pid": "1191874",
+   "frame": 8,
+   "window": "RT"
+  },
+  "fourfold-80": {
+   "pid": "1191874",
+   "frame": 8,
+   "window": "RB"
+  },
+  "fourfold-81": {
+   "pid": "1191874",
+   "frame": 8,
+   "window": "LT"
+  },
+  "fourfold-82": {
+   "pid": "1191874",
+   "frame": 8,
+   "window": "LB"
+  },
+  "fourfold-83": {
+   "pid": "1191874",
+   "frame": 9,
+   "window": "RT"
+  },
+  "fourfold-84": {
+   "pid": "1191874",
+   "frame": 9,
+   "window": "RB"
+  },
+  "fourfold-85": {
+   "pid": "1191874",
+   "frame": 9,
+   "window": "LT"
+  },
+  "fourfold-86": {
+   "pid": "1191874",
+   "frame": 9,
+   "window": "LB"
+  },
+  "fourfold-87": {
+   "pid": "1191874",
+   "frame": 10,
+   "window": "RT"
+  },
+  "fourfold-88": {
+   "pid": "1191874",
+   "frame": 10,
+   "window": "RB"
+  },
+  "fourfold-89": {
+   "pid": "1191874",
+   "frame": 10,
+   "window": "LT"
+  },
+  "fourfold-90": {
+   "pid": "1191874",
+   "frame": 10,
+   "window": "LB"
+  },
+  "fourfold-91": {
+   "pid": "1191874",
+   "frame": 11,
+   "window": "RT"
+  },
+  "fourfold-92": {
+   "pid": "1191874",
+   "frame": 11,
+   "window": "RB"
+  },
+  "fourfold-93": {
+   "pid": "1191874",
+   "frame": 11,
+   "window": "LT"
+  },
+  "fourfold-94": {
+   "pid": "1191874",
+   "frame": 11,
+   "window": "LB"
+  },
+  "fourfold-95": {
+   "pid": "1191874",
+   "frame": 12,
+   "window": "RT"
+  },
+  "fourfold-96": {
+   "pid": "1191874",
+   "frame": 12,
+   "window": "RB"
+  },
+  "fourfold-97": {
+   "pid": "1191874",
+   "frame": 12,
+   "window": "LT"
+  },
+  "fourfold-98": {
+   "pid": "1191874",
+   "frame": 12,
+   "window": "LB"
+  },
+  "fourfold-99": {
+   "pid": "1191874",
+   "frame": 13,
+   "window": "RT"
+  },
+  "fourfold-100": {
+   "pid": "1191874",
+   "frame": 13,
+   "window": "RB"
+  },
+  "fourfold-101": {
+   "pid": "1191874",
+   "frame": 13,
+   "window": "LT"
+  },
+  "fourfold-102": {
+   "pid": "1191874",
+   "frame": 13,
+   "window": "LB"
+  },
+  "fourfold-103": {
+   "pid": "1191874",
+   "frame": 14,
+   "window": "RT"
+  },
+  "fourfold-104": {
+   "pid": "1191874",
+   "frame": 14,
+   "window": "RB"
+  },
+  "fourfold-105": {
+   "pid": "1191874",
+   "frame": 14,
+   "window": "LT"
+  },
+  "fourfold-106": {
+   "pid": "1191874",
+   "frame": 14,
+   "window": "LB"
+  },
+  "fourfold-107": {
+   "pid": "1191874",
+   "frame": 15,
+   "window": "RT"
+  },
+  "fourfold-108": {
+   "pid": "1191874",
+   "frame": 15,
+   "window": "RB"
+  }
+ },
+ "b-cased": {
+  "card-1": {
+   "pid": "1903615",
+   "frame": 3
+  },
+  "card-2": {
+   "pid": "1903615",
+   "frame": 5
+  },
+  "card-3": {
+   "pid": "1903615",
+   "frame": 7
+  },
+  "card-4": {
+   "pid": "1903615",
+   "frame": 9
+  },
+  "card-5": {
+   "pid": "1903615",
+   "frame": 11
+  },
+  "card-6": {
+   "pid": "1903615",
+   "frame": 13
+  },
+  "card-7": {
+   "pid": "1903616",
+   "frame": 3
+  },
+  "card-8": {
+   "pid": "1903616",
+   "frame": 5
+  },
+  "card-9": {
+   "pid": "1903616",
+   "frame": 7
+  },
+  "card-10": {
+   "pid": "1903616",
+   "frame": 9
+  },
+  "card-11": {
+   "pid": "1903616",
+   "frame": 11
+  },
+  "card-12": {
+   "pid": "1903616",
+   "frame": 13
+  },
+  "card-13": {
+   "pid": "1903619",
+   "frame": 3
+  },
+  "card-14": {
+   "pid": "1903619",
+   "frame": 5
+  },
+  "card-15": {
+   "pid": "1903619",
+   "frame": 7
+  },
+  "card-16": {
+   "pid": "1903619",
+   "frame": 9
+  },
+  "card-17": {
+   "pid": "1903619",
+   "frame": 11
+  },
+  "card-18": {
+   "pid": "1903619",
+   "frame": 13
+  },
+  "card-19": {
+   "pid": "1903620",
+   "frame": 3
+  },
+  "card-20": {
+   "pid": "1903620",
+   "frame": 5
+  },
+  "card-21": {
+   "pid": "1903620",
+   "frame": 7
+  },
+  "card-22": {
+   "pid": "1903620",
+   "frame": 9
+  },
+  "card-23": {
+   "pid": "1903620",
+   "frame": 11
+  },
+  "card-24": {
+   "pid": "1903620",
+   "frame": 13
+  },
+  "card-25": {
+   "pid": "1903621",
+   "frame": 3
+  },
+  "card-26": {
+   "pid": "1903621",
+   "frame": 5
+  },
+  "card-27": {
+   "pid": "1903621",
+   "frame": 7
+  },
+  "card-28": {
+   "pid": "1903621",
+   "frame": 9
+  },
+  "card-29": {
+   "pid": "1903621",
+   "frame": 11
+  },
+  "card-30": {
+   "pid": "1903621",
+   "frame": 13
+  },
+  "card-31": {
+   "pid": "1903623",
+   "frame": 3
+  },
+  "card-32": {
+   "pid": "1903623",
+   "frame": 5
+  },
+  "card-33": {
+   "pid": "1903623",
+   "frame": 7
+  },
+  "card-34": {
+   "pid": "1903623",
+   "frame": 9
+  },
+  "card-35": {
+   "pid": "1903623",
+   "frame": 11
+  },
+  "card-36": {
+   "pid": "1903623",
+   "frame": 13
+  },
+  "card-37": {
+   "pid": "1903626",
+   "frame": 3
+  },
+  "card-38": {
+   "pid": "1903626",
+   "frame": 5
+  },
+  "card-39": {
+   "pid": "1903626",
+   "frame": 7
+  },
+  "card-40": {
+   "pid": "1903626",
+   "frame": 9
+  },
+  "card-41": {
+   "pid": "1903626",
+   "frame": 11
+  },
+  "card-42": {
+   "pid": "1903626",
+   "frame": 13
+  },
+  "card-43": {
+   "pid": "1903627",
+   "frame": 3
+  },
+  "card-44": {
+   "pid": "1903627",
+   "frame": 5
+  },
+  "card-45": {
+   "pid": "1903627",
+   "frame": 7
+  },
+  "card-46": {
+   "pid": "1903627",
+   "frame": 9
+  },
+  "card-47": {
+   "pid": "1903627",
+   "frame": 11
+  },
+  "card-48": {
+   "pid": "1903627",
+   "frame": 13
+  },
+  "card-49": {
+   "pid": "1903629",
+   "frame": 3
+  },
+  "card-50": {
+   "pid": "1903629",
+   "frame": 5
+  },
+  "card-51": {
+   "pid": "1903629",
+   "frame": 7
+  },
+  "card-52": {
+   "pid": "1903629",
+   "frame": 9
+  },
+  "card-53": {
+   "pid": "1903629",
+   "frame": 11
+  },
+  "card-54": {
+   "pid": "1903629",
+   "frame": 13
+  },
+  "card-55": {
+   "pid": "1903632",
+   "frame": 3
+  },
+  "card-56": {
+   "pid": "1903632",
+   "frame": 5
+  },
+  "card-57": {
+   "pid": "1903632",
+   "frame": 7
+  },
+  "card-58": {
+   "pid": "1903632",
+   "frame": 9
+  },
+  "card-59": {
+   "pid": "1903632",
+   "frame": 11
+  },
+  "card-60": {
+   "pid": "1903632",
+   "frame": 13
+  },
+  "card-61": {
+   "pid": "1903634",
+   "frame": 3
+  },
+  "card-62": {
+   "pid": "1903634",
+   "frame": 5
+  },
+  "card-63": {
+   "pid": "1903634",
+   "frame": 7
+  },
+  "card-64": {
+   "pid": "1903634",
+   "frame": 9
+  },
+  "card-65": {
+   "pid": "1903634",
+   "frame": 11
+  },
+  "card-66": {
+   "pid": "1903634",
+   "frame": 13
+  },
+  "card-67": {
+   "pid": "1903635",
+   "frame": 3
+  },
+  "card-68": {
+   "pid": "1903635",
+   "frame": 5
+  },
+  "card-69": {
+   "pid": "1903635",
+   "frame": 7
+  },
+  "card-70": {
+   "pid": "1903635",
+   "frame": 9
+  },
+  "card-71": {
+   "pid": "1903635",
+   "frame": 11
+  },
+  "card-72": {
+   "pid": "1903635",
+   "frame": 13
+  }
+ },
+ "b-reprint": {
+  "card-1": {
+   "pid": "1191847",
+   "frame": 4
+  },
+  "card-2": {
+   "pid": "1191847",
+   "frame": 5
+  },
+  "card-3": {
+   "pid": "1191847",
+   "frame": 6
+  },
+  "card-4": {
+   "pid": "1191847",
+   "frame": 7
+  },
+  "card-5": {
+   "pid": "1191847",
+   "frame": 8
+  },
+  "card-6": {
+   "pid": "1191847",
+   "frame": 9
+  },
+  "card-7": {
+   "pid": "1191847",
+   "frame": 11
+  },
+  "card-8": {
+   "pid": "1191847",
+   "frame": 12
+  },
+  "card-9": {
+   "pid": "1191847",
+   "frame": 13
+  },
+  "card-10": {
+   "pid": "1191847",
+   "frame": 14
+  },
+  "card-11": {
+   "pid": "1191847",
+   "frame": 15
+  },
+  "card-12": {
+   "pid": "1191847",
+   "frame": 16
+  },
+  "card-25": {
+   "pid": "1191852",
+   "frame": 4
+  },
+  "card-26": {
+   "pid": "1191852",
+   "frame": 5
+  },
+  "card-27": {
+   "pid": "1191852",
+   "frame": 6
+  },
+  "card-28": {
+   "pid": "1191852",
+   "frame": 7
+  },
+  "card-29": {
+   "pid": "1191852",
+   "frame": 8
+  },
+  "card-30": {
+   "pid": "1191852",
+   "frame": 9
+  },
+  "card-31": {
+   "pid": "1191852",
+   "frame": 11
+  },
+  "card-32": {
+   "pid": "1191852",
+   "frame": 12
+  },
+  "card-33": {
+   "pid": "1191852",
+   "frame": 13
+  },
+  "card-34": {
+   "pid": "1191852",
+   "frame": 14
+  },
+  "card-35": {
+   "pid": "1191852",
+   "frame": 15
+  },
+  "card-36": {
+   "pid": "1191852",
+   "frame": 16
+  },
+  "card-37": {
+   "pid": "1191853",
+   "frame": 4
+  },
+  "card-38": {
+   "pid": "1191853",
+   "frame": 5
+  },
+  "card-39": {
+   "pid": "1191853",
+   "frame": 6
+  },
+  "card-40": {
+   "pid": "1191853",
+   "frame": 7
+  },
+  "card-41": {
+   "pid": "1191853",
+   "frame": 8
+  },
+  "card-42": {
+   "pid": "1191853",
+   "frame": 9
+  },
+  "card-43": {
+   "pid": "1191853",
+   "frame": 11
+  },
+  "card-44": {
+   "pid": "1191853",
+   "frame": 12
+  },
+  "card-45": {
+   "pid": "1191853",
+   "frame": 13
+  },
+  "card-46": {
+   "pid": "1191853",
+   "frame": 14
+  },
+  "card-47": {
+   "pid": "1191853",
+   "frame": 15
+  },
+  "card-48": {
+   "pid": "1191853",
+   "frame": 16
+  },
+  "card-49": {
+   "pid": "1191857",
+   "frame": 4
+  },
+  "card-50": {
+   "pid": "1191857",
+   "frame": 5
+  },
+  "card-51": {
+   "pid": "1191857",
+   "frame": 6
+  },
+  "card-52": {
+   "pid": "1191857",
+   "frame": 7
+  },
+  "card-53": {
+   "pid": "1191857",
+   "frame": 8
+  },
+  "card-54": {
+   "pid": "1191857",
+   "frame": 9
+  },
+  "card-55": {
+   "pid": "1191857",
+   "frame": 11
+  },
+  "card-56": {
+   "pid": "1191857",
+   "frame": 12
+  },
+  "card-57": {
+   "pid": "1191857",
+   "frame": 13
+  },
+  "card-58": {
+   "pid": "1191857",
+   "frame": 14
+  },
+  "card-59": {
+   "pid": "1191857",
+   "frame": 15
+  },
+  "card-60": {
+   "pid": "1191857",
+   "frame": 16
+  },
+  "card-61": {
+   "pid": "1191861",
+   "frame": 4
+  },
+  "card-62": {
+   "pid": "1191861",
+   "frame": 5
+  },
+  "card-63": {
+   "pid": "1191861",
+   "frame": 6
+  },
+  "card-64": {
+   "pid": "1191861",
+   "frame": 7
+  },
+  "card-65": {
+   "pid": "1191861",
+   "frame": 8
+  },
+  "card-66": {
+   "pid": "1191861",
+   "frame": 9
+  },
+  "card-67": {
+   "pid": "1191861",
+   "frame": 11
+  },
+  "card-68": {
+   "pid": "1191861",
+   "frame": 12
+  },
+  "card-69": {
+   "pid": "1191861",
+   "frame": 13
+  },
+  "card-70": {
+   "pid": "1191861",
+   "frame": 14
+  },
+  "card-71": {
+   "pid": "1191861",
+   "frame": 15
+  },
+  "card-72": {
+   "pid": "1191861",
+   "frame": 16
+  }
+ }
+}

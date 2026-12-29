@@ -1,0 +1,57 @@
+---
+import { kinds, lists } from "../lib/book";
+---
+
+<nav class="lists" aria-label="More ways into the book">
+  {kinds.map(({ kind, title }) => (
+    <section class={kind}>
+      <h2>{title}</h2>
+      <ul>{lists.filter(l => l.kind === kind).map(l => <li><a href={`/combinations/${l.id}`}>{l.name}</a> <span>{l.combinations.length}</span></li>)}</ul>
+    </section>
+  ))}
+</nav>
+
+<style>
+  .lists {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+    gap: 36px 32px;
+    padding: 48px var(--margin) 0;
+  }
+
+  h2 {
+    margin-bottom: 8px;
+    font: 700 23px/1.2 var(--display);
+  }
+
+  li {
+    position: relative;
+    display: flex;
+    margin: 0 -10px;
+    padding: 0 10px;
+    justify-content: space-between;
+    gap: 12px;
+    align-items: center;
+    min-height: 36px;
+  }
+
+  a {
+    color: var(--ink);
+  }
+
+  a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+
+  @media (hover: hover) {
+    li:hover {
+      background: rgb(130 85 56 / 0.14);
+    }
+  }
+
+  span {
+    color: var(--soft);
+  }
+</style>

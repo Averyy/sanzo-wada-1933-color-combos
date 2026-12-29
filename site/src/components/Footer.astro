@@ -1,0 +1,91 @@
+---
+const year = new Date().getFullYear();
+---
+
+<footer>
+  <p>© {year} Wada 1933</p>
+  <nav aria-label="More">
+    <a href="/method">How the colors were measured</a>
+    <a href="/data/wada.json">wada.json</a>
+    <a href="/data/colors.csv">colors.csv</a>
+    <a href="/llms.txt">llms.txt</a>
+  </nav>
+</footer>
+
+<style>
+  footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 40px;
+    margin: 72px var(--margin) 0;
+    padding: 12px 0 28px;
+    border-top: 1px solid var(--frame);
+    font-size: 16px;
+  }
+
+  p {
+    color: var(--soft);
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 28px;
+  }
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.25em;
+  }
+
+  a:hover {
+    text-decoration-thickness: 2px;
+  }
+
+  @media (max-width: 759.98px) {
+    footer {
+      flex-wrap: wrap-reverse;
+    }
+  }
+
+  @media (max-width: 559.98px) {
+    footer {
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      column-gap: 26px;
+      margin-top: 66px;
+      padding: 14px 0 24px;
+      font-size: 15px;
+    }
+
+    nav {
+      display: contents;
+    }
+
+    p {
+      order: 1;
+      margin-right: auto;
+    }
+
+    a:nth-child(n + 3) {
+      order: 2;
+    }
+  }
+
+  @media (min-width: 1000px) {
+    footer {
+      margin-top: calc(100 * var(--u));
+      font-size: calc(18 * var(--u));
+    }
+
+    nav {
+      column-gap: calc(34 * var(--u));
+    }
+  }
+</style>

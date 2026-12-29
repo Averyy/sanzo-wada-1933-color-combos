@@ -1,0 +1,247 @@
+@font-face {
+  font-family: "Old Standard";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/OldStandardTT-Italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Old Standard";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/OldStandardTT-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Old Standard";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/OldStandardTT-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Big Shoulders";
+  font-weight: 900;
+  font-display: swap;
+  src: url("../fonts/BigShouldersDisplay-Black.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Archivo";
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/Archivo-Medium.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  font-weight: 800;
+  font-display: swap;
+  src: url("../fonts/BricolageGrotesque-ExtraBold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Shippori Mincho";
+  font-weight: 800;
+  font-display: swap;
+  src: url("../fonts/ShipporiMinchoB1-ExtraBold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Shippori Names";
+  font-weight: 800;
+  font-display: swap;
+  src: url("../fonts/ShipporiMinchoB1-ExtraBold-Names.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Shippori Mincho";
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/ShipporiMinchoB1-Regular.woff2") format("woff2");
+}
+
+:root {
+  color-scheme: only light;
+  --paper: #f5e2cc;
+  --page: #fbeedc;
+  --ink: #34192e;
+  --soft: #5d443b;
+  --frame: #825538;
+  --blue: #3155bf;
+  --light: #fff8e6;
+  --squares: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" stroke="black" stroke-width="4"><path d="M2 12h26v26H2zM12 2h26v26H12z"/></svg>');
+  --u: 1px;
+  --margin: 20px;
+  --header: auto;
+  --display: "Old Standard", "Times New Roman", serif;
+  --heavy: "Big Shoulders", Impact, "Arial Narrow", sans-serif;
+  --text: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --action: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  --japanese: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
+}
+
+@media (min-width: 1000px) {
+  :root {
+    --u: clamp(0.8px, min(100vw / 1440, 100svh / 900), 1.5px);
+    --margin: calc(48 * var(--u));
+    --header: calc(88 * var(--u));
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--paper);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scrollbar-gutter: stable;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  color: var(--ink);
+  background: var(--paper) url("../art/table-paper.webp") 0 0 / 800px 800px;
+  font: 500 17px/1.42 var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-wrap: break-word;
+}
+
+main {
+  flex: 1;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd,
+figure,
+pre {
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+h1,
+.title {
+  font-family: var(--heavy);
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+img,
+svg {
+  display: block;
+}
+
+b,
+strong {
+  font-weight: inherit;
+  font-family: var(--action);
+}
+
+a {
+  color: var(--blue);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  border: 0;
+  padding: 0;
+  background: none;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+
+::selection {
+  color: var(--light);
+  background: var(--blue);
+}
+
+[lang="ja"] {
+  font-family: var(--japanese);
+  font-weight: 400;
+}
+
+:is(h1, .title) [lang="ja"] {
+  font-weight: 800;
+}
+
+.whole {
+  display: inline-block;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.skip {
+  position: absolute;
+  z-index: 10;
+  left: var(--margin);
+  top: 8px;
+  padding: 12px 16px;
+  color: var(--light);
+  background: var(--blue);
+}
+
+.skip:not(:focus) {
+  clip-path: inset(50%);
+}
+
+.go {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  font-family: var(--action);
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.go svg {
+  width: 1.3em;
+  height: 0.5em;
+  flex: none;
+  fill: currentColor;
+}

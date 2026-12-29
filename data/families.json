@@ -1,0 +1,15 @@
+{
+"red": ["indian-lake", "pomegranate-purple", "grenadine-pink", "coral-red", "peach-red", "jasper-red", "eugenia-red-hisame", "eugenia-red-usuhi", "etruscan-red", "red-orange", "spectrum-red", "pompeian-red", "carmine", "scarlet", "carmine-red", "vandyke-red", "madder-brown", "pale-burnt-lake", "red", "hydrangea-red", "pansy-purple"],
+"pink": ["spinel-red", "old-rose", "pale-purplish-vinaceous", "hermosa-pink", "cameo-pink", "corinthian-pink", "eosine-pink", "laelia-pink", "seashell-pink"],
+"orange": ["orange", "english-red", "yellow-orange", "flesh-color", "apricot-orange", "orange-rufous", "light-pinkish-cinnamon", "pinkish-cinnamon", "ochraceous-salmon", "cinnamon-buff", "golden-yellow"],
+"yellow": ["naples-yellow", "cream-yellow", "orange-yellow-yamabuki", "yellow-ocher", "pale-lemon-yellow", "sulphur-yellow", "lemon-yellow", "yellow", "apricot-yellow", "pyrite-yellow", "sulphine-yellow", "sea-foam-yellow"],
+"brown": ["hays-russet", "victoria-lake", "vinaceous-cinnamon", "fawn", "light-brown-drab", "vinaceous-tawny", "sudan-brown", "burnt-sienna", "brown", "mars-brown-tobacco", "vandyke-brown", "maple", "isabella-color", "ecru", "khaki", "orange-citrine", "pale-raw-umber", "sepia", "ocher-red", "brick-red", "cinnamon-rufous", "raw-sienna", "ivory-buff", "pale-cinnamon-pink", "taupe-brown"],
+"olive": ["olive", "olive-green", "olive-yellow", "citrine", "light-grayish-olive", "dull-citrine", "kronbergs-green", "dark-citrine", "deep-grayish-olive", "light-brownish-olive", "blackish-olive", "lincoln-green", "grape-green", "rainette-green", "oil-green", "buffy-citrine", "olive-ocher", "olive-buff", "citron-yellow", "deep-slate-olive"],
+"green": ["light-green-yellow", "pale-turtle-green", "yellow-green", "dark-greenish-glaucous", "chromium-green", "andover-green", "turquoise-green", "cobalt-green", "glaucous-green", "night-green", "artemisia-green", "pistachio-green", "dull-viridian-green", "cossack-green", "diamine-green", "green"],
+"teal": ["sea-green", "light-porcelain-green", "calamine-blue", "venice-green", "green-blue", "dusky-green", "benzol-green", "peacock-blue", "pale-methyl-blue", "nile-blue"],
+"blue": ["light-glaucous-blue", "cerulean-blue", "antwerp-blue", "olympic-blue", "helvetia-blue", "vanderpoels-blue", "dark-tyrian-blue", "salvia-blue", "blue", "deep-lyons-blue", "pale-kings-blue-kamenozoki"],
+"purple": ["violet-blue", "aconite-violet", "dull-blue-violet", "light-mauve", "blue-violet", "dark-soft-violet", "violet", "violet-ultramarine", "lilac", "rosolane-purple", "violet-red", "red-violet", "dusky-madder-violet", "eupatorium-purple", "grayish-lavender-fuji", "grayish-lavender-usu", "vernonia-purple", "dark-slate-purple", "violet-carmine", "cotinga-purple", "purple-drab", "dark-perilla-purple"],
+"black": ["black", "deep-indigo", "deep-slate-green", "dull-purplish-black", "dull-violet-black"],
+"gray": ["neutral-gray", "mineral-gray", "slate-color", "warm-gray", "pale-ecru-drab", "deep-violet-plumbeous", "dark-medici-blue"],
+"white": ["white", "pale-kings-blue-aijiro"]
+}

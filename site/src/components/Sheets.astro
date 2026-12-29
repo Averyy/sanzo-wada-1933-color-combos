@@ -1,0 +1,44 @@
+---
+import { type Combination, colors, combinations } from "../lib/book";
+import { sheet } from "../lib/paper";
+import { FAMILIES, portion, strongest } from "../../../skills/sanzo-wada-colors/scripts/wada.mjs";
+import Names from "./Names.astro";
+import "../styles/sheets.css";
+
+interface Props {
+  items: Combination[];
+  first?: number;
+  search?: boolean;
+}
+
+const { items, first = 4, search = false } = Astro.props;
+const shape = (c: Combination) => (c.month ? "card" : c.type);
+const families = (c: Combination) => FAMILIES.filter((f: string) => portion(c, f) > 0).map((f: string) => `${f}:${Math.round(portion(c, f))}`).join(" ");
+const place = new Map(combinations.map((c, i) => [c.id, i]));
+const index = new Map(colors.map((c, i) => [c.id, i]));
+const searched = (c: Combination) => search ? {
+  "data-place": place.get(c.id),
+  "data-size": shape(c),
+  "data-colors": c.colors.map(k => index.get(k.id)).join(" "),
+  "data-families": families(c),
+  "data-moods": strongest(c).join(" "),
+  "data-number": c.number,
+  "data-text": c.pairs.some(p => !p.added) ? "" : undefined,
+} : {};
+---
+
+<ul class="sheets">
+  {items.map((c, i) => {
+    const photo = sheet(c.id);
+    return (
+      <li {...searched(c)}>
+        <a class:list={["paper", shape(c)]} href={`/combinations/${c.id}`} tabindex="-1" aria-hidden="true">
+          <img {...photo} sizes={c.type === "plate" ? "(min-width: 1000px) 240px, 60vw" : "(min-width: 1000px) 440px, 90vw"} alt="" loading={i < first ? "eager" : "lazy"} decoding={i < first ? "sync" : "async"}>
+        </a>
+        <a class="name" href={`/combinations/${c.id}`}>{c.label}</a>
+        <button class="copy" type="button" data-copy={c.colors.map(k => k.hex).join(", ")} aria-label={`Copy the colors of ${c.label}`}><span data-word>Copy</span></button>
+        <p><Names names={c.colors.map(k => k.english)} /></p>
+      </li>
+    );
+  })}
+</ul>

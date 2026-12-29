@@ -1,0 +1,49 @@
+---
+import Prose from "../components/Prose.astro";
+import { dataset } from "../lib/schema";
+---
+
+<Prose name="method" about={[dataset()]} />
+
+<style is:global>
+  .prose.method table {
+    margin-bottom: 4px;
+    border-top: 1px solid var(--frame);
+  }
+
+  .prose.method th:first-child {
+    width: 45%;
+  }
+
+  .prose.method th:nth-child(2) {
+    width: 26%;
+  }
+
+  .prose.method th,
+  .prose.method td {
+    white-space: nowrap;
+  }
+
+  .prose.method th {
+    font-size: 16px;
+  }
+
+  @media (min-width: 1000px) {
+    .prose.method th,
+    .prose.method td {
+      padding-block: calc(12 * var(--u));
+    }
+
+    .prose.method * + table {
+      margin-top: calc(30 * var(--u));
+    }
+
+    .prose.method th {
+      font-size: max(14.5px, calc(17.4 * var(--u)));
+    }
+
+    .prose.method section + section {
+      margin-top: calc(42 * var(--u));
+    }
+  }
+</style>

@@ -1,0 +1,90 @@
+---
+import { art } from "../lib/art";
+import { typeset } from "../lib/typeset";
+
+interface Props {
+  heading: "h2" | "h3";
+}
+
+const { heading: Heading } = Astro.props;
+const editions = [
+  { image: art("book-album"), alt: "The first of the six albums: indigo cloth with the title in gold brush writing, and two labels of the library", title: "First edition, 1933-34", text: "Six albums" },
+  { image: art("book-box"), alt: "The first of the twelve boxes: ochre paper with a white drawing of flowers and fruit", title: "Boxed edition, 1934-35", text: "Twelve boxes of loose cards" },
+  { image: art("book-card"), alt: "A card for January: a long lavender strip on an eyelet, with narrow bands of yellow, rose, gray, violet and maple", title: "Monthly series, 1934-35", text: "Six cards for every month" },
+];
+---
+
+<ul class="editions">
+  {editions.map(({ image, alt, title, text }) => (
+    <li>
+      <img {...image} sizes="(min-width: 1000px) 25vw, 30vw" alt={alt} loading="lazy" decoding="async">
+      <Heading>{typeset(title)}</Heading>
+      <p>{text}</p>
+    </li>
+  ))}
+</ul>
+
+<style>
+  .editions {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(12px, 3vw, 24px);
+    text-align: center;
+  }
+
+  li {
+    display: grid;
+    grid-row: span 3;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+  }
+
+  img {
+    align-self: end;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 440px;
+    margin: 0 auto 16px;
+    filter: drop-shadow(0 1px 1px rgb(56 26 5 / 0.25)) drop-shadow(0 8px 14px rgb(56 26 5 / 0.28));
+  }
+
+  h2,
+  h3 {
+    font: 700 clamp(16px, 4.2vw, 24px) / 1.2 var(--display);
+    text-wrap: balance;
+  }
+
+  p {
+    margin-top: 4px;
+    color: var(--soft);
+    font-size: clamp(14px, 3.6vw, 17px);
+    line-height: 1.35;
+    text-wrap: balance;
+  }
+
+  @media (min-width: 1000px) {
+    .editions {
+      grid-template-columns: repeat(3, 1fr);
+      gap: calc(24 * var(--u));
+    }
+
+    img {
+      height: calc(480 * var(--u));
+      max-height: none;
+      margin-bottom: calc(28 * var(--u));
+    }
+
+    h2,
+    h3 {
+      font-size: calc(26 * var(--u));
+      line-height: calc(34 * var(--u));
+    }
+
+    p {
+      margin-top: calc(2 * var(--u));
+      font-size: calc(20 * var(--u));
+      line-height: calc(28 * var(--u));
+    }
+  }
+</style>

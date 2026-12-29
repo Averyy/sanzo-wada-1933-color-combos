@@ -1,0 +1,34 @@
+---
+import Page from "../layouts/Page.astro";
+import type { List } from "../lib/book";
+import { listThing, trail } from "../lib/schema";
+import { typeset } from "../lib/typeset";
+import Lists from "./Lists.astro";
+import Sheets from "./Sheets.astro";
+import "../styles/plain.css";
+
+interface Props {
+  list: List;
+}
+
+const { list } = Astro.props;
+const path = `/combinations/${list.id}`;
+---
+
+<Page
+  title={`${list.title} by Sanzo Wada, with hex values`}
+  description={`${list.summary} From Haishoku Sōkan (1933-35), the book behind A Dictionary of Color Combinations.`}
+  path={path}
+  about={[trail(["Combinations", "/combinations"], [list.name, path]), listThing(list)]}
+>
+  <div class="head">
+    <h1>{typeset(list.title)}</h1>
+    <p>{typeset(list.summary)}</p>
+  </div>
+  <div class="block"><Sheets items={list.combinations} /></div>
+  <Lists />
+</Page>
+
+<script>
+  import "../scripts/copy";
+</script>

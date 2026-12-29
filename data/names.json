@@ -1,0 +1,1541 @@
+[
+ {
+  "id": "aconite-violet",
+  "english": "Aconite Violet",
+  "kana": "はしたいろ",
+  "kanji": "半色",
+  "kanji_modern": "半色",
+  "romaji": "hashita-iro",
+  "ridgway": "Aconite Violet"
+ },
+ {
+  "id": "andover-green",
+  "english": "Andover Green",
+  "kana": "やまばといろ",
+  "kanji": "山鳩色",
+  "kanji_modern": "山鳩色",
+  "romaji": "yamabato-iro",
+  "ridgway": "Andover Green"
+ },
+ {
+  "id": "antwerp-blue",
+  "english": "Antwerp Blue",
+  "kana": "なんどいろ",
+  "kanji": "納戶色",
+  "kanji_modern": "納戸色",
+  "romaji": "nando-iro",
+  "ridgway": "Antwerp Blue"
+ },
+ {
+  "id": "apricot-orange",
+  "english": "Apricot Orange",
+  "kana": "こきくちなし",
+  "kanji": "深支子",
+  "kanji_modern": "深支子",
+  "romaji": "koki-kuchinashi",
+  "ridgway": "Apricot Orange"
+ },
+ {
+  "id": "apricot-yellow",
+  "english": "Apricot Yellow",
+  "kana": "うこんいろ",
+  "kanji": "鬱金色",
+  "kanji_modern": "鬱金色",
+  "romaji": "ukon-iro",
+  "ridgway": "Apricot Yellow"
+ },
+ {
+  "id": "artemisia-green",
+  "english": "Artemisia Green",
+  "kana": "ちぐさねずみ",
+  "kanji": "千草鼠",
+  "kanji_modern": "千草鼠",
+  "romaji": "chigusa-nezumi",
+  "ridgway": "Artemisia Green"
+ },
+ {
+  "id": "benzol-green",
+  "english": "Benzol Green",
+  "kana": "あをたけいろ",
+  "kanji": "靑竹色",
+  "kanji_modern": "青竹色",
+  "romaji": "aotake-iro",
+  "ridgway": "Benzol Green"
+ },
+ {
+  "id": "black",
+  "english": "Black",
+  "kana": "くろいろ",
+  "kanji": "黑色",
+  "kanji_modern": "黒色",
+  "romaji": "kuro-iro",
+  "ridgway": "Black"
+ },
+ {
+  "id": "blackish-olive",
+  "english": "Blackish Olive",
+  "kana": "あゐみるちや",
+  "kanji": "藍海松茶",
+  "kanji_modern": "藍海松茶",
+  "romaji": "ai-mirucha",
+  "ridgway": null
+ },
+ {
+  "id": "blue",
+  "english": "Blue",
+  "kana": "あをいろ",
+  "kanji": "靑色",
+  "kanji_modern": "青色",
+  "romaji": "ao-iro",
+  "ridgway": null
+ },
+ {
+  "id": "blue-violet",
+  "english": "Blue Violet",
+  "kana": "ききやういろ",
+  "kanji": "桔梗色",
+  "kanji_modern": "桔梗色",
+  "romaji": "kikyō-iro",
+  "ridgway": "Blue-Violet"
+ },
+ {
+  "id": "brick-red",
+  "english": "Brick Red",
+  "kana": "かきいろ",
+  "kanji": "柿色",
+  "kanji_modern": "柿色",
+  "romaji": "kaki-iro",
+  "ridgway": "Brick Red"
+ },
+ {
+  "id": "brown",
+  "english": "Brown",
+  "kana": "とびちやいろ",
+  "kanji": "鳶茶色",
+  "kanji_modern": "鳶茶色",
+  "romaji": "tobicha-iro",
+  "ridgway": null
+ },
+ {
+  "id": "buffy-citrine",
+  "english": "Buffy Citrine",
+  "kana": "きみるちや",
+  "kanji": "黃海松茶",
+  "kanji_modern": "黄海松茶",
+  "romaji": "ki-mirucha",
+  "ridgway": "Buffy Citrine"
+ },
+ {
+  "id": "burnt-sienna",
+  "english": "Burnt Sienna",
+  "kana": "くりうめ",
+  "kanji": "栗梅",
+  "kanji_modern": "栗梅",
+  "romaji": "kuriume",
+  "ridgway": "Burnt Sienna"
+ },
+ {
+  "id": "calamine-blue",
+  "english": "Calamine Blue",
+  "kana": "うすあさぎ",
+  "kanji": "淡淺葱",
+  "kanji_modern": "淡浅葱",
+  "romaji": "usu-asagi",
+  "ridgway": "Calamine Blue"
+ },
+ {
+  "id": "cameo-pink",
+  "english": "Cameo Pink",
+  "kana": "いつこんぞめ",
+  "kanji": "一斤染",
+  "kanji_modern": "一斤染",
+  "romaji": "ikkon-zome",
+  "ridgway": "Cameo Pink"
+ },
+ {
+  "id": "carmine",
+  "english": "Carmine",
+  "kana": "えんじいろ",
+  "kanji": "臙脂色",
+  "kanji_modern": "臙脂色",
+  "romaji": "enji-iro",
+  "ridgway": "Carmine"
+ },
+ {
+  "id": "carmine-red",
+  "english": "Carmine Red",
+  "kana": "べにいろ",
+  "kanji": "紅色",
+  "kanji_modern": "紅色",
+  "romaji": "beni-iro",
+  "ridgway": null
+ },
+ {
+  "id": "cerulean-blue",
+  "english": "Cerulean Blue",
+  "kana": "はなあさぎ",
+  "kanji": "花淺葱",
+  "kanji_modern": "花浅葱",
+  "romaji": "hana-asagi",
+  "ridgway": "Cerulean Blue"
+ },
+ {
+  "id": "chromium-green",
+  "english": "Chromium Green",
+  "kana": "おいみどり",
+  "kanji": "老綠",
+  "kanji_modern": "老緑",
+  "romaji": "oi-midori",
+  "ridgway": "Chromium Green"
+ },
+ {
+  "id": "cinnamon-buff",
+  "english": "Cinnamon Buff",
+  "kana": "たうもろこしいろ",
+  "kanji": "玉蜀黍色",
+  "kanji_modern": "玉蜀黍色",
+  "romaji": "tōmorokoshi-iro",
+  "ridgway": "Cinnamon-Buff"
+ },
+ {
+  "id": "cinnamon-rufous",
+  "english": "Cinnamon Rufous",
+  "kana": "たいしやいろ",
+  "kanji": "代赭色",
+  "kanji_modern": "代赭色",
+  "romaji": "taisha-iro",
+  "ridgway": "Cinnamon-Rufous"
+ },
+ {
+  "id": "citrine",
+  "english": "Citrine",
+  "kana": "あをくちば",
+  "kanji": "靑朽葉",
+  "kanji_modern": "青朽葉",
+  "romaji": "ao-kuchiba",
+  "ridgway": "Citrine"
+ },
+ {
+  "id": "citron-yellow",
+  "english": "Citron Yellow",
+  "kana": "なたねいろ",
+  "kanji": "菜種油色",
+  "kanji_modern": "菜種油色",
+  "romaji": "natane-iro",
+  "ridgway": "Citron Yellow"
+ },
+ {
+  "id": "cobalt-green",
+  "english": "Cobalt Green",
+  "kana": "せいじいろ",
+  "kanji": "靑磁色",
+  "kanji_modern": "青磁色",
+  "romaji": "seiji-iro",
+  "ridgway": "Cobalt Green"
+ },
+ {
+  "id": "coral-red",
+  "english": "Coral Red",
+  "kana": "さんごしゆいろ",
+  "kanji": "珊瑚珠色",
+  "kanji_modern": "珊瑚珠色",
+  "romaji": "sangoshu-iro",
+  "ridgway": "Coral Red"
+ },
+ {
+  "id": "corinthian-pink",
+  "english": "Corinthian Pink",
+  "kana": "にくいろ",
+  "kanji": "肉色",
+  "kanji_modern": "肉色",
+  "romaji": "niku-iro",
+  "ridgway": "Corinthian Pink"
+ },
+ {
+  "id": "cossack-green",
+  "english": "Cossack Green",
+  "kana": "もえぎいろ",
+  "kanji": "萠木色(裝束の)",
+  "kanji_modern": "萌木色(装束の)",
+  "romaji": "moegi-iro",
+  "ridgway": "Cossack Green"
+ },
+ {
+  "id": "cotinga-purple",
+  "english": "Cotinga Purple",
+  "kana": "かきつばたいろ",
+  "kanji": "杜若色",
+  "kanji_modern": "杜若色",
+  "romaji": "kakitsubata-iro",
+  "ridgway": "Cotinga Purple"
+ },
+ {
+  "id": "cream-yellow",
+  "english": "Cream Yellow",
+  "kana": "たまごいろ",
+  "kanji": "卵色",
+  "kanji_modern": "卵色",
+  "romaji": "tamago-iro",
+  "ridgway": null
+ },
+ {
+  "id": "dark-citrine",
+  "english": "Dark Citrine",
+  "kana": "ろこうちや",
+  "kanji": "路考茶",
+  "kanji_modern": "路考茶",
+  "romaji": "rokōcha",
+  "ridgway": "Dark Citrine"
+ },
+ {
+  "id": "dark-greenish-glaucous",
+  "english": "Dark Greenish Glaucous",
+  "kana": "わかなへいろ",
+  "kanji": "若苗色",
+  "kanji_modern": "若苗色",
+  "romaji": "wakanae-iro",
+  "ridgway": "Dark Greenish Glaucous"
+ },
+ {
+  "id": "dark-medici-blue",
+  "english": "Dark Medici Blue",
+  "kana": "あゐねずみ",
+  "kanji": "藍鼠",
+  "kanji_modern": "藍鼠",
+  "romaji": "ai-nezumi",
+  "ridgway": "Dark Medici Blue"
+ },
+ {
+  "id": "dark-perilla-purple",
+  "english": "Dark Perilla Purple",
+  "kana": "しこん",
+  "kanji": "紫紺",
+  "kanji_modern": "紫紺",
+  "romaji": "shikon",
+  "ridgway": "Dark Perilla Purple"
+ },
+ {
+  "id": "dark-slate-purple",
+  "english": "Dark Slate Purple",
+  "kana": "えびいろ",
+  "kanji": "蒲萄色",
+  "kanji_modern": "葡萄色",
+  "romaji": "ebi-iro",
+  "ridgway": "Dark Slate-Purple"
+ },
+ {
+  "id": "dark-soft-violet",
+  "english": "Dark Soft Violet",
+  "kana": "ふたあゐ",
+  "kanji": "二藍",
+  "kanji_modern": "二藍",
+  "romaji": "futaai",
+  "ridgway": null
+ },
+ {
+  "id": "dark-tyrian-blue",
+  "english": "Dark Tyrian Blue",
+  "kana": "こきはなだ",
+  "kanji": "深縹",
+  "kanji_modern": "深縹",
+  "romaji": "koki-hanada",
+  "ridgway": "Dark Tyrian Blue"
+ },
+ {
+  "id": "deep-grayish-olive",
+  "english": "Deep Grayish Olive",
+  "kana": "なまかべいろ",
+  "kanji": "生壁色",
+  "kanji_modern": "生壁色",
+  "romaji": "namakabe-iro",
+  "ridgway": "Deep Grayish Olive"
+ },
+ {
+  "id": "deep-indigo",
+  "english": "Deep Indigo",
+  "kana": "こんいろ",
+  "kanji": "紺色",
+  "kanji_modern": "紺色",
+  "romaji": "kon-iro",
+  "ridgway": null
+ },
+ {
+  "id": "deep-lyons-blue",
+  "english": "Deep Lyons Blue",
+  "kana": "ぐんじやういろ",
+  "kanji": "群靑色",
+  "kanji_modern": "群青色",
+  "romaji": "gunjō-iro",
+  "ridgway": null
+ },
+ {
+  "id": "deep-slate-green",
+  "english": "Deep Slate Green",
+  "kana": "てついろ",
+  "kanji": "鐵色",
+  "kanji_modern": "鉄色",
+  "romaji": "tetsu-iro",
+  "ridgway": "Deep Slate-Green"
+ },
+ {
+  "id": "deep-slate-olive",
+  "english": "Deep Slate Olive",
+  "kana": "せんさいちや",
+  "kanji": "千齋茶",
+  "kanji_modern": "千斎茶",
+  "romaji": "sensaicha",
+  "ridgway": "Deep Slate-Olive"
+ },
+ {
+  "id": "deep-violet-plumbeous",
+  "english": "Deep Violet Plumbeous",
+  "kana": "ふぢねずみ",
+  "kanji": "藤鼠",
+  "kanji_modern": "藤鼠",
+  "romaji": "fuji-nezumi",
+  "ridgway": "Deep Violet-Plumbeous"
+ },
+ {
+  "id": "diamine-green",
+  "english": "Diamine Green",
+  "kana": "ときはいろ",
+  "kanji": "常磐色",
+  "kanji_modern": "常磐色",
+  "romaji": "tokiwa-iro",
+  "ridgway": "Diamine Green"
+ },
+ {
+  "id": "dull-blue-violet",
+  "english": "Dull Blue Violet",
+  "kana": "ふぢなんど",
+  "kanji": "藤納戶",
+  "kanji_modern": "藤納戸",
+  "romaji": "fuji-nando",
+  "ridgway": null
+ },
+ {
+  "id": "dull-citrine",
+  "english": "Dull Citrine",
+  "kana": "ひはちや",
+  "kanji": "鶸茶",
+  "kanji_modern": "鶸茶",
+  "romaji": "hiwacha",
+  "ridgway": "Dull Citrine"
+ },
+ {
+  "id": "dull-purplish-black",
+  "english": "Dull Purplish Black",
+  "kana": "なすこん",
+  "kanji": "茄子紺",
+  "kanji_modern": "茄子紺",
+  "romaji": "nasukon",
+  "ridgway": "Dull Purplish Black"
+ },
+ {
+  "id": "dull-violet-black",
+  "english": "Dull Violet Black",
+  "kana": "かちいろ",
+  "kanji": "褐色、勝色、搗色",
+  "kanji_modern": "褐色、勝色、搗色",
+  "romaji": "kachi-iro",
+  "ridgway": null
+ },
+ {
+  "id": "dull-viridian-green",
+  "english": "Dull Viridian Green",
+  "kana": "くさいろ",
+  "kanji": "草色",
+  "kanji_modern": "草色",
+  "romaji": "kusa-iro",
+  "ridgway": null
+ },
+ {
+  "id": "dusky-green",
+  "english": "Dusky Green",
+  "kana": "みるあゐ",
+  "kanji": "海松藍",
+  "kanji_modern": "海松藍",
+  "romaji": "miruai",
+  "ridgway": "Dusky Green"
+ },
+ {
+  "id": "dusky-madder-violet",
+  "english": "Dusky Madder Violet",
+  "kana": "こくし",
+  "kanji": "黑紫",
+  "kanji_modern": "黒紫",
+  "romaji": "kokushi",
+  "ridgway": null
+ },
+ {
+  "id": "ecru",
+  "english": "Ecru",
+  "kana": "あくいろ",
+  "kanji": "灰汁色",
+  "kanji_modern": "灰汁色",
+  "romaji": "aku-iro",
+  "ridgway": null
+ },
+ {
+  "id": "english-red",
+  "english": "English Red",
+  "kana": "かばいろ",
+  "kanji": "蒲色",
+  "kanji_modern": "蒲色",
+  "romaji": "kaba-iro",
+  "ridgway": "English Red"
+ },
+ {
+  "id": "eosine-pink",
+  "english": "Eosine Pink",
+  "kana": "うすくれなゐ",
+  "kanji": "淺紅",
+  "kanji_modern": "浅紅",
+  "romaji": "usu-kurenai",
+  "ridgway": "Eosine Pink"
+ },
+ {
+  "id": "etruscan-red",
+  "english": "Etruscan Red",
+  "kana": "すゞめちや",
+  "kanji": "雀茶",
+  "kanji_modern": "雀茶",
+  "romaji": "suzumecha",
+  "ridgway": "Etruscan Red"
+ },
+ {
+  "id": "eugenia-red-hisame",
+  "english": "Eugenia Red",
+  "kana": "ひさめいろ",
+  "kanji": "緋褪色",
+  "kanji_modern": "緋褪色",
+  "romaji": "hisame-iro",
+  "ridgway": "Eugenia Red"
+ },
+ {
+  "id": "eugenia-red-usuhi",
+  "english": "Eugenia Red",
+  "kana": "うすひ",
+  "kanji": "淺緋",
+  "kanji_modern": "浅緋",
+  "romaji": "usuhi",
+  "ridgway": "Eugenia Red"
+ },
+ {
+  "id": "eupatorium-purple",
+  "english": "Eupatorium Purple",
+  "kana": "うめむらさき",
+  "kanji": "梅紫",
+  "kanji_modern": "梅紫",
+  "romaji": "ume-murasaki",
+  "ridgway": "Eupatorium Purple"
+ },
+ {
+  "id": "fawn",
+  "english": "Fawn",
+  "kana": "さくらねずみ",
+  "kanji": "櫻鼠",
+  "kanji_modern": "桜鼠",
+  "romaji": "sakura-nezumi",
+  "ridgway": null
+ },
+ {
+  "id": "flesh-color",
+  "english": "Flesh Color",
+  "kana": "かきいろ",
+  "kanji": "柿色(裝束の)",
+  "kanji_modern": "柿色(装束の)",
+  "romaji": "kaki-iro",
+  "ridgway": "Flesh Color"
+ },
+ {
+  "id": "glaucous-green",
+  "english": "Glaucous Green",
+  "kana": "うらはいろ",
+  "kanji": "裏葉色",
+  "kanji_modern": "裏葉色",
+  "romaji": "uraha-iro",
+  "ridgway": "Glaucous-Green"
+ },
+ {
+  "id": "golden-yellow",
+  "english": "Golden Yellow",
+  "kana": "きんちや",
+  "kanji": "金茶",
+  "kanji_modern": "金茶",
+  "romaji": "kincha",
+  "ridgway": null
+ },
+ {
+  "id": "grape-green",
+  "english": "Grape Green",
+  "kana": "やなぎちや",
+  "kanji": "柳茶",
+  "kanji_modern": "柳茶",
+  "romaji": "yanagicha",
+  "ridgway": "Grape Green"
+ },
+ {
+  "id": "grayish-lavender-fuji",
+  "english": "Grayish Lavender",
+  "kana": "ふぢいろ",
+  "kanji": "藤色",
+  "kanji_modern": "藤色",
+  "romaji": "fuji-iro",
+  "ridgway": "Grayish Lavender"
+ },
+ {
+  "id": "grayish-lavender-usu",
+  "english": "Grayish Lavender",
+  "kana": "うすいろ",
+  "kanji": "薄色",
+  "kanji_modern": "薄色",
+  "romaji": "usu-iro",
+  "ridgway": "Grayish Lavender"
+ },
+ {
+  "id": "green",
+  "english": "Green",
+  "kana": "みどりいろ",
+  "kanji": "綠色",
+  "kanji_modern": "緑色",
+  "romaji": "midori-iro",
+  "ridgway": null
+ },
+ {
+  "id": "green-blue",
+  "english": "Green Blue",
+  "kana": "なんどねずみ",
+  "kanji": "納戶鼠",
+  "kanji_modern": "納戸鼠",
+  "romaji": "nando-nezumi",
+  "ridgway": null
+ },
+ {
+  "id": "grenadine-pink",
+  "english": "Grenadine Pink",
+  "kana": "あらひしゆ",
+  "kanji": "洗朱",
+  "kanji_modern": "洗朱",
+  "romaji": "araishu",
+  "ridgway": "Grenadine Pink"
+ },
+ {
+  "id": "hays-russet",
+  "english": "Hay's Russet",
+  "kana": "とびいろ",
+  "kanji": "鳶色",
+  "kanji_modern": "鳶色",
+  "romaji": "tobi-iro",
+  "ridgway": "Hay's Russet"
+ },
+ {
+  "id": "helvetia-blue",
+  "english": "Helvetia Blue",
+  "kana": "かついろ",
+  "kanji": "活色、勝色",
+  "kanji_modern": "活色、勝色",
+  "romaji": "katsu-iro",
+  "ridgway": "Helvetia Blue"
+ },
+ {
+  "id": "hermosa-pink",
+  "english": "Hermosa Pink",
+  "kana": "ときいろ",
+  "kanji": "鵇色(鴇色)",
+  "kanji_modern": "鴇色",
+  "romaji": "toki-iro",
+  "ridgway": "Hermosa Pink"
+ },
+ {
+  "id": "hydrangea-red",
+  "english": "Hydrangea Red",
+  "kana": "あづきいろ",
+  "kanji": "小豆色",
+  "kanji_modern": "小豆色",
+  "romaji": "azuki-iro",
+  "ridgway": "Hydrangea Red"
+ },
+ {
+  "id": "indian-lake",
+  "english": "Indian Lake",
+  "kana": "うすすはう",
+  "kanji": "淺蘇芳",
+  "kanji_modern": "浅蘇芳",
+  "romaji": "usu-suō",
+  "ridgway": "Indian Lake"
+ },
+ {
+  "id": "isabella-color",
+  "english": "Isabella Color",
+  "kana": "おちばいろ",
+  "kanji": "落葉色",
+  "kanji_modern": "落葉色",
+  "romaji": "ochiba-iro",
+  "ridgway": "Isabella Color"
+ },
+ {
+  "id": "ivory-buff",
+  "english": "Ivory Buff",
+  "kana": "しらちや",
+  "kanji": "白茶",
+  "kanji_modern": "白茶",
+  "romaji": "shiracha",
+  "ridgway": null
+ },
+ {
+  "id": "jasper-red",
+  "english": "Jasper Red",
+  "kana": "べにかきいろ",
+  "kanji": "紅柿色",
+  "kanji_modern": "紅柿色",
+  "romaji": "benikaki-iro",
+  "ridgway": "Jasper Red"
+ },
+ {
+  "id": "khaki",
+  "english": "Khaki",
+  "kana": "きちや",
+  "kanji": "黃茶",
+  "kanji_modern": "黄茶",
+  "romaji": "kicha",
+  "ridgway": null
+ },
+ {
+  "id": "kronbergs-green",
+  "english": "Kronberg's Green",
+  "kana": "うぐひすいろ",
+  "kanji": "鶯色",
+  "kanji_modern": "鶯色",
+  "romaji": "uguisu-iro",
+  "ridgway": "Kronberg's Green"
+ },
+ {
+  "id": "laelia-pink",
+  "english": "Laelia Pink",
+  "kana": "べにふぢ",
+  "kanji": "紅藤",
+  "kanji_modern": "紅藤",
+  "romaji": "beni-fuji",
+  "ridgway": "Laelia Pink"
+ },
+ {
+  "id": "lemon-yellow",
+  "english": "Lemon Yellow",
+  "kana": "かなりやいろ",
+  "kanji": "金絲雀色",
+  "kanji_modern": "金糸雀色",
+  "romaji": "kanariya-iro",
+  "ridgway": "Lemon Yellow"
+ },
+ {
+  "id": "light-brown-drab",
+  "english": "Light Brown Drab",
+  "kana": "うめねず",
+  "kanji": "梅鼠",
+  "kanji_modern": "梅鼠",
+  "romaji": "umenezu",
+  "ridgway": null
+ },
+ {
+  "id": "light-brownish-olive",
+  "english": "Light Brownish Olive",
+  "kana": "うぐひすちや",
+  "kanji": "鶯茶",
+  "kanji_modern": "鶯茶",
+  "romaji": "uguisucha",
+  "ridgway": "Light Brownish Olive"
+ },
+ {
+  "id": "light-glaucous-blue",
+  "english": "Light Glaucous Blue",
+  "kana": "ふかゞはねずみ",
+  "kanji": "深川鼠",
+  "kanji_modern": "深川鼠",
+  "romaji": "fukagawa-nezumi",
+  "ridgway": "Light Glaucous-Blue"
+ },
+ {
+  "id": "light-grayish-olive",
+  "english": "Light Grayish Olive",
+  "kana": "りきうちや",
+  "kanji": "利久茶",
+  "kanji_modern": "利久茶",
+  "romaji": "rikyūcha",
+  "ridgway": "Light Grayish Olive"
+ },
+ {
+  "id": "light-green-yellow",
+  "english": "Light Green Yellow",
+  "kana": "ひはいろ",
+  "kanji": "鶸色",
+  "kanji_modern": "鶸色",
+  "romaji": "hiwa-iro",
+  "ridgway": "Light Green-Yellow"
+ },
+ {
+  "id": "light-mauve",
+  "english": "Light Mauve",
+  "kana": "うすむらさき",
+  "kanji": "淺紫",
+  "kanji_modern": "浅紫",
+  "romaji": "usu-murasaki",
+  "ridgway": "Light Mauve"
+ },
+ {
+  "id": "light-pinkish-cinnamon",
+  "english": "Light Pinkish Cinnamon",
+  "kana": "うすかういろ",
+  "kanji": "淡香色",
+  "kanji_modern": "淡香色",
+  "romaji": "usukō-iro",
+  "ridgway": "Light Pinkish Cinnamon"
+ },
+ {
+  "id": "light-porcelain-green",
+  "english": "Light Porcelain Green",
+  "kana": "おいたけいろ",
+  "kanji": "老竹色",
+  "kanji_modern": "老竹色",
+  "romaji": "oitake-iro",
+  "ridgway": "Light Porcelain Green"
+ },
+ {
+  "id": "lilac",
+  "english": "Lilac",
+  "kana": "はとばむらさき",
+  "kanji": "鳩羽紫",
+  "kanji_modern": "鳩羽紫",
+  "romaji": "hatoba-murasaki",
+  "ridgway": "Lilac"
+ },
+ {
+  "id": "lincoln-green",
+  "english": "Lincoln Green",
+  "kana": "みるいろ",
+  "kanji": "海松色",
+  "kanji_modern": "海松色",
+  "romaji": "miru-iro",
+  "ridgway": "Lincoln Green"
+ },
+ {
+  "id": "madder-brown",
+  "english": "Madder Brown",
+  "kana": "あかのしろつるばみ",
+  "kanji": "赤白橡",
+  "kanji_modern": "赤白橡",
+  "romaji": "aka-no-shirotsurubami",
+  "ridgway": "Madder Brown"
+ },
+ {
+  "id": "maple",
+  "english": "Maple",
+  "kana": "みきいろ",
+  "kanji": "幹色",
+  "kanji_modern": "幹色",
+  "romaji": "miki-iro",
+  "ridgway": null
+ },
+ {
+  "id": "mars-brown-tobacco",
+  "english": "Mars Brown Tobacco",
+  "kana": "たばこいろ",
+  "kanji": "煙草色",
+  "kanji_modern": "煙草色",
+  "romaji": "tabako-iro",
+  "ridgway": null
+ },
+ {
+  "id": "mineral-gray",
+  "english": "Mineral Gray",
+  "kana": "ねずみいろ",
+  "kanji": "鼠色",
+  "kanji_modern": "鼠色",
+  "romaji": "nezumi-iro",
+  "ridgway": "Mineral Gray"
+ },
+ {
+  "id": "naples-yellow",
+  "english": "Naples Yellow",
+  "kana": "うすきはだ",
+  "kanji": "淡黃蘗",
+  "kanji_modern": "淡黄蘗",
+  "romaji": "usu-kihada",
+  "ridgway": "Naples Yellow"
+ },
+ {
+  "id": "neutral-gray",
+  "english": "Neutral Gray",
+  "kana": "ぎんねず",
+  "kanji": "銀鼠",
+  "kanji_modern": "銀鼠",
+  "romaji": "ginnezu",
+  "ridgway": "Neutral Gray"
+ },
+ {
+  "id": "night-green",
+  "english": "Night Green",
+  "kana": "ひはもえぎ",
+  "kanji": "鶸萠木",
+  "kanji_modern": "鶸萌木",
+  "romaji": "hiwa-moegi",
+  "ridgway": "Night Green"
+ },
+ {
+  "id": "nile-blue",
+  "english": "Nile Blue",
+  "kana": "みづいろ",
+  "kanji": "水色",
+  "kanji_modern": "水色",
+  "romaji": "mizu-iro",
+  "ridgway": "Nile Blue"
+ },
+ {
+  "id": "ocher-red",
+  "english": "Ocher Red",
+  "kana": "あづきちや",
+  "kanji": "小豆茶",
+  "kanji_modern": "小豆茶",
+  "romaji": "azukicha",
+  "ridgway": "Ocher Red"
+ },
+ {
+  "id": "ochraceous-salmon",
+  "english": "Ochraceous Salmon",
+  "kana": "ふきいろ",
+  "kanji": "欵冬色",
+  "kanji_modern": "款冬色",
+  "romaji": "fuki-iro",
+  "ridgway": "Ochraceous-Salmon"
+ },
+ {
+  "id": "oil-green",
+  "english": "Oil Green",
+  "kana": "きくぢん",
+  "kanji": "麴塵",
+  "kanji_modern": "麹塵",
+  "romaji": "kikujin",
+  "ridgway": "Oil Green"
+ },
+ {
+  "id": "old-rose",
+  "english": "Old Rose",
+  "kana": "ちやうしゆんいろ",
+  "kanji": "長春色",
+  "kanji_modern": "長春色",
+  "romaji": "chōshun-iro",
+  "ridgway": "Old Rose"
+ },
+ {
+  "id": "olive",
+  "english": "Olive",
+  "kana": "オリーブ",
+  "kanji": "橄欖色",
+  "kanji_modern": "橄欖色",
+  "romaji": "orību",
+  "ridgway": "Olive"
+ },
+ {
+  "id": "olive-buff",
+  "english": "Olive Buff",
+  "kana": "くはいろしらちや",
+  "kanji": "桑色白茶",
+  "kanji_modern": "桑色白茶",
+  "romaji": "kuwairo-shiracha",
+  "ridgway": "Olive-Buff"
+ },
+ {
+  "id": "olive-green",
+  "english": "Olive Green",
+  "kana": "みるちや",
+  "kanji": "海松茶",
+  "kanji_modern": "海松茶",
+  "romaji": "mirucha",
+  "ridgway": "Olive-Green"
+ },
+ {
+  "id": "olive-ocher",
+  "english": "Olive Ocher",
+  "kana": "あぶらいろ",
+  "kanji": "油色",
+  "kanji_modern": "油色",
+  "romaji": "abura-iro",
+  "ridgway": "Olive-Ocher"
+ },
+ {
+  "id": "olive-yellow",
+  "english": "Olive Yellow",
+  "kana": "こけいろ",
+  "kanji": "苔色",
+  "kanji_modern": "苔色",
+  "romaji": "koke-iro",
+  "ridgway": "Olive-Yellow"
+ },
+ {
+  "id": "olympic-blue",
+  "english": "Olympic Blue",
+  "kana": "うすはなだ",
+  "kanji": "淺縹",
+  "kanji_modern": "浅縹",
+  "romaji": "usu-hanada",
+  "ridgway": "Olympic Blue"
+ },
+ {
+  "id": "orange",
+  "english": "Orange",
+  "kana": "たうしよく",
+  "kanji": "橙色",
+  "kanji_modern": "橙色",
+  "romaji": "tōshoku",
+  "ridgway": "Orange"
+ },
+ {
+  "id": "orange-citrine",
+  "english": "Orange Citrine",
+  "kana": "ぎんすすたけ",
+  "kanji": "銀煤竹",
+  "kanji_modern": "銀煤竹",
+  "romaji": "gin-susutake",
+  "ridgway": "Orange-Citrine"
+ },
+ {
+  "id": "orange-rufous",
+  "english": "Orange Rufous",
+  "kana": "あめいろ",
+  "kanji": "飴色",
+  "kanji_modern": "飴色",
+  "romaji": "ame-iro",
+  "ridgway": "Orange-Rufous"
+ },
+ {
+  "id": "orange-yellow-yamabuki",
+  "english": "Orange Yellow",
+  "kana": "やまぶきいろ",
+  "kanji": "山吹色",
+  "kanji_modern": "山吹色",
+  "romaji": "yamabuki-iro",
+  "ridgway": null
+ },
+ {
+  "id": "pale-burnt-lake",
+  "english": "Pale Burnt Lake",
+  "kana": "えびちやいろ",
+  "kanji": "海老茶色",
+  "kanji_modern": "海老茶色",
+  "romaji": "ebicha-iro",
+  "ridgway": null
+ },
+ {
+  "id": "pale-cinnamon-pink",
+  "english": "Pale Cinnamon-Pink",
+  "kana": "はひさくら",
+  "kanji": "灰櫻",
+  "kanji_modern": "灰桜",
+  "romaji": "hai-sakura",
+  "ridgway": "Pale Cinnamon-Pink"
+ },
+ {
+  "id": "pale-ecru-drab",
+  "english": "Pale Ecru-Drab",
+  "kana": "うすうめねずみ",
+  "kanji": "薄梅鼠",
+  "kanji_modern": "薄梅鼠",
+  "romaji": "usu-umenezumi",
+  "ridgway": "Pale Ecru-Drab"
+ },
+ {
+  "id": "pale-kings-blue-aijiro",
+  "english": "Pale King's Blue",
+  "kana": "あゐじろ",
+  "kanji": "藍白",
+  "kanji_modern": "藍白",
+  "romaji": "aijiro",
+  "ridgway": "Pale King's Blue"
+ },
+ {
+  "id": "pale-kings-blue-kamenozoki",
+  "english": "Pale King's Blue",
+  "kana": "かめのぞき",
+  "kanji": "瓶覗",
+  "kanji_modern": "瓶覗",
+  "romaji": "kamenozoki",
+  "ridgway": "Pale King's Blue"
+ },
+ {
+  "id": "pale-lemon-yellow",
+  "english": "Pale Lemon Yellow",
+  "kana": "うすたまごいろ",
+  "kanji": "淡卵色",
+  "kanji_modern": "淡卵色",
+  "romaji": "usu-tamago-iro",
+  "ridgway": "Pale Lemon Yellow"
+ },
+ {
+  "id": "pale-methyl-blue",
+  "english": "Pale Methyl Blue",
+  "kana": "さびあさぎ",
+  "kanji": "錆淺葱",
+  "kanji_modern": "錆浅葱",
+  "romaji": "sabi-asagi",
+  "ridgway": "Pale Methyl Blue"
+ },
+ {
+  "id": "pale-purplish-vinaceous",
+  "english": "Pale Purplish Vinaceous",
+  "kana": "さくらいろ",
+  "kanji": "櫻色",
+  "kanji_modern": "桜色",
+  "romaji": "sakura-iro",
+  "ridgway": "Pale Purplish Vinaceous"
+ },
+ {
+  "id": "pale-raw-umber",
+  "english": "Pale Raw Umber",
+  "kana": "こびちやいろ",
+  "kanji": "媚茶色",
+  "kanji_modern": "媚茶色",
+  "romaji": "kobicha-iro",
+  "ridgway": null
+ },
+ {
+  "id": "pale-turtle-green",
+  "english": "Pale Turtle Green",
+  "kana": "さびせいじ",
+  "kanji": "錆靑磁",
+  "kanji_modern": "錆青磁",
+  "romaji": "sabi-seiji",
+  "ridgway": "Pale Turtle Green"
+ },
+ {
+  "id": "pansy-purple",
+  "english": "Pansy Purple",
+  "kana": "すはういろ",
+  "kanji": "蘇芳色",
+  "kanji_modern": "蘇芳色",
+  "romaji": "suō-iro",
+  "ridgway": "Pansy Purple"
+ },
+ {
+  "id": "peach-red",
+  "english": "Peach Red",
+  "kana": "あんずいろ",
+  "kanji": "杏色",
+  "kanji_modern": "杏色",
+  "romaji": "anzu-iro",
+  "ridgway": "Peach Red"
+ },
+ {
+  "id": "peacock-blue",
+  "english": "Peacock Blue",
+  "kana": "あさぎいろ",
+  "kanji": "淺葱色",
+  "kanji_modern": "浅葱色",
+  "romaji": "asagi-iro",
+  "ridgway": "Peacock Blue"
+ },
+ {
+  "id": "pinkish-cinnamon",
+  "english": "Pinkish Cinnamon",
+  "kana": "とのこいろ",
+  "kanji": "砥粉色",
+  "kanji_modern": "砥粉色",
+  "romaji": "tonoko-iro",
+  "ridgway": "Pinkish Cinnamon"
+ },
+ {
+  "id": "pistachio-green",
+  "english": "Pistachio Green",
+  "kana": "とくさいろ",
+  "kanji": "木賊色",
+  "kanji_modern": "木賊色",
+  "romaji": "tokusa-iro",
+  "ridgway": "Pistachio Green"
+ },
+ {
+  "id": "pomegranate-purple",
+  "english": "Pomegranate Purple",
+  "kana": "いちごいろ",
+  "kanji": "苺色",
+  "kanji_modern": "苺色",
+  "romaji": "ichigo-iro",
+  "ridgway": "Pomegranate Purple"
+ },
+ {
+  "id": "pompeian-red",
+  "english": "Pompeian Red",
+  "kana": "べにかばいろ",
+  "kanji": "紅樺色",
+  "kanji_modern": "紅樺色",
+  "romaji": "benikaba-iro",
+  "ridgway": "Pompeian Red"
+ },
+ {
+  "id": "purple-drab",
+  "english": "Purple Drab",
+  "kana": "うすけしむらさき",
+  "kanji": "淺滅紫",
+  "kanji_modern": "浅滅紫",
+  "romaji": "usu-keshi-murasaki",
+  "ridgway": "Purple-Drab"
+ },
+ {
+  "id": "pyrite-yellow",
+  "english": "Pyrite Yellow",
+  "kana": "うすあをくちば",
+  "kanji": "淡靑朽葉",
+  "kanji_modern": "淡青朽葉",
+  "romaji": "usu-ao-kuchiba",
+  "ridgway": "Pyrite Yellow"
+ },
+ {
+  "id": "rainette-green",
+  "english": "Rainette Green",
+  "kana": "まつばいろ",
+  "kanji": "松葉色",
+  "kanji_modern": "松葉色",
+  "romaji": "matsuba-iro",
+  "ridgway": "Rainette Green"
+ },
+ {
+  "id": "raw-sienna",
+  "english": "Raw Sienna",
+  "kana": "ひはだいろ",
+  "kanji": "檜皮色",
+  "kanji_modern": "檜皮色",
+  "romaji": "hiwada-iro",
+  "ridgway": "Raw Sienna"
+ },
+ {
+  "id": "red",
+  "english": "Red",
+  "kana": "あかねいろ",
+  "kanji": "茜色",
+  "kanji_modern": "茜色",
+  "romaji": "akane-iro",
+  "ridgway": null
+ },
+ {
+  "id": "red-orange",
+  "english": "Red Orange",
+  "kana": "しゆいろ",
+  "kanji": "朱色",
+  "kanji_modern": "朱色",
+  "romaji": "shu-iro",
+  "ridgway": null
+ },
+ {
+  "id": "red-violet",
+  "english": "Red Violet",
+  "kana": "あやめいろ",
+  "kanji": "菖蒲色",
+  "kanji_modern": "菖蒲色",
+  "romaji": "ayame-iro",
+  "ridgway": null
+ },
+ {
+  "id": "rosolane-purple",
+  "english": "Rosolane Purple",
+  "kana": "ぼたんいろ",
+  "kanji": "牡丹色",
+  "kanji_modern": "牡丹色",
+  "romaji": "botan-iro",
+  "ridgway": "Rosolane Purple"
+ },
+ {
+  "id": "salvia-blue",
+  "english": "Salvia Blue",
+  "kana": "そらいろ",
+  "kanji": "空色",
+  "kanji_modern": "空色",
+  "romaji": "sora-iro",
+  "ridgway": "Salvia Blue"
+ },
+ {
+  "id": "scarlet",
+  "english": "Scarlet",
+  "kana": "くれなゐ",
+  "kanji": "紅(裝束の)",
+  "kanji_modern": "紅(装束の)",
+  "romaji": "kurenai",
+  "ridgway": "Scarlet"
+ },
+ {
+  "id": "sea-foam-yellow",
+  "english": "Sea-foam Yellow",
+  "kana": "りきうしらちや",
+  "kanji": "利久白茶",
+  "kanji_modern": "利久白茶",
+  "romaji": "rikyū-shiracha",
+  "ridgway": "Seafoam Yellow"
+ },
+ {
+  "id": "sea-green",
+  "english": "Sea Green",
+  "kana": "わかたけいろ",
+  "kanji": "若竹色",
+  "kanji_modern": "若竹色",
+  "romaji": "wakatake-iro",
+  "ridgway": "Sea Green"
+ },
+ {
+  "id": "seashell-pink",
+  "english": "Seashell Pink",
+  "kana": "はだいろ",
+  "kanji": "肌色",
+  "kanji_modern": "肌色",
+  "romaji": "hada-iro",
+  "ridgway": "Seashell Pink"
+ },
+ {
+  "id": "sepia",
+  "english": "Sepia",
+  "kana": "けんぱういろ",
+  "kanji": "憲法色",
+  "kanji_modern": "憲法色",
+  "romaji": "kenpō-iro",
+  "ridgway": "Sepia"
+ },
+ {
+  "id": "slate-color",
+  "english": "Slate Color",
+  "kana": "せきばんいろ",
+  "kanji": "石板色",
+  "kanji_modern": "石板色",
+  "romaji": "sekiban-iro",
+  "ridgway": "Slate Color"
+ },
+ {
+  "id": "spectrum-red",
+  "english": "Spectrum Red",
+  "kana": "あかいろ",
+  "kanji": "赤色",
+  "kanji_modern": "赤色",
+  "romaji": "aka-iro",
+  "ridgway": "Spectrum Red"
+ },
+ {
+  "id": "spinel-red",
+  "english": "Spinel Red",
+  "kana": "こうばいいろ",
+  "kanji": "紅梅色",
+  "kanji_modern": "紅梅色",
+  "romaji": "kōbai-iro",
+  "ridgway": "Spinel Red"
+ },
+ {
+  "id": "sudan-brown",
+  "english": "Sudan Brown",
+  "kana": "ちやうじちや",
+  "kanji": "丁字茶",
+  "kanji_modern": "丁字茶",
+  "romaji": "chōjicha",
+  "ridgway": "Sudan Brown"
+ },
+ {
+  "id": "sulphine-yellow",
+  "english": "Sulphine Yellow",
+  "kana": "きはだいろ",
+  "kanji": "黃蘗色",
+  "kanji_modern": "黄蘗色",
+  "romaji": "kihada-iro",
+  "ridgway": "Sulphine Yellow"
+ },
+ {
+  "id": "sulphur-yellow",
+  "english": "Sulphur Yellow",
+  "kana": "むしくりいろ",
+  "kanji": "蒸栗色",
+  "kanji_modern": "蒸栗色",
+  "romaji": "mushikuri-iro",
+  "ridgway": "Sulphur Yellow"
+ },
+ {
+  "id": "taupe-brown",
+  "english": "Taupe Brown",
+  "kana": "こきいろ",
+  "kanji": "濃色(裝束の)",
+  "kanji_modern": "濃色(装束の)",
+  "romaji": "koki-iro",
+  "ridgway": "Taupe Brown"
+ },
+ {
+  "id": "turquoise-green",
+  "english": "Turquoise Green",
+  "kana": "びやくろく",
+  "kanji": "白綠",
+  "kanji_modern": "白緑",
+  "romaji": "byakuroku",
+  "ridgway": "Turquoise Green"
+ },
+ {
+  "id": "vanderpoels-blue",
+  "english": "Vanderpoel's Blue",
+  "kana": "はなだいろ",
+  "kanji": "縹色",
+  "kanji_modern": "縹色",
+  "romaji": "hanada-iro",
+  "ridgway": "Vanderpoel's Blue"
+ },
+ {
+  "id": "vandyke-brown",
+  "english": "Vandyke Brown",
+  "kana": "こげちやいろ",
+  "kanji": "焦茶色",
+  "kanji_modern": "焦茶色",
+  "romaji": "kogecha-iro",
+  "ridgway": "Vandyke Brown"
+ },
+ {
+  "id": "vandyke-red",
+  "english": "Vandyke Red",
+  "kana": "べにえびちや",
+  "kanji": "紅海老茶",
+  "kanji_modern": "紅海老茶",
+  "romaji": "beni-ebicha",
+  "ridgway": "Vandyke Red"
+ },
+ {
+  "id": "venice-green",
+  "english": "Venice Green",
+  "kana": "みづあさぎ",
+  "kanji": "水淺葱",
+  "kanji_modern": "水浅葱",
+  "romaji": "mizu-asagi",
+  "ridgway": "Venice Green"
+ },
+ {
+  "id": "vernonia-purple",
+  "english": "Vernonia Purple",
+  "kana": "ぼたんねずみ",
+  "kanji": "牡丹鼠",
+  "kanji_modern": "牡丹鼠",
+  "romaji": "botan-nezumi",
+  "ridgway": "Vernonia Purple"
+ },
+ {
+  "id": "victoria-lake",
+  "english": "Victoria Lake",
+  "kana": "くりかはいろ",
+  "kanji": "栗皮色",
+  "kanji_modern": "栗皮色",
+  "romaji": "kurikawa-iro",
+  "ridgway": "Victoria Lake"
+ },
+ {
+  "id": "vinaceous-cinnamon",
+  "english": "Vinaceous Cinnamon",
+  "kana": "かういろ",
+  "kanji": "香色",
+  "kanji_modern": "香色",
+  "romaji": "kō-iro",
+  "ridgway": "Vinaceous-Cinnamon"
+ },
+ {
+  "id": "vinaceous-tawny",
+  "english": "Vinaceous Tawny",
+  "kana": "かきしぶいろ",
+  "kanji": "柿澁色",
+  "kanji_modern": "柿渋色",
+  "romaji": "kakishibu-iro",
+  "ridgway": "Vinaceous-Tawny"
+ },
+ {
+  "id": "violet",
+  "english": "Violet",
+  "kana": "むらさきいろ",
+  "kanji": "紫色(純色)",
+  "kanji_modern": "紫色(純色)",
+  "romaji": "murasaki-iro",
+  "ridgway": null
+ },
+ {
+  "id": "violet-blue",
+  "english": "Violet Blue",
+  "kana": "はないろ",
+  "kanji": "花色",
+  "kanji_modern": "花色",
+  "romaji": "hana-iro",
+  "ridgway": null
+ },
+ {
+  "id": "violet-carmine",
+  "english": "Violet Carmine",
+  "kana": "くはぞめいろ",
+  "kanji": "桑染色",
+  "kanji_modern": "桑染色",
+  "romaji": "kuwazome-iro",
+  "ridgway": "Violet Carmine"
+ },
+ {
+  "id": "violet-red",
+  "english": "Violet Red",
+  "kana": "きやうむらさき",
+  "kanji": "京紫",
+  "kanji_modern": "京紫",
+  "romaji": "kyō-murasaki",
+  "ridgway": null
+ },
+ {
+  "id": "violet-ultramarine",
+  "english": "Violet Ultramarine",
+  "kana": "こいききやういろ",
+  "kanji": "濃桔梗色",
+  "kanji_modern": "濃桔梗色",
+  "romaji": "koi-kikyō-iro",
+  "ridgway": "Violet Ultramarine"
+ },
+ {
+  "id": "warm-gray",
+  "english": "Warm Gray",
+  "kana": "はひいろ",
+  "kanji": "灰色",
+  "kanji_modern": "灰色",
+  "romaji": "hai-iro",
+  "ridgway": null
+ },
+ {
+  "id": "white",
+  "english": "White",
+  "kana": "しろいろ",
+  "kanji": "白色",
+  "kanji_modern": "白色",
+  "romaji": "shiro-iro",
+  "ridgway": "White"
+ },
+ {
+  "id": "yellow",
+  "english": "Yellow",
+  "kana": "きいろ",
+  "kanji": "黃色(純色)",
+  "kanji_modern": "黄色(純色)",
+  "romaji": "ki-iro",
+  "ridgway": null
+ },
+ {
+  "id": "yellow-green",
+  "english": "Yellow Green",
+  "kana": "わかくさいろ",
+  "kanji": "若草色",
+  "kanji_modern": "若草色",
+  "romaji": "wakakusa-iro",
+  "ridgway": "Yellow-Green"
+ },
+ {
+  "id": "yellow-ocher",
+  "english": "Yellow Ocher",
+  "kana": "やまぶきちや",
+  "kanji": "山吹茶",
+  "kanji_modern": "山吹茶",
+  "romaji": "yamabukicha",
+  "ridgway": "Yellow Ocher"
+ },
+ {
+  "id": "yellow-orange",
+  "english": "Yellow Orange",
+  "kana": "かうじいろ",
+  "kanji": "柑子色",
+  "kanji_modern": "柑子色",
+  "romaji": "kōji-iro",
+  "ridgway": null
+ }
+]

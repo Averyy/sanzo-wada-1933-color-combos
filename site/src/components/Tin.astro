@@ -1,0 +1,64 @@
+---
+import shape from "../art/home-tin-shape-616.webp";
+import { art } from "../lib/art";
+
+interface Props {
+  tin: number;
+  second: boolean;
+}
+
+const { tin, second } = Astro.props;
+const mask = (src: string) => `--mask:url(${src})`;
+---
+
+<div class="paint" style={mask(shape.src)} aria-hidden="true">
+  <i style={mask(art(`home-tin-${tin}-ink`).src)}></i>
+  {second && <i class="second" style={mask(art(`home-tin-${tin}-second`).src)}></i>}
+  <img src={art(`home-tin-${tin}-relief`).src} width="616" height="1120" alt="" loading="lazy" decoding="async">
+</div>
+
+<style>
+  .paint {
+    position: absolute;
+    left: calc(var(--left) * var(--w));
+    bottom: calc(116 * var(--w));
+    width: calc(616 * var(--w));
+    height: calc(1120 * var(--w));
+    background-color: var(--tin);
+    mask: var(--mask) 0 0 / 100% 100% no-repeat;
+    isolation: isolate;
+  }
+
+  i,
+  img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  i {
+    background-color: var(--drawing);
+    mask: var(--mask) 0 0 / 100% 100% no-repeat;
+  }
+
+  .second {
+    background-color: var(--second);
+  }
+
+  img {
+    mix-blend-mode: hard-light;
+  }
+
+  .paint,
+  i {
+    transition: background-color 0.3s ease-out;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .paint,
+    i {
+      transition: none;
+    }
+  }
+</style>

@@ -1,0 +1,38 @@
+---
+import Page from "../layouts/Page.astro";
+import { trail } from "../lib/schema";
+import { prose, sections } from "../lib/prose";
+import "../styles/plain.css";
+import "../styles/prose.css";
+
+interface Props {
+  name: string;
+  about?: Record<string, unknown>[];
+}
+
+const { name, about = [] } = Astro.props;
+const { frontmatter } = prose[name];
+---
+
+<Page title={frontmatter.title} description={frontmatter.description} path={`/${name}`} about={[trail([frontmatter.heading, `/${name}`]), ...about]}>
+  <div class="head">
+    <h1>{frontmatter.heading}</h1>
+    <p>{frontmatter.lead}</p>
+  </div>
+  <article class={`prose ${name}`}>
+    {(await sections(name)).map(({ html, id }) => <section class={id} set:html={html} />)}
+  </article>
+</Page>
+
+<script>
+  import "../scripts/copy";
+
+  for (const block of document.querySelectorAll("article pre")) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.dataset.copy = block.textContent!.trim().replace(/\s+/g, " ");
+    button.textContent = "Copy";
+    button.setAttribute("aria-label", `Copy ${button.dataset.copy}`);
+    block.append(button);
+  }
+</script>

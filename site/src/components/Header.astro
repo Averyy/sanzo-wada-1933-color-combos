@@ -1,0 +1,125 @@
+---
+import Arrow from "./Arrow.astro";
+
+const here = Astro.url.pathname;
+const current = (path: string) => (here === path || here.startsWith(`${path}/`) ? (here === path ? "page" : "true") : undefined);
+const links = [
+  { path: "/", name: "Home" },
+  { path: "/combinations", name: "Combinations" },
+  { path: "/colors", name: "Colors" },
+  { path: "/about", name: "About" },
+];
+---
+
+<header>
+  <a class="mark" href="/" lang="ja" aria-label="配色總鑑, Wada 1933, home">配色總鑑</a>
+  <nav aria-label="Main">
+    {links.map(({ path, name }) => <a href={path} aria-current={current(path)}>{name}</a>)}
+    <a class="go" href="/agents" aria-current={current("/agents")}>For AI agents <Arrow /></a>
+  </nav>
+</header>
+
+<style>
+  header {
+    position: relative;
+    z-index: 3;
+    flex: none;
+    margin: 0 var(--margin);
+    padding: 14px 0 6px;
+    border-bottom: 1px solid var(--frame);
+  }
+
+  .mark {
+    display: inline-block;
+    padding: 4px 0;
+    color: var(--ink);
+    font: 800 30px/1.25 var(--japanese);
+    letter-spacing: 0.08em;
+  }
+
+  .mark:hover {
+    text-decoration: none;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 20px;
+  }
+
+  nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--ink);
+    font-size: 16px;
+    line-height: 1.25;
+  }
+
+  nav .go {
+    color: var(--blue);
+  }
+
+  nav [aria-current] {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.4em;
+  }
+
+  @media (max-width: 999.98px) {
+    nav .go {
+      position: absolute;
+      right: 0;
+      top: 14px;
+    }
+  }
+
+  @media (max-width: 379.98px) {
+    nav {
+      column-gap: 14px;
+    }
+  }
+
+  @media (max-width: 339.98px) {
+    nav {
+      column-gap: 10px;
+    }
+
+    nav a {
+      font-size: 15px;
+    }
+  }
+
+  @media (max-width: 299.98px) {
+    nav .go {
+      position: static;
+    }
+  }
+
+  @media (min-width: 1000px) {
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: var(--header);
+      padding: 0;
+    }
+
+    .mark {
+      padding: 0;
+      margin-top: calc(-3 * var(--u));
+      font-size: calc(34 * var(--u));
+      line-height: calc(44 * var(--u));
+    }
+
+    nav {
+      flex-wrap: nowrap;
+      column-gap: calc(45.5 * var(--u));
+      margin-top: calc(2 * var(--u));
+    }
+
+    nav a {
+      font-size: calc(19 * var(--u));
+    }
+  }
+</style>

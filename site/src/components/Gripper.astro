@@ -1,0 +1,235 @@
+---
+import parts from "../art/gripper.svg?raw";
+import shadow from "../art/home-gripper-shadow-625.webp";
+import upper from "../art/home-gripper-shadow-upper-625.webp";
+import lower from "../art/home-gripper-shadow-lower-625.webp";
+import cast from "../art/home-strip-shadow-596.webp";
+import coral from "../art/home-strip-3-936.webp";
+import cerulean from "../art/home-strip-107-936.webp";
+import turquoise from "../art/home-strip-43-936.webp";
+import orange from "../art/home-strip-21-936.webp";
+import carmine from "../art/home-strip-34-936.webp";
+import { palette } from "../lib/home";
+
+const STEP = 20;
+const DROP = [4, 9];
+const pivot = [-30, 0];
+const fan = [
+  { id: 3, image: coral },
+  { id: 107, image: cerulean },
+  { id: 43, image: turquoise },
+  { id: 21, image: orange },
+  { id: 34, image: carmine },
+].map((strip, i) => ({ ...strip, angle: i * STEP }));
+const turns = fan.map(({ id }) => palette(`three-color-${id}`).hexes);
+const colors = ([a, b, c]: string[]) => `--a:${a};--b:${b};--c:${c}`;
+const under = (angle: number) => {
+  const a = (angle * Math.PI) / 180;
+  const [x, y] = [DROP[0] * Math.cos(a) + DROP[1] * Math.sin(a), DROP[1] * Math.cos(a) - DROP[0] * Math.sin(a)];
+  return `translate(calc(${x.toFixed(2)} * var(--k)), calc(${y.toFixed(2)} * var(--k)))`;
+};
+
+const jaw = ["jaw-forging", "pad-shoe"];
+const pieces = [
+  { uses: ["cable", "piston", "sleeve", "wrist"], box: [520, -570, 2290, 650] },
+  { uses: jaw, box: [-140, -490, 980, 450], jaw: 1 },
+  { uses: jaw, box: [-90, -160, 950, 560], jaw: -1 },
+  { uses: ["hinge"], box: [540, -260, 330, 330] },
+];
+const tilt = 9;
+const lean = (tilt * Math.PI) / 180;
+const around = ([x, y, w, h]: number[]) => {
+  const by = lean + (8 * Math.PI) / 180;
+  const points = [[x, y], [x + w, y], [x, y + h], [x + w, y + h]].map(([a, b]) => [a * Math.cos(by) - b * Math.sin(by), a * Math.sin(by) + b * Math.cos(by)]);
+  const [xs, ys] = [0, 1].map(i => points.map(p => p[i]));
+  const [left, top] = [Math.floor(Math.min(...xs)), Math.floor(Math.min(...ys))];
+  return [left, top, Math.ceil(Math.max(...xs)) - left, Math.ceil(Math.max(...ys)) - top];
+};
+const place = (x: number, y: number) => [(x - 135) * Math.cos(lean) - (y - 449) * Math.sin(lean), (x - 135) * Math.sin(lean) + (y - 449) * Math.cos(lean)];
+const [hingeX, hingeY] = place(843, 449);
+
+const bend = (points: number[][], steps: number) =>
+  Array.from({ length: steps }, (_, i) => {
+    const t = (i + 1) / steps;
+    let row = points;
+    while (row.length > 1) row = row.slice(1).map((point, j) => point.map((v, axis) => row[j][axis] + (v - row[j][axis]) * t));
+    return row[0];
+  });
+const edge = [
+  [-3500, -180],
+  [-325, -180],
+  ...bend([[-325, -180], [-325, 48], [0, 142], [0, 299]], 24),
+  ...bend([[0, 299], [0, 384], [-28, 449]], 8),
+  ...bend([[-28, 449], [0, 514], [0, 599]], 8),
+  ...bend([[0, 599], [0, 756], [-325, 850], [-325, 1078]], 24),
+  [-3500, 1078],
+];
+const flow = `polygon(${edge.map(([x, y]) => place(x, y).map(v => `calc(${v.toFixed(1)} * var(--k))`).join(" ")).join(", ")})`;
+const units = (values: number[]) => values.map((v, i) => `--${"xywh"[i]}:${v}`).join(";");
+---
+
+<div class="gripper" data-turns={JSON.stringify(turns)} data-lean={tilt} data-step={STEP} data-drop={DROP.join(",")} style={`--flow:${flow};--tilt:${tilt}deg;--at-x:${pivot[0]};--at-y:${pivot[1]};--pin-x:${hingeX};--pin-y:${hingeY}`}>
+  <script is:inline>
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.currentScript.parentElement.setAttribute("data-packed", "");
+  </script>
+  <Fragment set:html={parts} />
+  <div class="level">
+    {fan.map(({ image, angle }, i) => (
+      <div class="card" data-seat={angle} style={`z-index:${fan.length - i};transform:rotate(${angle}deg)`}>
+        <img class="cast" src={cast.src} width={cast.width} height={cast.height} alt="" style={`transform:${under(angle)}`}>
+        <img class="face" src={image.src} width={image.width} height={image.height} alt="" fetchpriority="high" decoding="sync">
+      </div>
+    ))}
+  </div>
+  {[[shadow], [upper, 1], [lower, -1]].map(([image, jaw]: any[]) => (
+    <img class="shadow" data-jaw={jaw} src={image.src} width={image.width} height={image.height} alt="" decoding="async">
+  ))}
+  {["worn", "next"].map((name, i) => (
+    <div class="coat" data-coat={name} style={colors(turns[i])}>
+      <div class="held">
+        {pieces.map(({ uses, box: flat, jaw }) => ({ uses, box: around(flat), jaw })).map(({ uses, box, jaw }) => (
+          <svg data-jaw={jaw} viewBox={box.join(" ")} style={`${units(box)};--turn-x:${(hingeX - box[0]).toFixed(1)};--turn-y:${(hingeY - box[1]).toFixed(1)}`}>
+            <g transform={`rotate(${tilt}) translate(-135 -449)${jaw === -1 ? " translate(0 898) scale(1 -1)" : ""}`} stroke-linejoin="round" stroke-linecap="round">
+              {uses.map(part => <use href={`#grip-${part}`} />)}
+            </g>
+          </svg>
+        ))}
+      </div>
+    </div>
+  ))}
+</div>
+
+<script>
+  import "../scripts/gripper";
+</script>
+
+<style>
+  .gripper {
+    --ink: #090809;
+    --metal: #fff0d5;
+    --k: calc(var(--size) * var(--s));
+    position: absolute;
+    isolation: isolate;
+    transform-origin: calc(var(--pin-x) * var(--k)) calc(var(--pin-y) * var(--k));
+    left: calc(var(--from) + var(--x-grip) * var(--s));
+    top: calc(var(--y-grip) * var(--s));
+    will-change: transform;
+  }
+
+  .gripper > :global(svg) {
+    position: absolute;
+  }
+
+  .shadow {
+    position: absolute;
+    left: calc(-260 * var(--k));
+    top: calc(-620 * var(--k));
+    width: calc(2500 * var(--k));
+    max-width: none;
+    height: calc(1420 * var(--k));
+    transform-origin: calc((var(--pin-x) + 260) * var(--k)) calc((var(--pin-y) + 620) * var(--k));
+    will-change: transform;
+  }
+
+  .level {
+    position: absolute;
+    transform: rotate(var(--tilt));
+    transform-origin: 0 0;
+  }
+
+  .coat,
+  .held {
+    position: absolute;
+    width: calc(1000 * var(--k));
+    height: calc(1000 * var(--k));
+    will-change: transform;
+  }
+
+  .coat[data-coat="next"] {
+    visibility: hidden;
+  }
+
+  .coat svg {
+    position: absolute;
+    left: calc(var(--x) * var(--k));
+    top: calc(var(--y) * var(--k));
+    width: calc(var(--w) * var(--k));
+    height: calc(var(--h) * var(--k));
+    transform-origin: calc(var(--turn-x) * var(--k)) calc(var(--turn-y) * var(--k));
+    will-change: transform;
+  }
+
+  .card {
+    position: absolute;
+    width: 0;
+    height: 0;
+    transform-origin: calc(var(--at-x) * var(--k)) calc(var(--at-y) * var(--k));
+    will-change: transform;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .gripper[data-packed] .card:not(:first-child) {
+      visibility: hidden;
+    }
+  }
+
+  .face, .cast {
+    position: absolute;
+    max-width: none;
+  }
+
+  .face {
+    left: calc(-804 * var(--k));
+    top: calc(-154 * var(--k));
+    width: calc(936 * var(--k));
+    height: calc(308 * var(--k));
+  }
+
+  .cast {
+    left: calc(-932 * var(--k));
+    top: calc(-282 * var(--k));
+    width: calc(1192 * var(--k));
+    height: calc(564 * var(--k));
+    will-change: transform, opacity;
+  }
+
+  :global(.grip-a) {
+    fill: var(--a);
+  }
+
+  :global(.grip-b) {
+    fill: var(--b);
+  }
+
+  :global(.grip-c) {
+    fill: var(--c);
+  }
+
+  :global(.grip-ink) {
+    fill: var(--ink);
+  }
+
+  :global(.grip-metal) {
+    fill: var(--metal);
+  }
+
+  :global(.grip-line-a) {
+    stroke: var(--a);
+  }
+
+  :global(.grip-line-b) {
+    stroke: var(--b);
+  }
+
+  :global(.grip-line-c) {
+    stroke: var(--c);
+  }
+
+  :global(.grip-line-ink) {
+    stroke: var(--ink);
+  }
+
+  :global(.grip-line-metal) {
+    stroke: var(--metal);
+  }
+</style>

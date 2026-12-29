@@ -1,0 +1,15 @@
+{
+ "a-first": {
+  "pair-1-right": {"note": "library seal over the chip", "sample": [0.05, 0.08, 0.28, 0.92]},
+  "pair-61-right": {"note": "library seal over the chip", "sample": [0.06, 0.06, 0.92, 0.31]},
+  "pair-119-right": {"note": "stain over the chip", "sample": [0.74, 0.15, 0.93, 0.85]},
+  "triple-61-middle": {"note": "library seal over the chip", "sample": [0.06, 0.05, 0.68, 0.95]},
+  "triple-61-right": {"note": "library seal over the chip", "sample": [0.06, 0.06, 0.94, 0.36]},
+  "fourfold-1-right": {"note": "library seal over the chip", "sample": [0.03, 0.08, 0.16, 0.90]},
+  "fourfold-1-bottom": {"note": "library seal over the chip", "sample": [0.10, 0.08, 0.64, 0.90]},
+  "fourfold-57-left": {"note": "accession number stamped on the chip", "sample": [0.50, 0.08, 0.95, 0.90]},
+  "fourfold-101-top": {"note": "chip discolored", "sample": [0.08, 0.68, 0.92, 0.92], "exclude": true},
+  "triple-84-left": {"note": "marks of another paint on the chip"},
+  "triple-59-right": {"note": "surface rubbed"}
+ }
+}

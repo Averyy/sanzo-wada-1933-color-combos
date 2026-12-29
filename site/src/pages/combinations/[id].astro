@@ -1,0 +1,22 @@
+---
+import CombinationPage from "../../components/CombinationPage.astro";
+import ListPage from "../../components/ListPage.astro";
+import { type Combination, type List, combinations, lists } from "../../lib/book";
+
+export function getStaticPaths() {
+  return [
+    ...combinations.map(combination => ({ params: { id: combination.id }, props: { combination, list: undefined } })),
+    ...lists.map(list => ({ params: { id: list.id }, props: { list, combination: undefined } })),
+  ];
+}
+
+interface Props {
+  combination?: Combination;
+  list?: List;
+}
+
+const { combination, list } = Astro.props;
+---
+
+{combination && <CombinationPage combination={combination} />}
+{list && <ListPage list={list} />}

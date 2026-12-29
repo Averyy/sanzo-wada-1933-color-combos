@@ -1,0 +1,541 @@
+---
+import { css } from "../../../skills/sanzo-wada-colors/scripts/wada.mjs";
+import Page from "../layouts/Page.astro";
+import { MONTH_NAMES, type Combination, onBlack, onWhite, partners } from "../lib/book";
+import { textContrast } from "../lib/contrast";
+import { describeCombination, origin } from "../lib/documents";
+import { picture } from "../lib/paper";
+import { combinationThing, trail } from "../lib/schema";
+import { typeset } from "../lib/typeset";
+import { BLACK, WHITE, ratio } from "../../../skills/sanzo-wada-colors/scripts/wada.mjs";
+import Names from "./Names.astro";
+import Sheets from "./Sheets.astro";
+import "../styles/plain.css";
+
+interface Props {
+  combination: Combination;
+}
+
+const { combination: c } = Astro.props;
+const path = `/combinations/${c.id}`;
+const names = c.colors.map(k => k.english);
+const tall = Boolean(c.month) || c.type === "plate";
+const pair = c.colors.length === 2;
+const source = c.month ? ["Sanzo Wada's Haishoku Sōkan, monthly series (1934-35)."] : c.type === "plate" ? ["Sanzo Wada's Haishoku Sōkan, first edition (1933-34)."] : origin(c);
+const contrasts = textContrast(c);
+const samples = contrasts.flatMap(group => group.pairs).length;
+const related = partners(c).slice(0, 8).map(r => r.combination);
+const title = c.month ? `${MONTH_NAMES[c.month - 1]} colors by Sanzo Wada: ${c.label.split(",")[0].toLowerCase()} of the monthly series` : `${c.title} | Sanzo Wada ${c.number ? `no. ${c.number}` : c.label.toLowerCase()}`;
+const legible = (hex: string) => (onWhite(hex) > onBlack(hex) ? WHITE : BLACK);
+---
+
+<Page title={title} description={describeCombination(c)} path={path} data about={[trail(["Combinations", "/combinations"], [c.label, path]), combinationThing(c)]}>
+  <div class:list={["block opening", { tall, plate: c.type === "plate" }]}>
+    <div class="words">
+      <h1 class:list={{ long: !tall && !pair }}>{tall ? c.label : <Names names={names} and />}</h1>
+      <p class="source">{source.map((line, i) => <>{i > 0 && " "}<span>{typeset(line)}</span></>)}</p>
+      <div class="actions">
+        <button class="copy" type="button" data-copy={c.colors.map(k => k.hex).join(", ")} aria-label="Copy all hex values"><span data-word>Copy hex</span></button>
+        <button class="copy" type="button" data-copy={css(c)} aria-label="Copy the CSS"><span data-word>Copy CSS</span></button>
+      </div>
+      <div class="strip" aria-hidden="true">
+        {c.colors.map(k => <a href={`/colors/${k.id}`} tabindex="-1" style={`flex-grow: ${k.share ?? 1}; color: ${legible(k.hex)}; background: ${k.hex}`}>{k.share && `${k.share}%`}</a>)}
+      </div>
+      <ul class:list={["paints", pair ? "pair" : "rows"]} aria-label="The colors">
+        {c.colors.map(k => (
+          <li>
+            {!pair && <a class="chip" href={`/colors/${k.id}`} style={`--color:${k.hex}`} tabindex="-1" aria-hidden="true"></a>}
+            <div class="who">
+              <h2><a href={`/colors/${k.id}`}>{typeset(k.english)}</a></h2>
+              <p><span lang="ja">{k.japanese}</span> {typeset(k.meaning)}</p>
+            </div>
+            <div class="values">
+              <button class="copy" type="button" data-copy={k.hex} aria-label={`Copy ${k.hex}`}><span data-word>{k.hex}</span></button>
+              <p>oklch({k.oklch})</p>
+            </div>
+            {k.share && <p class="share">{k.share}%<span> of the strip</span></p>}
+          </li>
+        ))}
+      </ul>
+    </div>
+    <figure>
+      <img {...picture(c.id)} sizes={tall ? "(min-width: 760px) 32vw, 72vw" : "(min-width: 760px) 42vw, 92vw"} alt={`${c.label} in the original book: ${names.join(", ")}`} fetchpriority="high" decoding="sync">
+      <figcaption aria-label="The original page at the National Diet Library">{c.scans.map((s, i) => <>{i > 0 && " "}<a href={s.url}>{typeset(s.edition)}</a></>)}</figcaption>
+    </figure>
+  </div>
+  <section class="block contrast">
+    <h2>Text contrast</h2>
+    {contrasts.map(({ words, pairs }) => (
+      <>
+        {words.map(line => <p>{typeset(line)}</p>)}
+        {pairs.length > 0 && (
+          <ul class:list={["proofs", { halves: samples === 2 }]}>
+            {pairs.map(({ colors: [ground, text], ratio: value }) => <li style={`color: ${text.hex}; background: ${ground.hex}`}><span>{typeset(text.name)} on {typeset(ground.name)}</span> <span>{ratio(value)}</span></li>)}
+          </ul>
+        )}
+      </>
+    ))}
+  </section>
+  {related.length > 0 && (
+    <section class="block">
+      <h2>Others that share two or more of its colors</h2>
+      <Sheets items={related} first={0} />
+    </section>
+  )}
+</Page>
+
+<script>
+  import "../scripts/copy";
+</script>
+
+<style>
+  .opening {
+    display: grid;
+    gap: 40px;
+    padding-top: 30px;
+  }
+
+  .words {
+    min-width: 0;
+    container-type: inline-size;
+  }
+
+  h1 {
+    font-size: clamp(36px, 10.5vw, 60px);
+    line-height: 1;
+  }
+
+  h1.long {
+    font-size: clamp(32px, 9vw, 50px);
+  }
+
+  .tall h1 {
+    font-size: clamp(42px, 12.3vw, 70px);
+  }
+
+  .source {
+    margin-top: 16px;
+    line-height: 24px;
+    text-wrap: pretty;
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 32px;
+    margin: 10px 0 9px;
+  }
+
+  .actions .copy::before {
+    width: 18px;
+    height: 18px;
+  }
+
+  .strip {
+    display: flex;
+    height: 100px;
+  }
+
+  .strip a {
+    flex: 1 1 0;
+    display: grid;
+    place-items: center;
+    min-width: 0;
+    font-size: 14px;
+    text-decoration: none;
+    transition: translate 0.16s ease-out, box-shadow 0.16s ease-out;
+  }
+
+  .paints h2 {
+    font: 700 21px/1.2 var(--display);
+  }
+
+  .paints h2 a {
+    color: var(--ink);
+  }
+
+  .paints p {
+    color: var(--soft);
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .paints [lang] {
+    margin-right: 0.3em;
+    font-size: 1.1em;
+    white-space: nowrap;
+  }
+
+  .paints .copy {
+    justify-self: start;
+    font-size: 17px;
+  }
+
+  .paints .copy::before {
+    width: 16px;
+    height: 16px;
+  }
+
+  .paints .copy + p {
+    white-space: nowrap;
+  }
+
+  .paints .share {
+    color: var(--ink);
+    font-size: 17px;
+  }
+
+  .share span {
+    display: none;
+  }
+
+  .pair {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(max(160px, 40%), 1fr));
+    margin-top: 12px;
+  }
+
+  .pair li {
+    display: grid;
+    grid-row: span 4;
+    grid-template-rows: subgrid;
+    padding-bottom: 12px;
+  }
+
+  .pair li > div {
+    display: contents;
+  }
+
+  .pair h2 {
+    padding-right: 3px;
+    font-size: 20px;
+  }
+
+  .pair .who p {
+    padding-right: 10px;
+  }
+
+  .pair .who p {
+    margin-top: 3px;
+  }
+
+  .rows {
+    display: grid;
+    gap: 14px;
+    margin-top: 26px;
+  }
+
+  .rows li {
+    display: grid;
+    grid-template-columns: 38px minmax(0, 1fr) auto;
+    column-gap: 14px;
+    align-items: start;
+  }
+
+  .rows .chip {
+    aspect-ratio: 1;
+  }
+
+  .rows .values {
+    grid-column: 2 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .rows .share {
+    grid-column: 3;
+    grid-row: 1;
+    margin-top: 3px;
+  }
+
+  @container (min-width: 560px) {
+    .strip {
+      height: 142px;
+    }
+
+    .strip a {
+      font-size: 20px;
+    }
+
+    .paints h2 {
+      font-size: 24px;
+    }
+
+    .paints p {
+      font-size: 16px;
+    }
+
+    .paints .copy {
+      font-size: 19px;
+    }
+
+    .paints .copy::before {
+      width: 18px;
+      height: 18px;
+    }
+
+    .rows {
+      grid-template-columns: 48px minmax(0, 1fr) max-content max-content;
+      gap: 24px 18px;
+      margin-top: 34px;
+    }
+
+    .rows li {
+      grid-column: 1 / -1;
+      grid-template-columns: subgrid;
+    }
+
+    .rows .values {
+      grid-column: 3;
+      display: block;
+    }
+
+    .rows .copy {
+      min-height: 30px;
+      margin-block: -2px 0;
+    }
+
+    .rows .values p {
+      line-height: 28px;
+    }
+
+    .rows .share {
+      grid-column: 4;
+      align-self: center;
+      margin: 0;
+    }
+
+    .share span {
+      display: inline;
+    }
+  }
+
+  figure {
+    min-width: 0;
+  }
+
+  figure img {
+    width: 100%;
+    height: auto;
+    box-shadow: 0 1px 1px rgb(82 45 20 / 0.24), 0 4px 14px rgb(82 45 20 / 0.2);
+  }
+
+  .tall figure img {
+    width: 80%;
+    max-width: 456px;
+    margin: 0 auto;
+  }
+
+  figcaption {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 20px;
+    margin-top: 6px;
+  }
+
+  figcaption a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: 15px;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.25em;
+  }
+
+  .contrast p {
+    margin-top: 6px;
+    line-height: 1.5;
+    text-wrap: pretty;
+  }
+
+  .contrast > h2 {
+    margin-bottom: 8px;
+  }
+
+  .proofs {
+    margin-top: 14px;
+  }
+
+  .proofs + p {
+    margin-top: 16px;
+  }
+
+  @media (max-width: 759.98px) {
+    .opening:not(.tall) figcaption {
+      justify-content: space-between;
+    }
+  }
+
+  @media (hover: hover) {
+    .strip a:hover {
+      z-index: 1;
+      translate: 0 -6px;
+      box-shadow: 0 16px 22px -6px rgb(82 45 20 / 0.5);
+    }
+
+    .chip {
+      transition: translate 0.16s ease-out, box-shadow 0.16s ease-out;
+    }
+
+    .rows li:has(.chip:hover, h2 a:hover) .chip {
+      translate: 0 -3px;
+      box-shadow: 0 9px 12px -4px rgb(82 45 20 / 0.5);
+    }
+
+    .rows li:has(.chip:hover) h2 a {
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.2em;
+    }
+
+    figcaption a:hover {
+      text-decoration-thickness: 2px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .strip a,
+    .chip {
+      translate: none !important;
+      transition: none;
+    }
+  }
+
+  @media (min-width: 760px) {
+    .opening {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: start;
+      padding-top: 40px;
+    }
+
+    .opening.tall {
+      grid-template-columns: minmax(0, 700fr) minmax(0, 456fr);
+    }
+
+    .tall figure img {
+      width: 100%;
+    }
+
+    h1,
+    .tall h1 {
+      font-size: clamp(38px, 5vw, 60px);
+    }
+
+    h1.long {
+      font-size: clamp(32px, 4vw, 48px);
+    }
+  }
+
+  @media (min-width: 1000px) {
+    .opening {
+      gap: calc(64 * var(--u));
+      padding-top: calc(48 * var(--u));
+    }
+
+    .opening.tall {
+      grid-template-columns: minmax(0, calc(677 * var(--u))) minmax(0, calc(441 * var(--u)));
+      gap: calc(97 * var(--u));
+    }
+
+    h1 {
+      font-size: calc(66 * var(--u));
+    }
+
+    h1.long {
+      font-size: calc(48 * var(--u));
+    }
+
+    .tall h1 {
+      font-size: calc(79 * var(--u));
+    }
+
+    .plate h1 {
+      font-size: calc(66 * var(--u));
+    }
+
+    .source {
+      margin-top: calc(18 * var(--u));
+      font-size: max(16px, calc(19.5 * var(--u)));
+      line-height: 1.487;
+    }
+
+    .source span {
+      display: block;
+    }
+
+    .tall .source {
+      margin-top: calc(9 * var(--u));
+    }
+
+    .actions {
+      margin: calc(20 * var(--u)) 0 calc(14 * var(--u));
+    }
+
+    .long ~ .actions {
+      margin-top: calc(10 * var(--u));
+    }
+
+    .tall .actions {
+      margin-bottom: calc(23 * var(--u));
+    }
+
+    .actions .copy {
+      font-size: max(16px, calc(19.5 * var(--u)));
+    }
+
+    .strip {
+      height: calc(133 * var(--u));
+    }
+
+    .tall .strip {
+      height: calc(137 * var(--u));
+    }
+
+    .long ~ .strip {
+      height: calc(100 * var(--u));
+    }
+
+    .pair {
+      margin-top: calc(18 * var(--u));
+    }
+
+    .pair h2 {
+      font-size: calc(26 * var(--u));
+    }
+
+    .pair p {
+      font-size: max(14.5px, calc(15.5 * var(--u)));
+      line-height: 1.548;
+    }
+
+    .pair .copy {
+      margin-top: calc(3 * var(--u));
+      font-size: max(16px, calc(19.5 * var(--u)));
+    }
+
+    figcaption a {
+      font-size: max(14.5px, calc(16.5 * var(--u)));
+    }
+
+    .contrast {
+      padding-top: calc(51 * var(--u));
+    }
+
+    .contrast p {
+      margin-top: calc(6 * var(--u));
+      font-size: max(16px, calc(18.4 * var(--u)));
+      line-height: 1.576;
+    }
+
+    .proofs {
+      margin-top: calc(18 * var(--u));
+    }
+
+    .proofs + p {
+      margin-top: calc(18 * var(--u));
+    }
+  }
+</style>

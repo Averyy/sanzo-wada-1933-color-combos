@@ -1,0 +1,274 @@
+---
+import Sheets from "../../components/Sheets.astro";
+import Page from "../../layouts/Page.astro";
+import { type Color, colors, neighbors, onBlack, onWhite, twins, withColor } from "../../lib/book";
+import { BLACK, WHITE, ratio } from "../../../../skills/sanzo-wada-colors/scripts/wada.mjs";
+import { colorThing, trail } from "../../lib/schema";
+import { typeset } from "../../lib/typeset";
+import "../../styles/plain.css";
+
+export function getStaticPaths() {
+  return colors.map(color => ({ params: { id: color.id }, props: { color } }));
+}
+
+interface Props {
+  color: Color;
+}
+
+const { color: c } = Astro.props;
+const path = `/colors/${c.id}`;
+const found = withColor(c.id);
+const lines = [c.varies, c.meaning.toLowerCase() !== c.english.toLowerCase() && `The Japanese name means ${c.meaning}.`, c.note].filter(Boolean) as string[];
+const count = `${found.length} ${found.length === 1 ? "combination" : "combinations"}`;
+---
+
+<Page
+  title={`${c.english} ${c.japanese} ${c.hex}: a color by Sanzo Wada`}
+  description={`${c.english} is ${c.hex}. Its Japanese name ${c.japanese} (${c.reading}) says "${c.meaning}". See the ${count} Sanzo Wada made with it.`}
+  path={path}
+  data
+  about={[trail(["Colors", "/colors"], [c.english, path]), colorThing(c)]}
+>
+  <div class="block opening">
+    <i class="chip" style={`--color:${c.hex}`}></i>
+    <div class="words">
+      <h1>{typeset(c.english)} <span class:list={["whole", { many: c.japanese.length > 5 }]}><ruby lang="ja">{c.japanese}<rp> (</rp><rt lang="ja-Latn">{c.reading}</rt><rp>)</rp></ruby></span></h1>
+      {lines.length > 0 && <p>{typeset(lines.join(" "))}</p>}
+      {twins(c).map(t => <p>The book calls two different colors {typeset(c.english)}. The other one is <a href={`/colors/${t.id}`}><span lang="ja">{t.japanese}</span> {t.hex}</a>.</p>)}
+    </div>
+    <dl>
+      <div><dt>Hex</dt><dd><button class="copy" type="button" data-copy={c.hex} aria-label={`Copy ${c.hex}`}><span data-word>{c.hex}</span></button></dd></div>
+      <div><dt>OKLCH</dt><dd>{c.oklch}</dd></div>
+      <div><dt>Lab D50</dt><dd>{c.lab50.join(" ")}</dd></div>
+      <div><dt>With White <span>{WHITE}</span></dt><dd>{ratio(onWhite(c.hex))}</dd></div>
+      <div><dt>With Black <span>{BLACK}</span></dt><dd>{ratio(onBlack(c.hex))}</dd></div>
+    </dl>
+  </div>
+  <section class="block">
+    <h2>{count} with {typeset(c.english)}</h2>
+    <Sheets items={found} first={0} />
+  </section>
+  <section class="block">
+    <h2>Closest colors to {typeset(c.english)}</h2>
+    <p class="closer">A smaller ΔE means a closer match.</p>
+    <ul class="chips closest">{neighbors(c).map(({ color, distance }) => <li><a href={`/colors/${color.id}`}><i class="chip" style={`--color:${color.hex}`}></i><b>{typeset(color.english)}</b><span class="line"><span>{color.hex}</span> <span>{distance.toFixed(1)} ΔE</span></span></a></li>)}</ul>
+  </section>
+</Page>
+
+<script>
+  import "../../scripts/copy";
+</script>
+
+<style>
+  .opening {
+    display: grid;
+    padding-top: 20px;
+  }
+
+  .words {
+    display: contents;
+  }
+
+  h1 {
+    order: -1;
+    margin-bottom: 14px;
+    font-size: 44px;
+    line-height: 1.14;
+  }
+
+  h1 .whole {
+    margin-left: 0.14em;
+  }
+
+  h1 .many {
+    margin-left: 0;
+    font-size: 0.8em;
+  }
+
+  ruby {
+    font-family: "Shippori Names", var(--japanese);
+    ruby-align: center;
+  }
+
+  rt {
+    color: var(--soft);
+    font: 500 15px/1.2 var(--text);
+    text-transform: none;
+  }
+
+  .opening > .chip {
+    height: clamp(154px, 24vw, 220px);
+  }
+
+  .words p {
+    margin-top: 12px;
+    line-height: 25px;
+    text-wrap: pretty;
+  }
+
+  .words a [lang] {
+    white-space: nowrap;
+  }
+
+  dl {
+    margin-top: 20px;
+    border-top: 1px solid var(--frame);
+  }
+
+  dl > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 48px;
+    border-bottom: 1px solid var(--frame);
+  }
+
+  dt {
+    font: 700 19px/1.25 var(--display);
+  }
+
+  dt span {
+    margin-left: 0.5em;
+    color: var(--soft);
+    font: 500 15px/1 var(--text);
+  }
+
+  dd {
+    white-space: nowrap;
+  }
+
+  dd .copy {
+    margin-right: -10px;
+  }
+
+  .closer {
+    margin: -10px 0 20px;
+    color: var(--soft);
+  }
+
+  .closest {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .closest li {
+    padding-bottom: 20px;
+  }
+
+  .closest .chip {
+    height: 86px;
+  }
+
+  @media (min-width: 760px) {
+    .opening {
+      grid-template-columns: minmax(0, 620fr) minmax(0, 596fr);
+      grid-template-rows: 1fr auto;
+      column-gap: calc(64 * var(--u));
+      padding-top: 40px;
+    }
+
+    .opening > .chip {
+      grid-row: 1 / 3;
+      height: auto;
+      min-height: 300px;
+    }
+
+    .words {
+      display: block;
+    }
+
+    dl {
+      grid-column: 2;
+    }
+
+    .closest {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 1000px) {
+    .opening {
+      padding-top: calc(54 * var(--u));
+    }
+
+    .opening > .chip {
+      min-height: calc(373 * var(--u));
+    }
+
+    h1 {
+      margin: calc(-12 * var(--u)) 0 0;
+      font-size: calc(60 * var(--u));
+      line-height: calc(66 * var(--u));
+    }
+
+    rt {
+      font-size: max(14.5px, calc(16.5 * var(--u)));
+    }
+
+    .words p {
+      margin-top: calc(6 * var(--u));
+      font-size: max(16px, calc(18.4 * var(--u)));
+      line-height: 1.467;
+    }
+
+    dl {
+      margin-top: calc(22 * var(--u));
+    }
+
+    dl > div {
+      min-height: calc(48.4 * var(--u));
+    }
+
+    dt {
+      font-size: calc(21.3 * var(--u));
+    }
+
+    dt span {
+      font-size: max(14.5px, calc(16.5 * var(--u)));
+    }
+
+    dd {
+      font-size: max(16px, calc(18.4 * var(--u)));
+    }
+
+    dd .copy {
+      font-size: max(16px, calc(19.4 * var(--u)));
+    }
+
+    section {
+      padding-top: calc(46 * var(--u));
+    }
+
+    .opening + section {
+      padding-top: calc(52 * var(--u));
+    }
+
+    section > h2 {
+      margin-bottom: calc(22 * var(--u));
+    }
+
+    .closer {
+      margin: calc(-17 * var(--u)) 0 calc(28 * var(--u));
+      font-size: max(16px, calc(18.4 * var(--u)));
+    }
+
+    .closest li {
+      padding-bottom: 0;
+    }
+
+    .closest .chip {
+      height: calc(102 * var(--u));
+      margin-bottom: calc(11 * var(--u));
+    }
+
+    .closest b {
+      font-size: calc(21.3 * var(--u));
+      line-height: calc(25 * var(--u));
+    }
+
+    .closest .line {
+      margin-top: calc(6 * var(--u));
+      font-size: max(14.5px, calc(16.5 * var(--u)));
+    }
+  }
+</style>

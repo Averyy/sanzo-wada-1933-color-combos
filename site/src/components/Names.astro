@@ -1,0 +1,14 @@
+---
+import { typeset } from "../lib/typeset";
+
+interface Props {
+  names: string[];
+  and?: boolean;
+}
+
+const { names, and = false } = Astro.props;
+const last = names.length - 1;
+const text = (name: string, i: number) => `${and && i && i === last ? "and " : ""}${typeset(name)}${i < last && !(and && i === last - 1) ? "," : ""}`;
+---
+
+{names.map((name, i) => <>{i > 0 && " "}<span class="whole">{text(name, i)}</span></>)}

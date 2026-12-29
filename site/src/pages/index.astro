@@ -1,0 +1,662 @@
+---
+import Arrow from "../components/Arrow.astro";
+import CopyCommand from "../components/CopyCommand.astro";
+import CopySquares from "../components/CopySquares.astro";
+import Crane from "../components/Crane.astro";
+import Editions from "../components/Editions.astro";
+import Opening from "../components/Opening.astro";
+import Tin from "../components/Tin.astro";
+import Page from "../layouts/Page.astro";
+import { art, avif } from "../lib/art";
+import { TOTAL } from "../lib/book";
+import { palette } from "../lib/home";
+import { picture } from "../lib/paper";
+import { book, dataset, painter, website } from "../lib/schema";
+import { typeset } from "../lib/typeset";
+import "../styles/sheets.css";
+
+const turn = ([id, ...order]: [string, ...number[]]) => {
+  const { combination, names, hexes } = palette(id);
+  const [tin, drawing, second] = order.map(i => hexes[i]);
+  const { src, srcset } = picture(id);
+  return {
+    path: `/combinations/${id}`,
+    label: combination.label,
+    names: names.join(", "),
+    copy: hexes.join(", "),
+    paint: `--tin:${tin};--drawing:${drawing}${second ? `;--second:${second}` : ""}`,
+    src,
+    srcset,
+  };
+};
+const tins = [
+  {
+    tea: "Sencha",
+    left: 256,
+    turns: [["two-color-84", 0, 1], ["two-color-22", 1, 0], ["two-color-49", 0, 1], ["two-color-55", 1, 0], ["two-color-19", 0, 1], ["two-color-46", 0, 1], ["two-color-99", 0, 1], ["two-color-61", 1, 0]],
+  },
+  {
+    tea: "Hojicha",
+    left: 281,
+    turns: [["two-color-113", 1, 0], ["two-color-104", 1, 0], ["two-color-2", 0, 1], ["two-color-88", 0, 1], ["two-color-112", 0, 1], ["two-color-94", 0, 1], ["two-color-80", 1, 0], ["two-color-42", 0, 1]],
+  },
+  {
+    tea: "Genmaicha",
+    left: 306,
+    turns: [["three-color-19", 1, 0, 2], ["three-color-27", 0, 1, 2], ["three-color-70", 1, 0, 2], ["three-color-34", 1, 0, 2], ["three-color-6", 1, 0, 2], ["three-color-95", 1, 2, 0], ["three-color-31", 1, 0, 2], ["three-color-57", 1, 2, 0]],
+  },
+].map(({ tea, left, turns }) => ({ tea, left, turns: (turns as [string, ...number[]][]).map(turn) }));
+const request = "Read https://wada1933.com/llms.txt and pick the colors for my design from it.";
+---
+
+<Page
+  title="Sanzo Wada's color combinations, measured from the 1933-35 original"
+  description={`All ${TOTAL.combinations} color combinations from Haishoku Sōkan, the book behind A Dictionary of Color Combinations. Hex values from the original paper, for you and your AI agent.`}
+  path="/"
+  about={[website(), dataset(), book(), painter()]}
+>
+  <div class="home">
+    <section class="offer">
+      <h1>Sanzo Wada’s <br class="tall"><span>{TOTAL.combinations}</span> <br class="wide">color <br class="tall">combinations</h1>
+      <p class="lead">{typeset("Measured from the original 1933-35 paper")}</p>
+      <Opening />
+      <div class="install">
+        <CopyCommand text="npx skills add wada1933.com" />
+        <div class="paste">
+          <p>Nothing to install: paste <a href="/llms.txt">wada1933.com/llms.txt</a> into any chat.</p>
+          <CopySquares text="wada1933.com/llms.txt" />
+        </div>
+      </div>
+    </section>
+
+    <section class="shop" aria-label="Three combinations at work">
+      <picture>
+        <source {...avif("home-counter")} sizes="100vw">
+        <img class="counter" {...art("home-counter")} sizes="100vw" alt="Three tea tins on a wooden counter, each printed only in the colors of the combination below it" loading="lazy" decoding="async">
+      </picture>
+      <ul>
+        {tins.map(({ tea, left, turns, turns: [first] }, i) => (
+          <li data-tins={JSON.stringify(turns)} style={`--left:${left}`}>
+            <div class="tin" style={first.paint}>
+              <picture>
+                <source {...avif(`home-tin-${i + 1}`)} sizes="100vw">
+                <img {...art(`home-tin-${i + 1}`)} sizes="100vw" alt="" loading="lazy" decoding="async">
+              </picture>
+              <Tin tin={i + 1} second={first.paint.includes("--second")} />
+              <p><b>{tea}</b> <i>Tea</i></p>
+            </div>
+            <div class="tag">
+              <a class="paper" href={first.path} tabindex="-1" aria-hidden="true">
+                <span class="sheet"><img src={first.src} srcset={first.srcset} width="800" height="640" sizes="(min-width: 760px) 28vw, 80vw" alt="" loading="lazy" decoding="async"></span>
+              </a>
+              <div class="row">
+                <h2><a href={first.path}>{first.label}</a></h2>
+                <button class="copy" type="button" data-copy={first.copy} aria-label={`Copy the colors of ${first.label}`}><span data-word>Copy</span></button>
+              </div>
+              <p class="names">{first.names}</p>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="source">
+      <h2 class="title">Haishoku Sōkan <span lang="ja">配色總鑑</span></h2>
+      <p class="behind">The book behind A Dictionary of Color Combinations</p>
+      <Editions heading="h3" />
+      <a class="go" href="/about">About the book <Arrow /></a>
+    </section>
+
+    <section class="ending">
+      <Crane />
+      <div>
+        <h2 class="title">Give your agent <br>an eye for color.</h2>
+        <div class="request">
+          <p>{request}</p>
+          <CopySquares text={request} name="the request" />
+        </div>
+        <a class="go" href="/agents">For AI agents <Arrow /></a>
+      </div>
+    </section>
+  </div>
+</Page>
+
+<script>
+  import "../scripts/copy";
+  import "../scripts/tins";
+</script>
+
+<style>
+  .home {
+    --p: max(100vw / 1400, min(100vw / 1170, (100svh - 118px) / 1700));
+    --w: calc(100vw / 1170);
+    --cast:
+      calc(2.6 * var(--w)) calc(5 * var(--w)) calc(8 * var(--w)) rgb(56 26 5 / 0.25),
+      calc(10 * var(--w)) calc(20 * var(--w)) calc(41 * var(--w)) rgb(56 26 5 / 0.267);
+    overflow-x: clip;
+  }
+
+  h2 {
+    line-height: 1;
+  }
+
+  b {
+    font: 700 1em/1 var(--display);
+  }
+
+  :global(html:has(.home)) {
+    --ink: #201915;
+    --frame: #563928;
+  }
+
+  .offer {
+    position: relative;
+    padding: 30px var(--margin) 0;
+  }
+
+  h1 {
+    margin-left: -0.02em;
+    font-size: min((100vw - 2 * var(--margin)) / 5.62, 104px);
+    line-height: 0.95;
+    font-kerning: none;
+    white-space: nowrap;
+  }
+
+  h1 span {
+    color: #b62910;
+  }
+
+  h1 .wide {
+    display: none;
+  }
+
+  .lead {
+    margin-top: 12px;
+    font-size: clamp(16px, (100vw - 2 * var(--margin)) / 19.4, 26px);
+    line-height: 1.35;
+  }
+
+  .offer > :global(.scene) {
+    margin: 26px calc(-1 * var(--margin)) 0;
+  }
+
+  .install {
+    margin-top: 22px;
+  }
+
+  .install :global(.command) {
+    height: auto;
+  }
+
+  .install :global(code) {
+    font-size: clamp(15px, (100vw - 2 * var(--margin)) / 20.6, 20px);
+  }
+
+  .install :global(button:not(.squares)) {
+    min-width: 78px;
+  }
+
+  .paste {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+    margin-top: 14px;
+    font-size: 17px;
+    line-height: 1.41;
+    text-wrap: balance;
+  }
+
+  .paste :global(.squares) {
+    --square: 20px;
+    margin-right: -4px;
+  }
+
+  .shop {
+    position: relative;
+    isolation: isolate;
+    margin-top: calc(130 * var(--p));
+  }
+
+  .shop picture {
+    display: contents;
+  }
+
+  .counter {
+    display: none;
+  }
+
+  li + li {
+    margin-top: calc(120 * var(--w));
+  }
+
+  .tin {
+    position: relative;
+    color: var(--drawing);
+    text-align: center;
+    cursor: pointer;
+    touch-action: manipulation;
+    transition: color 0.3s ease-out;
+  }
+
+  .tin > picture img {
+    width: 100%;
+    height: auto;
+    box-shadow: 0 calc(24 * var(--w)) calc(24 * var(--w)) calc(-18 * var(--w)) rgb(56 26 5 / 0.32);
+  }
+
+  .tin p {
+    --t: var(--w);
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: calc(773 * var(--t));
+  }
+
+  li:nth-child(1) .tin p {
+    left: calc(-48 * var(--w));
+  }
+
+  li:nth-child(3) .tin p {
+    left: calc(48 * var(--w));
+  }
+
+  .tin b,
+  .tin i {
+    display: block;
+    font: 700 calc(85 * var(--t)) / 1 var(--display);
+  }
+
+  .tin i {
+    margin-top: calc(19 * var(--t));
+    font: italic 400 calc(51 * var(--t)) / 1 var(--display);
+  }
+
+  .tag {
+    position: relative;
+    width: max-content;
+    margin: calc(-74 * var(--w)) auto 0;
+  }
+
+  .paper {
+    display: block;
+  }
+
+  .sheet {
+    display: grid;
+    box-shadow: var(--cast);
+    transition: translate 0.16s ease-out;
+  }
+
+  .sheet img {
+    grid-area: 1 / 1;
+    width: auto;
+    height: calc(620 * var(--w));
+  }
+
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .tag:has(.paper:hover, h2 a:hover) .sheet {
+      translate: 0 -5px;
+    }
+  }
+
+  @media (hover: hover) {
+    .tag:has(.paper:hover) h2 a {
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.2em;
+    }
+  }
+
+  .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: calc(30 * var(--w));
+  }
+
+  .row a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--ink);
+    font: 700 max(18px, 64 * var(--w)) / 1.2 var(--display);
+  }
+
+  .home .copy::before {
+    mask-image: var(--squares);
+  }
+
+  .home .copy {
+    font-size: max(16px, min(53 * var(--w), 24px));
+  }
+
+  .names {
+    width: 0;
+    min-width: 100%;
+    min-height: 2.8em;
+    font-size: max(15px, min(50 * var(--w), 22px));
+    line-height: 1.4;
+  }
+
+  .source {
+    padding: calc(230 * var(--w)) var(--margin) 0;
+    text-align: center;
+  }
+
+  .source h2 {
+    font-size: calc(140 * var(--w));
+  }
+
+  .source h2 span {
+    display: block;
+    margin-top: calc(26 * var(--w));
+    font: 800 calc(118 * var(--w)) / 1.2 var(--japanese);
+  }
+
+  .behind {
+    margin: calc(48 * var(--w)) auto calc(110 * var(--w));
+    font: 700 max(18px, 60 * var(--w)) / 1.36 var(--display);
+    text-wrap: balance;
+  }
+
+  .go {
+    min-height: 44px;
+    font-size: max(17px, min(54 * var(--w), 24px));
+  }
+
+  .source .go {
+    margin-top: calc(80 * var(--w));
+  }
+
+  .ending {
+    padding: calc(170 * var(--w)) var(--margin) 0;
+  }
+
+  .ending > :global(.crane) {
+    width: calc(1083 * var(--w));
+    margin-left: calc(7 * var(--w));
+    font-size: calc(54 * var(--w));
+  }
+
+  .ending h2 {
+    margin: calc(60 * var(--w)) 0 0 -0.02em;
+    font-size: calc(146 * var(--w));
+    line-height: calc(160 * var(--w));
+    white-space: nowrap;
+  }
+
+  .request {
+    display: flex;
+    margin-top: calc(80 * var(--w));
+    padding: 5px;
+    color: var(--light);
+    background: var(--ink);
+  }
+
+  .request p {
+    flex: 1;
+    min-width: 0;
+    align-self: center;
+    padding: calc(20 * var(--w)) calc(24 * var(--w));
+    font-size: max(15px, min(50 * var(--w), 22px));
+    line-height: 1.36;
+    text-wrap: balance;
+  }
+
+  .request ::selection {
+    color: var(--ink);
+    background: var(--light);
+  }
+
+  .request :global(.squares) {
+    min-width: 52px;
+    color: var(--light);
+    background: var(--blue);
+  }
+
+  .request :global(.squares:hover) {
+    background: #4469d8;
+  }
+
+  .ending .go {
+    margin-top: calc(50 * var(--w));
+  }
+
+  @media (min-width: 760px) {
+    .home {
+      --p: clamp(min(100vw / 3900, 0.82px), min(100vw / 3200, 100svh / 1660), 0.82px);
+      --w: calc(100vw / 3200);
+    }
+
+    .offer {
+      min-height: calc(1498 * var(--p));
+      padding-top: calc(300 * var(--p));
+    }
+
+    h1 {
+      font-size: calc(170 * var(--p));
+    }
+
+    h1 .wide {
+      display: inline;
+    }
+
+    h1 .tall {
+      display: none;
+    }
+
+    .lead {
+      margin-top: calc(68 * var(--p));
+      font-size: max(16px, 56 * var(--p));
+      line-height: 1.25;
+    }
+
+    .offer > :global(.scene) {
+      margin: 0;
+    }
+
+    .install {
+      position: relative;
+      z-index: 1;
+      width: max-content;
+      min-width: calc(1220 * var(--p));
+      max-width: calc(1350 * var(--p));
+      margin-top: calc(139 * var(--p));
+    }
+
+    .install :global(.command) {
+      padding: calc(12 * var(--p));
+    }
+
+    .install :global(code) {
+      padding: 0 0 0 calc(18 * var(--p));
+      font-size: max(16px, 52 * var(--p));
+      white-space: nowrap;
+    }
+
+    .install :global(button:not(.squares)) {
+      width: auto;
+      min-width: max(76px, 204 * var(--p));
+      min-height: max(44px, 112 * var(--p));
+      font-size: max(16px, 46 * var(--p));
+    }
+
+    .paste {
+      margin-top: calc(23 * var(--p));
+      font-size: max(15px, 41 * var(--p));
+    }
+
+    .paste :global(.squares) {
+      --square: max(18px, 40 * var(--p));
+      margin: 0 calc(12 * var(--p) - (44px - var(--square)) / 2) 0 0;
+    }
+
+    .shop {
+      margin-top: calc(60 * var(--p));
+    }
+
+    .counter {
+      display: block;
+      position: absolute;
+      z-index: -1;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: min(1364 * var(--w), 100svh);
+      object-fit: cover;
+      object-position: 50% 100%;
+      box-shadow: 0 calc(24 * var(--p)) calc(24 * var(--p)) calc(-18 * var(--p)) rgb(56 26 5 / 0.32);
+    }
+
+    ul {
+      display: grid;
+      grid-template-columns: repeat(3, calc(1039 * var(--w)));
+      justify-content: center;
+    }
+
+    li + li {
+      margin: 0;
+    }
+
+    li {
+      --left: 214.5 !important;
+    }
+
+    .tin {
+      overflow: clip;
+      height: min(1364 * var(--w), 100svh);
+    }
+
+    .tin > picture img {
+      display: none;
+    }
+
+    li .tin p {
+      inset: auto 0 calc(769 * var(--w)) !important;
+    }
+
+    .tag {
+      margin-top: calc(-70 * var(--w));
+    }
+
+    .sheet img {
+      height: calc(560 * var(--w));
+    }
+
+    .row {
+      margin-top: calc(26 * var(--w));
+    }
+
+    .row a {
+      font-size: max(17px, 53 * var(--p));
+    }
+
+    .home .copy {
+      font-size: max(15px, 43 * var(--p));
+    }
+
+    .names {
+      font-size: max(15px, 41 * var(--p));
+    }
+
+    .source {
+      padding-top: calc(300 * var(--p));
+    }
+
+    .source h2 {
+      font-size: calc(164 * var(--p));
+    }
+
+    .source h2 span {
+      display: inline;
+      margin: 0 0 0 calc(24 * var(--p));
+      font-size: calc(140 * var(--p));
+    }
+
+    .behind {
+      margin: calc(44 * var(--p)) auto calc(120 * var(--p));
+      font-size: max(17px, 56 * var(--p));
+    }
+
+    .source > :global(.editions) {
+      max-width: calc(2500 * var(--p));
+      margin: 0 auto;
+    }
+
+    .go {
+      font-size: max(16px, 46 * var(--p));
+    }
+
+    .source .go {
+      margin-top: calc(80 * var(--p));
+    }
+
+    .ending {
+      display: grid;
+      grid-template-columns: calc(1329 * var(--p)) minmax(0, max-content);
+      justify-content: center;
+      align-items: center;
+      column-gap: calc(220 * var(--p));
+      padding-top: calc(260 * var(--p));
+    }
+
+    .ending > :global(.crane) {
+      width: auto;
+      margin: 0;
+      font-size: calc(46 * var(--p));
+    }
+
+    .ending > div:last-child {
+      position: relative;
+      top: calc(55 * var(--p));
+    }
+
+    .ending h2 {
+      margin-top: 0;
+      font-size: calc(164 * var(--p));
+      line-height: calc(174 * var(--p));
+    }
+
+    .request {
+      width: max-content;
+      min-width: min(100%, 1216 * var(--p));
+      max-width: 100%;
+      margin-top: calc(80 * var(--p));
+      padding: calc(12 * var(--p));
+    }
+
+    .request p {
+      max-width: 20.85em;
+      padding: 0 calc(20 * var(--p));
+      font-size: max(15px, 49 * var(--p));
+      line-height: 1.41;
+    }
+
+    .request :global(.squares) {
+      min-width: calc(164 * var(--p));
+      min-height: calc(164 * var(--p));
+    }
+
+    .ending .go {
+      margin-top: calc(60 * var(--p));
+    }
+  }
+
+  @media (min-width: 760px) and (max-width: 999px) {
+    .names {
+      min-height: 4.2em;
+    }
+  }
+
+  @media (min-width: 1000px) {
+    .offer {
+      min-height: max(1498 * var(--p), min(100svh - var(--header), 1680 * var(--p)));
+    }
+
+    .shop {
+      margin-top: 0;
+    }
+  }
+</style>

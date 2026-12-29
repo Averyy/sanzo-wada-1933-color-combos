@@ -1,0 +1,108 @@
+[
+ {
+  "id": "plate-1",
+  "title": "多色配合の例 (一)",
+  "pid": "1191866",
+  "frame": 9,
+  "side": "L",
+  "areas": [
+   {
+    "id": "ground",
+    "box": [605, 624, 1826, 2798],
+    "sampled": [
+     [714, 1143, 905, 2619],
+     [1190, 714, 1762, 1333],
+     [1190, 1810, 1464, 2143],
+     [1405, 2143, 1786, 2738]
+    ],
+    "colour": "apricot-yellow"
+   },
+   {
+    "id": "gray",
+    "box": [605, 624, 933, 960],
+    "colour": "neutral-gray"
+   },
+   {
+    "id": "dark-red",
+    "box": [933, 952, 1119, 1381],
+    "colour": "red"
+   },
+   {
+    "id": "green",
+    "box": [1119, 1374, 1498, 1755],
+    "colour": "chromium-green"
+   },
+   {
+    "id": "black",
+    "box": [933, 1764, 1126, 2198],
+    "colour": "black"
+   },
+   {
+    "id": "blue",
+    "box": [1495, 1750, 1826, 2083],
+    "colour": "helvetia-blue"
+   },
+   {
+    "id": "pink",
+    "box": [1126, 2198, 1362, 2790],
+    "colour": "coral-red"
+   }
+  ]
+ },
+ {
+  "id": "plate-2",
+  "title": "多色配合の例 (二)",
+  "pid": "1191866",
+  "frame": 8,
+  "side": "R",
+  "areas": [
+   {
+    "id": "ground",
+    "box": [2657, 638, 3881, 2810],
+    "sampled": [
+     [2707, 929, 3398, 1286],
+     [3660, 667, 3850, 1452],
+     [2969, 1571, 3422, 2143],
+     [2707, 2452, 3422, 2774],
+     [3481, 1976, 3850, 2345]
+    ],
+    "colour": "dull-violet-black"
+   },
+   {
+    "id": "orange",
+    "box": [2657, 643, 3438, 883],
+    "colour": "orange-rufous"
+   },
+   {
+    "id": "pink",
+    "box": [3438, 874, 3624, 1307],
+    "colour": "hermosa-pink"
+   },
+   {
+    "id": "green",
+    "box": [3234, 1314, 3453, 1505],
+    "colour": "green"
+   },
+   {
+    "id": "yellow",
+    "box": [3450, 1495, 3879, 1924],
+    "colour": "cream-yellow"
+   },
+   {
+    "id": "cyan",
+    "box": [2703, 1652, 2915, 2198],
+    "colour": "calamine-blue"
+   },
+   {
+    "id": "gray",
+    "box": [2917, 2186, 3450, 2405],
+    "colour": "mineral-gray"
+   },
+   {
+    "id": "red",
+    "box": [3450, 2388, 3881, 2579],
+    "colour": "jasper-red"
+   }
+  ]
+ }
+]

@@ -1,0 +1,93 @@
+---
+import light from "../art/home-crane-light-1329.webp";
+import relief from "../art/home-crane-relief-1329.webp";
+import shadow from "../art/home-crane-shadow-664.webp";
+import shape from "../art/home-crane-shape-1329.webp";
+import { palette } from "../lib/home";
+import { toLab } from "../../../skills/sanzo-wada-colors/scripts/wada.mjs";
+
+const turns = ["two-color-84", "two-color-22", "two-color-113", "three-color-108", "two-color-69", "two-color-104", "two-color-101", "two-color-109", "two-color-53", "three-color-87", "three-color-112", "two-color-61"].map(id => {
+  const { combination, hexes } = palette(id);
+  const byLight = [...hexes].sort((a, b) => toLab(b)[0] - toLab(a)[0]);
+  const [wing, tip] = [byLight[0], byLight.at(-1)!];
+  return { path: `/combinations/${id}`, label: combination.label, wing, tip, ground: byLight.length > 2 ? byLight[1] : tip };
+});
+const [first] = turns;
+---
+
+<div class="crane" style={`--wing:${first.wing};--tip:${first.tip};--ground:${first.ground};--shape:url(${shape.src});--light:url(${light.src})`} data-turns={JSON.stringify(turns)}>
+  <div class="bird" aria-hidden="true">
+    <i class="ground"></i>
+    <img src={shadow.src} width={shadow.width} height={shadow.height} alt="" loading="lazy" decoding="async">
+    <i class="tip"></i>
+    <i class="wing"></i>
+    <img class="relief" src={relief.src} width={relief.width} height={relief.height} alt="" loading="lazy" decoding="async">
+  </div>
+  <a href={first.path}>{first.label}</a>
+</div>
+
+<script>
+  import "../scripts/crane";
+</script>
+
+<style>
+  .crane {
+    position: relative;
+  }
+
+  .bird {
+    position: relative;
+    isolation: isolate;
+    aspect-ratio: 1329 / 1332;
+  }
+
+  .bird > * {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  i {
+    transition: background-color 0.3s ease-out;
+  }
+
+  .bird > .ground {
+    inset: 20.045% auto auto 9.932%;
+    width: 74.191%;
+    height: 68.168%;
+    background-color: var(--ground);
+    box-shadow: var(--cast);
+  }
+
+  .tip {
+    background-color: var(--tip);
+    mask: var(--shape) 0 0 / 100% 100% no-repeat;
+  }
+
+  .wing {
+    background-color: var(--wing);
+    mask: var(--light) 0 0 / 100% 100% no-repeat;
+  }
+
+  .relief {
+    mix-blend-mode: hard-light;
+  }
+
+  a {
+    position: absolute;
+    right: 15.877%;
+    top: 89.5%;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--ink);
+    font: 700 max(17px, 1em) / 1.2 var(--display);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    i {
+      transition: none;
+    }
+  }
+</style>

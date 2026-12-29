@@ -1,0 +1,437 @@
+id,series,type,number,modern_number,month,editions,colors,names,hexes
+two-color-1,A,two-color,1,1,,first boxed,english-red cerulean-blue,English Red | Cerulean Blue,#C15227 #207EA5
+two-color-2,A,two-color,2,2,,first boxed,dark-tyrian-blue yellow-orange,Dark Tyrian Blue | Yellow Orange,#3F4B5D #FF9820
+two-color-3,A,two-color,3,3,,first boxed,pale-lemon-yellow raw-sienna,Pale Lemon Yellow | Raw Sienna,#F8E58F #B07835
+two-color-4,A,two-color,4,4,,first boxed,red-violet isabella-color,Red Violet | Isabella Color,#562C57 #BC9D68
+two-color-5,A,two-color,5,5,,first boxed,cossack-green vanderpoels-blue,Cossack Green | Vanderpoel's Blue,#4F7A4C #2C5674
+two-color-6,A,two-color,6,6,,first boxed,deep-indigo grenadine-pink,Deep Indigo | Grenadine Pink,#392F36 #F86C56
+two-color-7,A,two-color,7,7,,first boxed,glaucous-green orange,Glaucous Green | Orange,#A3B7A4 #FA4E15
+two-color-8,A,two-color,8,8,,first boxed,cinnamon-rufous grayish-lavender-fuji,Cinnamon Rufous | Grayish Lavender,#BA774E #A2A3D1
+two-color-9,A,two-color,9,9,,first boxed,dull-blue-violet violet-red,Dull Blue Violet | Violet Red,#807098 #623156
+two-color-10,A,two-color,10,10,,first boxed,dark-citrine cinnamon-rufous,Dark Citrine | Cinnamon Rufous,#8A793E #BA774E
+two-color-11,A,two-color,11,11,,first boxed,mineral-gray ivory-buff,Mineral Gray | Ivory Buff,#929085 #D6BD8B
+two-color-12,A,two-color,12,12,,first boxed,green-blue isabella-color,Green Blue | Isabella Color,#4E8990 #BC9D68
+two-color-13,A,two-color,13,13,,first boxed,raw-sienna vernonia-purple,Raw Sienna | Vernonia Purple,#B07835 #8A5564
+two-color-14,A,two-color,14,14,,first boxed,naples-yellow spinel-red,Naples Yellow | Spinel Red,#ECC772 #D96483
+two-color-15,A,two-color,15,15,,first boxed,grayish-lavender-fuji benzol-green,Grayish Lavender | Benzol Green,#A2A3D1 #1E848F
+two-color-16,A,two-color,16,16,,first boxed,pale-kings-blue-kamenozoki vandyke-red,Pale King's Blue | Vandyke Red,#ABBCC4 #853638
+two-color-17,A,two-color,17,17,,first boxed,eugenia-red-usuhi sea-green,Eugenia Red | Sea Green,#C04052 #37A990
+two-color-18,A,two-color,18,18,,first boxed,dusky-madder-violet fawn,Dusky Madder Violet | Fawn,#442C42 #B49785
+two-color-19,A,two-color,19,19,,first boxed,night-green mars-brown-tobacco,Night Green | Mars Brown Tobacco,#69C466 #76503A
+two-color-20,A,two-color,20,20,,first boxed,laelia-pink calamine-blue,Laelia Pink | Calamine Blue,#BB8DA3 #55BEC7
+two-color-21,A,two-color,21,21,,first boxed,grenadine-pink sea-green,Grenadine Pink | Sea Green,#F86C56 #37A990
+two-color-22,A,two-color,22,22,,first boxed,deep-lyons-blue yellow,Deep Lyons Blue | Yellow,#303792 #FCD703
+two-color-23,A,two-color,23,23,,first boxed,light-mauve cinnamon-buff,Light Mauve | Cinnamon Buff,#8562A8 #F0B662
+two-color-24,A,two-color,24,24,,first boxed,vernonia-purple sepia,Vernonia Purple | Sepia,#8A5564 #68573E
+two-color-25,A,two-color,25,25,,first boxed,etruscan-red nile-blue,Etruscan Red | Nile Blue,#BA594A #B3CDC7
+two-color-26,A,two-color,26,26,,first boxed,pale-raw-umber golden-yellow,Pale Raw Umber | Golden Yellow,#826542 #C98C29
+two-color-27,A,two-color,27,27,,first boxed,corinthian-pink slate-color,Corinthian Pink | Slate Color,#F2A49E #4A4B4F
+two-color-28,A,two-color,28,28,,first boxed,deep-indigo madder-brown,Deep Indigo | Madder Brown,#392F36 #7E3A36
+two-color-29,A,two-color,29,29,,first boxed,salvia-blue kronbergs-green,Salvia Blue | Kronberg's Green,#9BA8CA #87825C
+two-color-30,A,two-color,30,30,,first boxed,mineral-gray pompeian-red,Mineral Gray | Pompeian Red,#929085 #A73C38
+two-color-31,A,two-color,31,31,,first boxed,pale-lemon-yellow red-orange,Pale Lemon Yellow | Red Orange,#F8E58F #CC3931
+two-color-32,A,two-color,32,32,,first boxed,night-green ochraceous-salmon,Night Green | Ochraceous Salmon,#69C466 #E1A166
+two-color-33,A,two-color,33,33,,first boxed,raw-sienna slate-color,Raw Sienna | Slate Color,#B07835 #4A4B4F
+two-color-34,A,two-color,34,34,,first boxed,eosine-pink neutral-gray,Eosine Pink | Neutral Gray,#F3797F #A6A6A2
+two-color-35,A,two-color,35,35,,first boxed,carmine-red light-brown-drab,Carmine Red | Light Brown Drab,#9B1835 #AE8E84
+two-color-36,A,two-color,36,36,,first boxed,sulphine-yellow turquoise-green,Sulphine Yellow | Turquoise Green,#BF9F34 #A7DDBB
+two-color-37,A,two-color,37,37,,first boxed,red-violet brick-red,Red Violet | Brick Red,#562C57 #965248
+two-color-38,A,two-color,38,38,,first boxed,diamine-green deep-lyons-blue,Diamine Green | Deep Lyons Blue,#1F764C #303792
+two-color-39,A,two-color,39,39,,first boxed,carmine helvetia-blue,Carmine | Helvetia Blue,#B9042C #32598A
+two-color-40,A,two-color,40,40,,first boxed,vinaceous-tawny citron-yellow,Vinaceous Tawny | Citron Yellow,#B06245 #B0AD35
+two-color-41,A,two-color,41,41,,first boxed,dark-citrine calamine-blue,Dark Citrine | Calamine Blue,#8A793E #55BEC7
+two-color-42,A,two-color,42,,,boxed,violet orange-yellow-yamabuki,Violet | Orange Yellow,#522F80 #E8AB0A
+two-color-42-first,A,two-color,42,42,,first,violet yellow-ocher,Violet | Yellow Ocher,#522F80 #CDA02D
+two-color-43,A,two-color,43,43,,first boxed,aconite-violet corinthian-pink,Aconite Violet | Corinthian Pink,#9671B6 #F2A49E
+two-color-44,A,two-color,44,44,,first boxed,olympic-blue light-porcelain-green,Olympic Blue | Light Porcelain Green,#5D7FA7 #51978E
+two-color-45,A,two-color,45,45,,first boxed,seashell-pink lemon-yellow,Seashell Pink | Lemon Yellow,#F3C6AF #F2DC25
+two-color-46,A,two-color,46,46,,first boxed,orange black,Orange | Black,#FA4E15 #2C2726
+two-color-47,A,two-color,47,47,,first boxed,grayish-lavender-usu etruscan-red,Grayish Lavender | Etruscan Red,#B29FA8 #BA594A
+two-color-48,A,two-color,48,48,,first boxed,rosolane-purple helvetia-blue,Rosolane Purple | Helvetia Blue,#AC3B95 #32598A
+two-color-49,A,two-color,49,49,,first boxed,pale-kings-blue-kamenozoki blue,Pale King's Blue | Blue,#ABBCC4 #3155BF
+two-color-50,A,two-color,50,50,,first boxed,dusky-madder-violet ivory-buff,Dusky Madder Violet | Ivory Buff,#442C42 #D6BD8B
+two-color-51,A,two-color,51,51,,first boxed,blue carmine-red,Blue | Carmine Red,#3155BF #9B1835
+two-color-52,A,two-color,52,52,,first boxed,black sulphur-yellow,Black | Sulphur Yellow,#2C2726 #F2E3AD
+two-color-53,A,two-color,53,53,,first boxed,yellow-orange dusky-madder-violet,Yellow Orange | Dusky Madder Violet,#FF9820 #442C42
+two-color-54,A,two-color,54,54,,first boxed,benzol-green light-glaucous-blue,Benzol Green | Light Glaucous Blue,#1E848F #97B6BF
+two-color-55,A,two-color,55,55,,first boxed,old-rose white,Old Rose | White,#BA5C64 #F8F3E8
+two-color-56,A,two-color,56,56,,first boxed,grayish-lavender-usu violet,Grayish Lavender | Violet,#B29FA8 #522F80
+two-color-57,A,two-color,57,57,,first boxed,taupe-brown slate-color,Taupe Brown | Slate Color,#6B4448 #4A4B4F
+two-color-58,A,two-color,58,58,,first boxed,sea-green hays-russet,Sea Green | Hay's Russet,#37A990 #804838
+two-color-59,A,two-color,59,59,,first boxed,citrine eosine-pink,Citrine | Eosine Pink,#9D8E47 #F3797F
+two-color-60,A,two-color,60,60,,first boxed,dark-tyrian-blue pale-lemon-yellow,Dark Tyrian Blue | Pale Lemon Yellow,#3F4B5D #F8E58F
+two-color-61,A,two-color,61,61,,first boxed,cotinga-purple light-green-yellow,Cotinga Purple | Light Green Yellow,#572B44 #C0CC3A
+two-color-62,A,two-color,62,62,,first boxed,black yellow,Black | Yellow,#2C2726 #FCD703
+two-color-63,A,two-color,63,63,,first boxed,victoria-lake cerulean-blue,Victoria Lake | Cerulean Blue,#6C3D3B #207EA5
+two-color-64,A,two-color,64,64,,first boxed,aconite-violet dark-soft-violet,Aconite Violet | Dark Soft Violet,#9671B6 #5C5882
+two-color-65,A,two-color,65,65,,first boxed,sulphine-yellow calamine-blue,Sulphine Yellow | Calamine Blue,#BF9F34 #55BEC7
+two-color-66,A,two-color,66,66,,first boxed,olive-green olive-ocher,Olive Green | Olive Ocher,#6F6B3F #BBA551
+two-color-67,A,two-color,67,67,,first boxed,dark-tyrian-blue olympic-blue,Dark Tyrian Blue | Olympic Blue,#3F4B5D #5D7FA7
+two-color-68,A,two-color,68,68,,first boxed,yellow light-brown-drab,Yellow | Light Brown Drab,#FCD703 #AE8E84
+two-color-69,A,two-color,69,69,,first boxed,black warm-gray,Black | Warm Gray,#2C2726 #A79B80
+two-color-70,A,two-color,70,70,,first boxed,lincoln-green raw-sienna,Lincoln Green | Raw Sienna,#5B5E3E #B07835
+two-color-71,A,two-color,71,71,,first boxed,ochraceous-salmon pompeian-red,Ochraceous Salmon | Pompeian Red,#E1A166 #A73C38
+two-color-72,A,two-color,72,72,,first boxed,pale-kings-blue-kamenozoki sulphur-yellow,Pale King's Blue | Sulphur Yellow,#ABBCC4 #F2E3AD
+two-color-73,A,two-color,73,73,,first boxed,rainette-green pale-raw-umber,Rainette Green | Pale Raw Umber,#7D8159 #826542
+two-color-74,A,two-color,74,74,,first boxed,green-blue turquoise-green,Green Blue | Turquoise Green,#4E8990 #A7DDBB
+two-color-75,A,two-color,75,75,,first boxed,pale-kings-blue-kamenozoki violet-blue,Pale King's Blue | Violet Blue,#ABBCC4 #443F6E
+two-color-76,A,two-color,76,76,,first boxed,pale-lemon-yellow warm-gray,Pale Lemon Yellow | Warm Gray,#F8E58F #A79B80
+two-color-77,A,two-color,77,77,,first boxed,eugenia-red-usuhi vanderpoels-blue,Eugenia Red | Vanderpoel's Blue,#C04052 #2C5674
+two-color-78,A,two-color,78,78,,first boxed,venice-green pinkish-cinnamon,Venice Green | Pinkish Cinnamon,#4EBEBA #EAAF6D
+two-color-79,A,two-color,79,79,,first boxed,green-blue madder-brown,Green Blue | Madder Brown,#4E8990 #7E3A36
+two-color-80,A,two-color,80,80,,first boxed,sulphur-yellow light-mauve,Sulphur Yellow | Light Mauve,#F2E3AD #8562A8
+two-color-81,A,two-color,81,81,,first boxed,golden-yellow warm-gray,Golden Yellow | Warm Gray,#C98C29 #A79B80
+two-color-82,A,two-color,82,82,,first boxed,hays-russet dusky-madder-violet,Hay's Russet | Dusky Madder Violet,#804838 #442C42
+two-color-83,A,two-color,83,83,,first boxed,violet-blue olive-buff,Violet Blue | Olive Buff,#443F6E #CAC191
+two-color-84,A,two-color,84,84,,first boxed,seashell-pink deep-slate-green,Seashell Pink | Deep Slate Green,#F3C6AF #38423F
+two-color-85,A,two-color,85,85,,first boxed,antwerp-blue vinaceous-tawny,Antwerp Blue | Vinaceous Tawny,#18658A #B06245
+two-color-86,A,two-color,86,86,,first boxed,raw-sienna sea-green,Raw Sienna | Sea Green,#B07835 #37A990
+two-color-87,A,two-color,87,87,,first boxed,citron-yellow corinthian-pink,Citron Yellow | Corinthian Pink,#B0AD35 #F2A49E
+two-color-88,A,two-color,88,88,,first boxed,blue seashell-pink,Blue | Seashell Pink,#3155BF #F3C6AF
+two-color-89,A,two-color,89,89,,first boxed,yellow-orange violet-blue,Yellow Orange | Violet Blue,#FF9820 #443F6E
+two-color-90,A,two-color,90,90,,first boxed,aconite-violet eosine-pink,Aconite Violet | Eosine Pink,#9671B6 #F3797F
+two-color-91,A,two-color,91,91,,first boxed,victoria-lake orange-rufous,Victoria Lake | Orange Rufous,#6C3D3B #BF6931
+two-color-92,A,two-color,92,92,,first boxed,coral-red benzol-green,Coral Red | Benzol Green,#E5756C #1E848F
+two-color-93,A,two-color,93,93,,first boxed,light-glaucous-blue citrine,Light Glaucous Blue | Citrine,#97B6BF #9D8E47
+two-color-94,A,two-color,94,94,,first boxed,dusky-green ivory-buff,Dusky Green | Ivory Buff,#2C4948 #D6BD8B
+two-color-95,A,two-color,95,95,,first boxed,hays-russet dull-violet-black,Hay's Russet | Dull Violet Black,#804838 #323443
+two-color-96,A,two-color,96,96,,first boxed,olive yellow-ocher,Olive | Yellow Ocher,#64573F #CDA02D
+two-color-97,A,two-color,97,97,,first boxed,corinthian-pink etruscan-red,Corinthian Pink | Etruscan Red,#F2A49E #BA594A
+two-color-98,A,two-color,98,98,,first boxed,madder-brown violet-blue,Madder Brown | Violet Blue,#7E3A36 #443F6E
+two-color-99,A,two-color,99,99,,first boxed,pale-lemon-yellow cerulean-blue,Pale Lemon Yellow | Cerulean Blue,#F8E58F #207EA5
+two-color-100,A,two-color,100,100,,first boxed,buffy-citrine dull-blue-violet,Buffy Citrine | Dull Blue Violet,#957E4B #807098
+two-color-101,A,two-color,101,101,,first boxed,deep-lyons-blue cameo-pink,Deep Lyons Blue | Cameo Pink,#303792 #DEB0B1
+two-color-102,A,two-color,102,102,,first boxed,ivory-buff orange-rufous,Ivory Buff | Orange Rufous,#D6BD8B #BF6931
+two-color-103,A,two-color,103,103,,first boxed,dusky-madder-violet cinnamon-rufous,Dusky Madder Violet | Cinnamon Rufous,#442C42 #BA774E
+two-color-104,A,two-color,104,104,,first boxed,sulphur-yellow carmine-red,Sulphur Yellow | Carmine Red,#F2E3AD #9B1835
+two-color-105,A,two-color,105,105,,first boxed,cameo-pink chromium-green,Cameo Pink | Chromium Green,#DEB0B1 #768B5F
+two-color-106,A,two-color,106,106,,first boxed,dull-violet-black antwerp-blue,Dull Violet Black | Antwerp Blue,#323443 #18658A
+two-color-107,A,two-color,107,107,,first boxed,light-grayish-olive apricot-yellow,Light Grayish Olive | Apricot Yellow,#93875D #F8CA0E
+two-color-108,A,two-color,108,108,,first boxed,eosine-pink brick-red,Eosine Pink | Brick Red,#F3797F #965248
+two-color-109,A,two-color,109,109,,first boxed,pale-lemon-yellow blackish-olive,Pale Lemon Yellow | Blackish Olive,#F8E58F #585542
+two-color-110,A,two-color,110,110,,first boxed,brown vandyke-brown,Brown | Vandyke Brown,#90563E #664735
+two-color-111,A,two-color,111,111,,first boxed,pale-lemon-yellow yellow-green,Pale Lemon Yellow | Yellow Green,#F8E58F #8CC43E
+two-color-112,A,two-color,112,112,,first boxed,black grenadine-pink,Black | Grenadine Pink,#2C2726 #F86C56
+two-color-113,A,two-color,113,113,,first boxed,seashell-pink vandyke-brown,Seashell Pink | Vandyke Brown,#F3C6AF #664735
+two-color-114,A,two-color,114,114,,first boxed,antwerp-blue orange-yellow-yamabuki,Antwerp Blue | Orange Yellow,#18658A #E8AB0A
+two-color-115,A,two-color,115,115,,first boxed,naples-yellow peach-red,Naples Yellow | Peach Red,#ECC772 #EC4C36
+two-color-116,A,two-color,116,116,,first boxed,blue-violet cameo-pink,Blue Violet | Cameo Pink,#6F5EA0 #DEB0B1
+two-color-117,A,two-color,117,117,,first boxed,carmine black,Carmine | Black,#B9042C #2C2726
+two-color-118,A,two-color,118,118,,first boxed,vandyke-brown yellow-ocher,Vandyke Brown | Yellow Ocher,#664735 #CDA02D
+two-color-119,A,two-color,119,119,,first boxed,dark-tyrian-blue light-glaucous-blue,Dark Tyrian Blue | Light Glaucous Blue,#3F4B5D #97B6BF
+two-color-120,A,two-color,120,120,,first boxed,cameo-pink pompeian-red,Cameo Pink | Pompeian Red,#DEB0B1 #A73C38
+three-color-1,A,three-color,1,121,,first boxed,lincoln-green ochraceous-salmon brown,Lincoln Green | Ochraceous Salmon | Brown,#5B5E3E #E1A166 #90563E
+three-color-2,A,three-color,2,122,,first boxed,benzol-green cream-yellow carmine,Benzol Green | Cream Yellow | Carmine,#1E848F #F5B74A #B9042C
+three-color-3,A,three-color,3,123,,first boxed,coral-red taupe-brown lemon-yellow,Coral Red | Taupe Brown | Lemon Yellow,#E5756C #6B4448 #F2DC25
+three-color-4,A,three-color,4,124,,first boxed,olive-yellow yellow-ocher pale-burnt-lake,Olive Yellow | Yellow Ocher | Pale Burnt Lake,#A1964C #CDA02D #7E2E36
+three-color-5,A,three-color,5,125,,first boxed,cerulean-blue fawn violet-blue,Cerulean Blue | Fawn | Violet Blue,#207EA5 #B49785 #443F6E
+three-color-6,A,three-color,6,126,,first boxed,yellow-ocher deep-lyons-blue ivory-buff,Yellow Ocher | Deep Lyons Blue | Ivory Buff,#CDA02D #303792 #D6BD8B
+three-color-7,A,three-color,7,127,,first boxed,cinnamon-buff pistachio-green dark-soft-violet,Cinnamon Buff | Pistachio Green | Dark Soft Violet,#F0B662 #6E8C71 #5C5882
+three-color-8,A,three-color,8,128,,first boxed,venice-green light-mauve corinthian-pink,Venice Green | Light Mauve | Corinthian Pink,#4EBEBA #8562A8 #F2A49E
+three-color-9,A,three-color,9,129,,first boxed,khaki salvia-blue apricot-yellow,Khaki | Salvia Blue | Apricot Yellow,#AD8442 #9BA8CA #F8CA0E
+three-color-10,A,three-color,10,130,,first boxed,carmine-red violet raw-sienna,Carmine Red | Violet | Raw Sienna,#9B1835 #522F80 #B07835
+three-color-11,A,three-color,11,131,,first boxed,english-red peacock-blue raw-sienna,English Red | Peacock Blue | Raw Sienna,#C15227 #1D88A0 #B07835
+three-color-12,A,three-color,12,132,,first boxed,citrine golden-yellow sulphur-yellow,Citrine | Golden Yellow | Sulphur Yellow,#9D8E47 #C98C29 #F2E3AD
+three-color-13,A,three-color,13,133,,first boxed,sea-green vandyke-red citrine,Sea Green | Vandyke Red | Citrine,#37A990 #853638 #9D8E47
+three-color-14,A,three-color,14,134,,first boxed,eosine-pink light-mauve red-violet,Eosine Pink | Light Mauve | Red Violet,#F3797F #8562A8 #562C57
+three-color-15,A,three-color,15,135,,first boxed,salvia-blue sulphur-yellow cossack-green,Salvia Blue | Sulphur Yellow | Cossack Green,#9BA8CA #F2E3AD #4F7A4C
+three-color-16,A,three-color,16,136,,first boxed,red-violet scarlet dull-viridian-green,Red Violet | Scarlet | Dull Viridian Green,#562C57 #AC1E27 #3E8D68
+three-color-17,A,three-color,17,137,,first boxed,etruscan-red pistachio-green cinnamon-buff,Etruscan Red | Pistachio Green | Cinnamon Buff,#BA594A #6E8C71 #F0B662
+three-color-18,A,three-color,18,138,,first boxed,golden-yellow venice-green lemon-yellow,Golden Yellow | Venice Green | Lemon Yellow,#C98C29 #4EBEBA #F2DC25
+three-color-19,A,three-color,19,139,,first boxed,neutral-gray deep-indigo salvia-blue,Neutral Gray | Deep Indigo | Salvia Blue,#A6A6A2 #392F36 #9BA8CA
+three-color-20,A,three-color,20,140,,first boxed,golden-yellow slate-color antwerp-blue,Golden Yellow | Slate Color | Antwerp Blue,#C98C29 #4A4B4F #18658A
+three-color-21,A,three-color,21,141,,first boxed,orange dark-tyrian-blue yellow-green,Orange | Dark Tyrian Blue | Yellow Green,#FA4E15 #3F4B5D #8CC43E
+three-color-22,A,three-color,22,142,,first boxed,hydrangea-red salvia-blue sulphine-yellow,Hydrangea Red | Salvia Blue | Sulphine Yellow,#974F53 #9BA8CA #BF9F34
+three-color-23,A,three-color,23,143,,first boxed,warm-gray blue lilac,Warm Gray | Blue | Lilac,#A79B80 #3155BF #A480A1
+three-color-24,A,three-color,24,144,,first boxed,orange black rosolane-purple,Orange | Black | Rosolane Purple,#FA4E15 #2C2726 #AC3B95
+three-color-25,A,three-color,25,145,,first boxed,dull-violet-black brown citron-yellow,Dull Violet Black | Brown | Citron Yellow,#323443 #90563E #B0AD35
+three-color-26,A,three-color,26,146,,first boxed,khaki diamine-green deep-grayish-olive,Khaki | Diamine Green | Deep Grayish Olive,#AD8442 #1F764C #746A4E
+three-color-27,A,three-color,27,147,,first boxed,turquoise-green vandyke-red spinel-red,Turquoise Green | Vandyke Red | Spinel Red,#A7DDBB #853638 #D96483
+three-color-28,A,three-color,28,148,,first boxed,orange-yellow-yamabuki cerulean-blue olive-ocher,Orange Yellow | Cerulean Blue | Olive Ocher,#E8AB0A #207EA5 #BBA551
+three-color-29,A,three-color,29,149,,first boxed,deep-slate-green orange olive-ocher,Deep Slate Green | Orange | Olive Ocher,#38423F #FA4E15 #BBA551
+three-color-30,A,three-color,30,150,,first boxed,seashell-pink citron-yellow glaucous-green,Seashell Pink | Citron Yellow | Glaucous Green,#F3C6AF #B0AD35 #A3B7A4
+three-color-31,A,three-color,31,151,,first boxed,yellow-orange vanderpoels-blue sulphur-yellow,Yellow Orange | Vanderpoel's Blue | Sulphur Yellow,#FF9820 #2C5674 #F2E3AD
+three-color-32,A,three-color,32,152,,first boxed,etruscan-red light-glaucous-blue hays-russet,Etruscan Red | Light Glaucous Blue | Hay's Russet,#BA594A #97B6BF #804838
+three-color-33,A,three-color,33,153,,first boxed,eosine-pink orange-yellow-yamabuki citron-yellow,Eosine Pink | Orange Yellow | Citron Yellow,#F3797F #E8AB0A #B0AD35
+three-color-34,A,three-color,34,154,,first boxed,carmine yellow blue,Carmine | Yellow | Blue,#B9042C #FCD703 #3155BF
+three-color-35,A,three-color,35,155,,first boxed,benzol-green jasper-red deep-indigo,Benzol Green | Jasper Red | Deep Indigo,#1E848F #CD4F44 #392F36
+three-color-36,A,three-color,36,156,,first boxed,violet olive-ocher cobalt-green,Violet | Olive Ocher | Cobalt Green,#522F80 #BBA551 #6DC89A
+three-color-37,A,three-color,37,157,,first boxed,pansy-purple olive-ocher olympic-blue,Pansy Purple | Olive Ocher | Olympic Blue,#7E2D45 #BBA551 #5D7FA7
+three-color-38,A,three-color,38,158,,first boxed,cinnamon-rufous night-green lemon-yellow,Cinnamon Rufous | Night Green | Lemon Yellow,#BA774E #69C466 #F2DC25
+three-color-39,A,three-color,39,159,,first boxed,calamine-blue khaki grayish-lavender-fuji,Calamine Blue | Khaki | Grayish Lavender,#55BEC7 #AD8442 #A2A3D1
+three-color-40,A,three-color,40,160,,first boxed,dark-medici-blue pale-raw-umber sulphine-yellow,Dark Medici Blue | Pale Raw Umber | Sulphine Yellow,#5B6A6B #826542 #BF9F34
+three-color-41,A,three-color,41,161,,first boxed,pinkish-cinnamon helvetia-blue brown,Pinkish Cinnamon | Helvetia Blue | Brown,#EAAF6D #32598A #90563E
+three-color-42,A,three-color,42,162,,first boxed,rainette-green old-rose lilac,Rainette Green | Old Rose | Lilac,#7D8159 #BA5C64 #A480A1
+three-color-43,A,three-color,43,163,,first boxed,turquoise-green antwerp-blue apricot-yellow,Turquoise Green | Antwerp Blue | Apricot Yellow,#A7DDBB #18658A #F8CA0E
+three-color-44,A,three-color,44,164,,first boxed,orange-yellow-yamabuki violet red-orange,Orange Yellow | Violet | Red Orange,#E8AB0A #522F80 #CC3931
+three-color-45,A,three-color,45,165,,first boxed,victoria-lake spinel-red cameo-pink,Victoria Lake | Spinel Red | Cameo Pink,#6C3D3B #D96483 #DEB0B1
+three-color-46,A,three-color,46,166,,first boxed,grenadine-pink naples-yellow deep-slate-green,Grenadine Pink | Naples Yellow | Deep Slate Green,#F86C56 #ECC772 #38423F
+three-color-47,A,three-color,47,167,,first boxed,pale-kings-blue-kamenozoki ecru vanderpoels-blue,Pale King's Blue | Ecru | Vanderpoel's Blue,#ABBCC4 #B69D7D #2C5674
+three-color-48,A,three-color,48,168,,first boxed,vanderpoels-blue lemon-yellow vernonia-purple,Vanderpoel's Blue | Lemon Yellow | Vernonia Purple,#2C5674 #F2DC25 #8A5564
+three-color-49,A,three-color,49,169,,first boxed,corinthian-pink warm-gray pale-lemon-yellow,Corinthian Pink | Warm Gray | Pale Lemon Yellow,#F2A49E #A79B80 #F8E58F
+three-color-50,A,three-color,50,170,,first boxed,rosolane-purple orange-yellow-yamabuki red-violet,Rosolane Purple | Orange Yellow | Red Violet,#AC3B95 #E8AB0A #562C57
+three-color-51,A,three-color,51,171,,first boxed,yellow-orange glaucous-green pale-burnt-lake,Yellow Orange | Glaucous Green | Pale Burnt Lake,#FF9820 #A3B7A4 #7E2E36
+three-color-52,A,three-color,52,172,,first boxed,antwerp-blue red-violet cinnamon-rufous,Antwerp Blue | Red Violet | Cinnamon Rufous,#18658A #562C57 #BA774E
+three-color-53,A,three-color,53,173,,first boxed,lemon-yellow madder-brown turquoise-green,Lemon Yellow | Madder Brown | Turquoise Green,#F2DC25 #7E3A36 #A7DDBB
+three-color-54,A,three-color,54,174,,first boxed,taupe-brown grayish-lavender-usu corinthian-pink,Taupe Brown | Grayish Lavender | Corinthian Pink,#6B4448 #B29FA8 #F2A49E
+three-color-55,A,three-color,55,175,,first boxed,olive-buff pinkish-cinnamon blue-violet,Olive Buff | Pinkish Cinnamon | Blue Violet,#CAC191 #EAAF6D #6F5EA0
+three-color-56,A,three-color,56,176,,first boxed,calamine-blue hermosa-pink seashell-pink,Calamine Blue | Hermosa Pink | Seashell Pink,#55BEC7 #F9B4B8 #F3C6AF
+three-color-57,A,three-color,57,177,,first boxed,buffy-citrine pale-burnt-lake grayish-lavender-fuji,Buffy Citrine | Pale Burnt Lake | Grayish Lavender,#957E4B #7E2E36 #A2A3D1
+three-color-58,A,three-color,58,178,,first boxed,light-glaucous-blue ivory-buff green-blue,Light Glaucous Blue | Ivory Buff | Green Blue,#97B6BF #D6BD8B #4E8990
+three-color-59,A,three-color,59,179,,first boxed,red-orange deep-lyons-blue golden-yellow,Red Orange | Deep Lyons Blue | Golden Yellow,#CC3931 #303792 #C98C29
+three-color-60,A,three-color,60,180,,first boxed,light-mauve neutral-gray cinnamon-buff,Light Mauve | Neutral Gray | Cinnamon Buff,#8562A8 #A6A6A2 #F0B662
+three-color-61,A,three-color,61,181,,first boxed,cotinga-purple violet carmine-red,Cotinga Purple | Violet | Carmine Red,#572B44 #522F80 #9B1835
+three-color-62,A,three-color,62,182,,first boxed,vandyke-brown raw-sienna deep-indigo,Vandyke Brown | Raw Sienna | Deep Indigo,#664735 #B07835 #392F36
+three-color-63,A,three-color,63,183,,first boxed,vernonia-purple red-violet deep-violet-plumbeous,Vernonia Purple | Red Violet | Deep Violet Plumbeous,#8A5564 #562C57 #757681
+three-color-64,A,three-color,64,184,,first boxed,light-grayish-olive ivory-buff spinel-red,Light Grayish Olive | Ivory Buff | Spinel Red,#93875D #D6BD8B #D96483
+three-color-65,A,three-color,65,185,,first boxed,pale-lemon-yellow light-brown-drab etruscan-red,Pale Lemon Yellow | Light Brown Drab | Etruscan Red,#F8E58F #AE8E84 #BA594A
+three-color-66,A,three-color,66,186,,first boxed,hays-russet blue ochraceous-salmon,Hay's Russet | Blue | Ochraceous Salmon,#804838 #3155BF #E1A166
+three-color-67,A,three-color,67,187,,first boxed,grayish-lavender-usu helvetia-blue aconite-violet,Grayish Lavender | Helvetia Blue | Aconite Violet,#B29FA8 #32598A #9671B6
+three-color-68,A,three-color,68,188,,first boxed,cobalt-green rainette-green salvia-blue,Cobalt Green | Rainette Green | Salvia Blue,#6DC89A #7D8159 #9BA8CA
+three-color-69,A,three-color,69,189,,first boxed,venice-green lemon-yellow deep-slate-olive,Venice Green | Lemon Yellow | Deep Slate Olive,#4EBEBA #F2DC25 #49483C
+three-color-70,A,three-color,70,190,,first boxed,black english-red ivory-buff,Black | English Red | Ivory Buff,#2C2726 #C15227 #D6BD8B
+three-color-71,A,three-color,71,191,,first boxed,blue light-brown-drab yellow-ocher,Blue | Light Brown Drab | Yellow Ocher,#3155BF #AE8E84 #CDA02D
+three-color-72,A,three-color,72,192,,first boxed,cream-yellow deep-violet-plumbeous vandyke-brown,Cream Yellow | Deep Violet Plumbeous | Vandyke Brown,#F5B74A #757681 #664735
+three-color-73,A,three-color,73,193,,first boxed,light-porcelain-green naples-yellow grenadine-pink,Light Porcelain Green | Naples Yellow | Grenadine Pink,#51978E #ECC772 #F86C56
+three-color-74,A,three-color,74,194,,first boxed,jasper-red olympic-blue seashell-pink,Jasper Red | Olympic Blue | Seashell Pink,#CD4F44 #5D7FA7 #F3C6AF
+three-color-75,A,three-color,75,195,,first boxed,spinel-red pale-lemon-yellow neutral-gray,Spinel Red | Pale Lemon Yellow | Neutral Gray,#D96483 #F8E58F #A6A6A2
+three-color-76,A,three-color,76,196,,first boxed,citron-yellow blue-violet pale-kings-blue-kamenozoki,Citron Yellow | Blue Violet | Pale King's Blue,#B0AD35 #6F5EA0 #ABBCC4
+three-color-77,A,three-color,77,197,,first boxed,dark-soft-violet eosine-pink neutral-gray,Dark Soft Violet | Eosine Pink | Neutral Gray,#5C5882 #F3797F #A6A6A2
+three-color-78,A,three-color,78,198,,first boxed,green apricot-yellow burnt-sienna,Green | Apricot Yellow | Burnt Sienna,#23996E #F8CA0E #9E5337
+three-color-79,A,three-color,79,199,,first boxed,deep-lyons-blue ocher-red light-brownish-olive,Deep Lyons Blue | Ocher Red | Light Brownish Olive,#303792 #A05B51 #786840
+three-color-80,A,three-color,80,200,,first boxed,olive-buff carmine-red chromium-green,Olive Buff | Carmine Red | Chromium Green,#CAC191 #9B1835 #768B5F
+three-color-81,A,three-color,81,201,,first boxed,olive grenadine-pink cobalt-green,Olive | Grenadine Pink | Cobalt Green,#64573F #F86C56 #6DC89A
+three-color-82,A,three-color,82,202,,first boxed,cobalt-green slate-color turquoise-green,Cobalt Green | Slate Color | Turquoise Green,#6DC89A #4A4B4F #A7DDBB
+three-color-83,A,three-color,83,203,,first boxed,vinaceous-cinnamon lincoln-green pale-lemon-yellow,Vinaceous Cinnamon | Lincoln Green | Pale Lemon Yellow,#D29874 #5B5E3E #F8E58F
+three-color-84,A,three-color,84,204,,first boxed,rosolane-purple light-glaucous-blue cinnamon-rufous,Rosolane Purple | Light Glaucous Blue | Cinnamon Rufous,#AC3B95 #97B6BF #BA774E
+three-color-85,A,three-color,85,205,,first boxed,vinaceous-cinnamon pale-burnt-lake violet,Vinaceous Cinnamon | Pale Burnt Lake | Violet,#D29874 #7E2E36 #522F80
+three-color-86,A,three-color,86,206,,first boxed,corinthian-pink cinnamon-rufous golden-yellow,Corinthian Pink | Cinnamon Rufous | Golden Yellow,#F2A49E #BA774E #C98C29
+three-color-87,A,three-color,87,207,,first boxed,black glaucous-green sudan-brown,Black | Glaucous Green | Sudan Brown,#2C2726 #A3B7A4 #9A6941
+three-color-88,A,three-color,88,208,,first boxed,green-blue sulphur-yellow antwerp-blue,Green Blue | Sulphur Yellow | Antwerp Blue,#4E8990 #F2E3AD #18658A
+three-color-89,A,three-color,89,209,,first boxed,yellow-orange salvia-blue ivory-buff,Yellow Orange | Salvia Blue | Ivory Buff,#FF9820 #9BA8CA #D6BD8B
+three-color-90,A,three-color,90,210,,first boxed,lemon-yellow lincoln-green cinnamon-buff,Lemon Yellow | Lincoln Green | Cinnamon Buff,#F2DC25 #5B5E3E #F0B662
+three-color-91,A,three-color,91,211,,first boxed,deep-indigo apricot-orange olive-yellow,Deep Indigo | Apricot Orange | Olive Yellow,#392F36 #F6844D #A1964C
+three-color-92,A,three-color,92,212,,first boxed,orange-citrine salvia-blue pompeian-red,Orange Citrine | Salvia Blue | Pompeian Red,#8D6E39 #9BA8CA #A73C38
+three-color-93,A,three-color,93,213,,first boxed,apricot-yellow pale-kings-blue-kamenozoki vinaceous-cinnamon,Apricot Yellow | Pale King's Blue | Vinaceous Cinnamon,#F8CA0E #ABBCC4 #D29874
+three-color-94,A,three-color,94,214,,first boxed,sudan-brown ivory-buff violet,Sudan Brown | Ivory Buff | Violet,#9A6941 #D6BD8B #522F80
+three-color-95,A,three-color,95,215,,first boxed,eupatorium-purple cream-yellow blue,Eupatorium Purple | Cream Yellow | Blue,#A65684 #F5B74A #3155BF
+three-color-96,A,three-color,96,216,,first boxed,jasper-red black green,Jasper Red | Black | Green,#CD4F44 #2C2726 #23996E
+three-color-97,A,three-color,97,217,,first boxed,pale-burnt-lake ochraceous-salmon diamine-green,Pale Burnt Lake | Ochraceous Salmon | Diamine Green,#7E2E36 #E1A166 #1F764C
+three-color-98,A,three-color,98,218,,first boxed,deep-violet-plumbeous grayish-lavender-fuji helvetia-blue,Deep Violet Plumbeous | Grayish Lavender | Helvetia Blue,#757681 #A2A3D1 #32598A
+three-color-99,A,three-color,99,219,,first boxed,jasper-red dusky-green chromium-green,Jasper Red | Dusky Green | Chromium Green,#CD4F44 #2C4948 #768B5F
+three-color-100,A,three-color,100,220,,first boxed,aconite-violet pomegranate-purple ochraceous-salmon,Aconite Violet | Pomegranate Purple | Ochraceous Salmon,#9671B6 #AC254E #E1A166
+three-color-101,A,three-color,101,221,,first boxed,black carmine-red neutral-gray,Black | Carmine Red | Neutral Gray,#2C2726 #9B1835 #A6A6A2
+three-color-102,A,three-color,102,222,,first boxed,yellow-orange yellow-ocher orange-rufous,Yellow Orange | Yellow Ocher | Orange Rufous,#FF9820 #CDA02D #BF6931
+three-color-103,A,three-color,103,223,,first boxed,light-brown-drab ochraceous-salmon turquoise-green,Light Brown Drab | Ochraceous Salmon | Turquoise Green,#AE8E84 #E1A166 #A7DDBB
+three-color-104,A,three-color,104,224,,first boxed,dark-medici-blue spinel-red taupe-brown,Dark Medici Blue | Spinel Red | Taupe Brown,#5B6A6B #D96483 #6B4448
+three-color-105,A,three-color,105,225,,first boxed,dark-slate-purple dusky-green carmine,Dark Slate Purple | Dusky Green | Carmine,#745663 #2C4948 #B9042C
+three-color-106,A,three-color,106,226,,first boxed,violet cream-yellow victoria-lake,Violet | Cream Yellow | Victoria Lake,#522F80 #F5B74A #6C3D3B
+three-color-107,A,three-color,107,227,,first boxed,cerulean-blue light-glaucous-blue hermosa-pink,Cerulean Blue | Light Glaucous Blue | Hermosa Pink,#207EA5 #97B6BF #F9B4B8
+three-color-108,A,three-color,108,228,,first boxed,carmine-red neutral-gray pale-lemon-yellow,Carmine Red | Neutral Gray | Pale Lemon Yellow,#9B1835 #A6A6A2 #F8E58F
+three-color-109,A,three-color,109,229,,first boxed,neutral-gray deep-slate-olive golden-yellow,Neutral Gray | Deep Slate Olive | Golden Yellow,#A6A6A2 #49483C #C98C29
+three-color-110,A,three-color,110,230,,first boxed,grenadine-pink turquoise-green cobalt-green,Grenadine Pink | Turquoise Green | Cobalt Green,#F86C56 #A7DDBB #6DC89A
+three-color-111,A,three-color,111,231,,first boxed,hays-russet cameo-pink olympic-blue,Hay's Russet | Cameo Pink | Olympic Blue,#804838 #DEB0B1 #5D7FA7
+three-color-112,A,three-color,112,232,,first boxed,deep-indigo carmine pinkish-cinnamon,Deep Indigo | Carmine | Pinkish Cinnamon,#392F36 #B9042C #EAAF6D
+three-color-113,A,three-color,113,233,,first boxed,violet-blue carmine-red buffy-citrine,Violet Blue | Carmine Red | Buffy Citrine,#443F6E #9B1835 #957E4B
+three-color-114,A,three-color,114,234,,first boxed,pale-kings-blue-kamenozoki pale-raw-umber cinnamon-buff,Pale King's Blue | Pale Raw Umber | Cinnamon Buff,#ABBCC4 #826542 #F0B662
+three-color-115,A,three-color,115,235,,first boxed,yellow-orange ivory-buff grayish-lavender-usu,Yellow Orange | Ivory Buff | Grayish Lavender,#FF9820 #D6BD8B #B29FA8
+three-color-116,A,three-color,116,236,,first boxed,purple-drab deep-lyons-blue khaki,Purple Drab | Deep Lyons Blue | Khaki,#816466 #303792 #AD8442
+three-color-117,A,three-color,117,237,,first boxed,carmine-red salvia-blue madder-brown,Carmine Red | Salvia Blue | Madder Brown,#9B1835 #9BA8CA #7E3A36
+three-color-118,A,three-color,118,238,,first boxed,warm-gray cotinga-purple ochraceous-salmon,Warm Gray | Cotinga Purple | Ochraceous Salmon,#A79B80 #572B44 #E1A166
+three-color-119,A,three-color,119,239,,first boxed,light-brown-drab glaucous-green pyrite-yellow,Light Brown Drab | Glaucous Green | Pyrite Yellow,#AE8E84 #A3B7A4 #C6B732
+three-color-120,A,three-color,120,240,,first boxed,flesh-color cerulean-blue yellow,Flesh Color | Cerulean Blue | Yellow,#F19778 #207EA5 #FCD703
+four-color-1,A,four-color,1,241,,first boxed,red-orange dark-medici-blue pale-lemon-yellow isabella-color,Red Orange | Dark Medici Blue | Pale Lemon Yellow | Isabella Color,#CC3931 #5B6A6B #F8E58F #BC9D68
+four-color-2,A,four-color,2,242,,first boxed,eosine-pink diamine-green burnt-sienna black,Eosine Pink | Diamine Green | Burnt Sienna | Black,#F3797F #1F764C #9E5337 #2C2726
+four-color-3,A,four-color,3,243,,first boxed,raw-sienna olive-green ivory-buff slate-color,Raw Sienna | Olive Green | Ivory Buff | Slate Color,#B07835 #6F6B3F #D6BD8B #4A4B4F
+four-color-4,A,four-color,4,244,,first boxed,light-brown-drab antwerp-blue vinaceous-tawny andover-green,Light Brown Drab | Antwerp Blue | Vinaceous Tawny | Andover Green,#AE8E84 #18658A #B06245 #707C65
+four-color-5,A,four-color,5,245,,first boxed,oil-green slate-color dark-tyrian-blue carmine-red,Oil Green | Slate Color | Dark Tyrian Blue | Carmine Red,#718142 #4A4B4F #3F4B5D #9B1835
+four-color-6,A,four-color,6,246,,first boxed,brick-red corinthian-pink sulphur-yellow cinnamon-buff,Brick Red | Corinthian Pink | Sulphur Yellow | Cinnamon Buff,#965248 #F2A49E #F2E3AD #F0B662
+four-color-7,A,four-color,7,247,,first boxed,raw-sienna benzol-green deep-lyons-blue apricot-yellow,Raw Sienna | Benzol Green | Deep Lyons Blue | Apricot Yellow,#B07835 #1E848F #303792 #F8CA0E
+four-color-8,A,four-color,8,248,,first boxed,grayish-lavender-fuji khaki eosine-pink dark-slate-purple,Grayish Lavender | Khaki | Eosine Pink | Dark Slate Purple,#A2A3D1 #AD8442 #F3797F #745663
+four-color-9,A,four-color,9,249,,first boxed,olive-ocher dark-medici-blue hays-russet ecru,Olive Ocher | Dark Medici Blue | Hay's Russet | Ecru,#BBA551 #5B6A6B #804838 #B69D7D
+four-color-10,A,four-color,10,250,,first boxed,pyrite-yellow peach-red sea-green nile-blue,Pyrite Yellow | Peach Red | Sea Green | Nile Blue,#C6B732 #EC4C36 #37A990 #B3CDC7
+four-color-11,A,four-color,11,251,,first boxed,red diamine-green slate-color yellow,Red | Diamine Green | Slate Color | Yellow,#852130 #1F764C #4A4B4F #FCD703
+four-color-12,A,four-color,12,252,,first boxed,eugenia-red-usuhi sulphine-yellow green-blue raw-sienna,Eugenia Red | Sulphine Yellow | Green Blue | Raw Sienna,#C04052 #BF9F34 #4E8990 #B07835
+four-color-13,A,four-color,13,253,,first boxed,apricot-orange lemon-yellow cotinga-purple slate-color,Apricot Orange | Lemon Yellow | Cotinga Purple | Slate Color,#F6844D #F2DC25 #572B44 #4A4B4F
+four-color-14,A,four-color,14,254,,first boxed,laelia-pink olive sulphur-yellow corinthian-pink,Laelia Pink | Olive | Sulphur Yellow | Corinthian Pink,#BB8DA3 #64573F #F2E3AD #F2A49E
+four-color-15,A,four-color,15,255,,first boxed,calamine-blue black pyrite-yellow raw-sienna,Calamine Blue | Black | Pyrite Yellow | Raw Sienna,#55BEC7 #2C2726 #C6B732 #B07835
+four-color-16,A,four-color,16,256,,first boxed,black orange vinaceous-cinnamon dull-viridian-green,Black | Orange | Vinaceous Cinnamon | Dull Viridian Green,#2C2726 #FA4E15 #D29874 #3E8D68
+four-color-17,A,four-color,17,257,,first boxed,blue spectrum-red aconite-violet orange-yellow-yamabuki,Blue | Spectrum Red | Aconite Violet | Orange Yellow,#3155BF #D0012F #9671B6 #E8AB0A
+four-color-18,A,four-color,18,258,,first boxed,pinkish-cinnamon olive pale-burnt-lake antwerp-blue,Pinkish Cinnamon | Olive | Pale Burnt Lake | Antwerp Blue,#EAAF6D #64573F #7E2E36 #18658A
+four-color-19,A,four-color,19,259,,first boxed,green-blue warm-gray lemon-yellow helvetia-blue,Green Blue | Warm Gray | Lemon Yellow | Helvetia Blue,#4E8990 #A79B80 #F2DC25 #32598A
+four-color-20,A,four-color,20,260,,first boxed,old-rose sea-green glaucous-green vinaceous-cinnamon,Old Rose | Sea Green | Glaucous Green | Vinaceous Cinnamon,#BA5C64 #37A990 #A3B7A4 #D29874
+four-color-21,A,four-color,21,261,,first boxed,warm-gray red pale-lemon-yellow calamine-blue,Warm Gray | Red | Pale Lemon Yellow | Calamine Blue,#A79B80 #852130 #F8E58F #55BEC7
+four-color-22,A,four-color,22,262,,first boxed,ivory-buff eugenia-red-usuhi cossack-green citrine,Ivory Buff | Eugenia Red | Cossack Green | Citrine,#D6BD8B #C04052 #4F7A4C #9D8E47
+four-color-23,A,four-color,23,263,,first boxed,pinkish-cinnamon slate-color burnt-sienna turquoise-green,Pinkish Cinnamon | Slate Color | Burnt Sienna | Turquoise Green,#EAAF6D #4A4B4F #9E5337 #A7DDBB
+four-color-24,A,four-color,24,264,,first boxed,corinthian-pink cerulean-blue red-orange dark-greenish-glaucous,Corinthian Pink | Cerulean Blue | Red Orange | Dark Greenish Glaucous,#F2A49E #207EA5 #CC3931 #819E76
+four-color-25,A,four-color,25,265,,first boxed,olive-yellow old-rose dull-violet-black apricot-yellow,Olive Yellow | Old Rose | Dull Violet Black | Apricot Yellow,#A1964C #BA5C64 #323443 #F8CA0E
+four-color-26,A,four-color,26,266,,first boxed,spectrum-red ivory-buff rainette-green benzol-green,Spectrum Red | Ivory Buff | Rainette Green | Benzol Green,#D0012F #D6BD8B #7D8159 #1E848F
+four-color-27,A,four-color,27,267,,first boxed,blue yellow-orange benzol-green cream-yellow,Blue | Yellow Orange | Benzol Green | Cream Yellow,#3155BF #FF9820 #1E848F #F5B74A
+four-color-28,A,four-color,28,268,,first boxed,deep-slate-olive light-brown-drab nile-blue raw-sienna,Deep Slate Olive | Light Brown Drab | Nile Blue | Raw Sienna,#49483C #AE8E84 #B3CDC7 #B07835
+four-color-29,A,four-color,29,269,,first boxed,aconite-violet pale-burnt-lake raw-sienna black,Aconite Violet | Pale Burnt Lake | Raw Sienna | Black,#9671B6 #7E2E36 #B07835 #2C2726
+four-color-30,A,four-color,30,270,,first boxed,sulphur-yellow eugenia-red-usuhi olive-green cossack-green,Sulphur Yellow | Eugenia Red | Olive Green | Cossack Green,#F2E3AD #C04052 #6F6B3F #4F7A4C
+four-color-31,A,four-color,31,271,,first boxed,cobalt-green deep-slate-green pomegranate-purple green-blue,Cobalt Green | Deep Slate Green | Pomegranate Purple | Green Blue,#6DC89A #38423F #AC254E #4E8990
+four-color-32,A,four-color,32,272,,first boxed,salvia-blue turquoise-green orange pale-lemon-yellow,Salvia Blue | Turquoise Green | Orange | Pale Lemon Yellow,#9BA8CA #A7DDBB #FA4E15 #F8E58F
+four-color-33,A,four-color,33,273,,first boxed,pansy-purple neutral-gray hermosa-pink sudan-brown,Pansy Purple | Neutral Gray | Hermosa Pink | Sudan Brown,#7E2D45 #A6A6A2 #F9B4B8 #9A6941
+four-color-34,A,four-color,34,274,,first boxed,dark-citrine light-mauve peach-red olympic-blue,Dark Citrine | Light Mauve | Peach Red | Olympic Blue,#8A793E #8562A8 #EC4C36 #5D7FA7
+four-color-35,A,four-color,35,275,,first boxed,etruscan-red ecru madder-brown taupe-brown,Etruscan Red | Ecru | Madder Brown | Taupe Brown,#BA594A #B69D7D #7E3A36 #6B4448
+four-color-36,A,four-color,36,276,,first boxed,seashell-pink black eosine-pink yellow-green,Seashell Pink | Black | Eosine Pink | Yellow Green,#F3C6AF #2C2726 #F3797F #8CC43E
+four-color-37,A,four-color,37,277,,first boxed,spinel-red dull-violet-black olive rosolane-purple,Spinel Red | Dull Violet Black | Olive | Rosolane Purple,#D96483 #323443 #64573F #AC3B95
+four-color-38,A,four-color,38,278,,first boxed,olive-ocher dusky-green cossack-green cream-yellow,Olive Ocher | Dusky Green | Cossack Green | Cream Yellow,#BBA551 #2C4948 #4F7A4C #F5B74A
+four-color-39,A,four-color,39,279,,first boxed,raw-sienna dark-tyrian-blue vinaceous-cinnamon ecru,Raw Sienna | Dark Tyrian Blue | Vinaceous Cinnamon | Ecru,#B07835 #3F4B5D #D29874 #B69D7D
+four-color-40,A,four-color,40,280,,first boxed,lincoln-green taupe-brown eugenia-red-usuhi laelia-pink,Lincoln Green | Taupe Brown | Eugenia Red | Laelia Pink,#5B5E3E #6B4448 #C04052 #BB8DA3
+four-color-41,A,four-color,41,281,,first boxed,antwerp-blue benzol-green pale-lemon-yellow cobalt-green,Antwerp Blue | Benzol Green | Pale Lemon Yellow | Cobalt Green,#18658A #1E848F #F8E58F #6DC89A
+four-color-42,A,four-color,42,282,,first boxed,lilac maple cobalt-green eugenia-red-usuhi,Lilac | Maple | Cobalt Green | Eugenia Red,#A480A1 #BE9D68 #6DC89A #C04052
+four-color-43,A,four-color,43,283,,first boxed,pale-burnt-lake chromium-green venice-green ocher-red,Pale Burnt Lake | Chromium Green | Venice Green | Ocher Red,#7E2E36 #768B5F #4EBEBA #A05B51
+four-color-44,A,four-color,44,284,,first boxed,eugenia-red-hisame sea-green apricot-yellow dusky-green,Eugenia Red | Sea Green | Apricot Yellow | Dusky Green,#CC4F49 #37A990 #F8CA0E #2C4948
+four-color-45,A,four-color,45,285,,first boxed,light-brown-drab peach-red burnt-sienna turquoise-green,Light Brown Drab | Peach Red | Burnt Sienna | Turquoise Green,#AE8E84 #EC4C36 #9E5337 #A7DDBB
+four-color-46,A,four-color,46,286,,first boxed,orange-yellow-yamabuki peacock-blue burnt-sienna violet-blue,Orange Yellow | Peacock Blue | Burnt Sienna | Violet Blue,#E8AB0A #1D88A0 #9E5337 #443F6E
+four-color-47,A,four-color,47,287,,first boxed,pale-kings-blue-kamenozoki eosine-pink pyrite-yellow calamine-blue,Pale King's Blue | Eosine Pink | Pyrite Yellow | Calamine Blue,#ABBCC4 #F3797F #C6B732 #55BEC7
+four-color-48,A,four-color,48,288,,first boxed,yellow-orange taupe-brown sepia black,Yellow Orange | Taupe Brown | Sepia | Black,#FF9820 #6B4448 #68573E #2C2726
+four-color-49,A,four-color,49,,,boxed,madder-brown dull-violet-black deep-grayish-olive vanderpoels-blue,Madder Brown | Dull Violet Black | Deep Grayish Olive | Vanderpoel's Blue,#7E3A36 #323443 #746A4E #2C5674
+four-color-49-first,A,four-color,49,289,,first,dull-violet-black lemon-yellow violet-blue light-green-yellow,Dull Violet Black | Lemon Yellow | Violet Blue | Light Green Yellow,#323443 #F2DC25 #443F6E #C0CC3A
+four-color-50,A,four-color,50,290,,first boxed,lincoln-green victoria-lake pale-lemon-yellow cobalt-green,Lincoln Green | Victoria Lake | Pale Lemon Yellow | Cobalt Green,#5B5E3E #6C3D3B #F8E58F #6DC89A
+four-color-51,A,four-color,51,291,,first boxed,calamine-blue cobalt-green sea-green light-green-yellow,Calamine Blue | Cobalt Green | Sea Green | Light Green Yellow,#55BEC7 #6DC89A #37A990 #C0CC3A
+four-color-52,A,four-color,52,292,,first boxed,pale-lemon-yellow ecru pinkish-cinnamon isabella-color,Pale Lemon Yellow | Ecru | Pinkish Cinnamon | Isabella Color,#F8E58F #B69D7D #EAAF6D #BC9D68
+four-color-53,A,four-color,53,293,,first boxed,raw-sienna turquoise-green artemisia-green green,Raw Sienna | Turquoise Green | Artemisia Green | Green,#B07835 #A7DDBB #768D7D #23996E
+four-color-54,A,four-color,54,294,,first boxed,cossack-green cream-yellow salvia-blue sulphur-yellow,Cossack Green | Cream Yellow | Salvia Blue | Sulphur Yellow,#4F7A4C #F5B74A #9BA8CA #F2E3AD
+four-color-55,A,four-color,55,295,,first boxed,cream-yellow yellow dull-violet-black blue,Cream Yellow | Yellow | Dull Violet Black | Blue,#F5B74A #FCD703 #323443 #3155BF
+four-color-56,A,four-color,56,296,,first boxed,pale-raw-umber ochraceous-salmon sulphur-yellow slate-color,Pale Raw Umber | Ochraceous Salmon | Sulphur Yellow | Slate Color,#826542 #E1A166 #F2E3AD #4A4B4F
+four-color-57,A,four-color,57,297,,first boxed,burnt-sienna yellow-orange violet-blue olive-green,Burnt Sienna | Yellow Orange | Violet Blue | Olive Green,#9E5337 #FF9820 #443F6E #6F6B3F
+four-color-58,A,four-color,58,298,,first boxed,lemon-yellow peach-red raw-sienna black,Lemon Yellow | Peach Red | Raw Sienna | Black,#F2DC25 #EC4C36 #B07835 #2C2726
+four-color-59,A,four-color,59,299,,first boxed,oil-green vinaceous-cinnamon antwerp-blue indian-lake,Oil Green | Vinaceous Cinnamon | Antwerp Blue | Indian Lake,#718142 #D29874 #18658A #AF4762
+four-color-60,A,four-color,60,300,,first boxed,calamine-blue cream-yellow grenadine-pink turquoise-green,Calamine Blue | Cream Yellow | Grenadine Pink | Turquoise Green,#55BEC7 #F5B74A #F86C56 #A7DDBB
+four-color-61,A,four-color,61,301,,first boxed,spectrum-red ivory-buff aconite-violet rainette-green,Spectrum Red | Ivory Buff | Aconite Violet | Rainette Green,#D0012F #D6BD8B #9671B6 #7D8159
+four-color-62,A,four-color,62,302,,first boxed,cream-yellow ecru antwerp-blue nile-blue,Cream Yellow | Ecru | Antwerp Blue | Nile Blue,#F5B74A #B69D7D #18658A #B3CDC7
+four-color-63,A,four-color,63,303,,first boxed,naples-yellow peach-red neutral-gray deep-slate-olive,Naples Yellow | Peach Red | Neutral Gray | Deep Slate Olive,#ECC772 #EC4C36 #A6A6A2 #49483C
+four-color-64,A,four-color,64,304,,first boxed,benzol-green cream-yellow dark-citrine hays-russet,Benzol Green | Cream Yellow | Dark Citrine | Hay's Russet,#1E848F #F5B74A #8A793E #804838
+four-color-65,A,four-color,65,305,,first boxed,pinkish-cinnamon apricot-yellow turquoise-green citron-yellow,Pinkish Cinnamon | Apricot Yellow | Turquoise Green | Citron Yellow,#EAAF6D #F8CA0E #A7DDBB #B0AD35
+four-color-66,A,four-color,66,306,,first boxed,dull-viridian-green nile-blue benzol-green lemon-yellow,Dull Viridian Green | Nile Blue | Benzol Green | Lemon Yellow,#3E8D68 #B3CDC7 #1E848F #F2DC25
+four-color-67,A,four-color,67,307,,first boxed,cotinga-purple grayish-lavender-fuji carmine aconite-violet,Cotinga Purple | Grayish Lavender | Carmine | Aconite Violet,#572B44 #A2A3D1 #B9042C #9671B6
+four-color-68,A,four-color,68,308,,first boxed,english-red fawn cobalt-green scarlet,English Red | Fawn | Cobalt Green | Scarlet,#C15227 #B49785 #6DC89A #AC1E27
+four-color-69,A,four-color,69,309,,first boxed,golden-yellow apricot-orange vanderpoels-blue violet-blue,Golden Yellow | Apricot Orange | Vanderpoel's Blue | Violet Blue,#C98C29 #F6844D #2C5674 #443F6E
+four-color-70,A,four-color,70,310,,first boxed,olive pinkish-cinnamon deep-slate-olive sulphur-yellow,Olive | Pinkish Cinnamon | Deep Slate Olive | Sulphur Yellow,#64573F #EAAF6D #49483C #F2E3AD
+four-color-71,A,four-color,71,311,,first boxed,pompeian-red dark-greenish-glaucous cream-yellow light-green-yellow,Pompeian Red | Dark Greenish Glaucous | Cream Yellow | Light Green Yellow,#A73C38 #819E76 #F5B74A #C0CC3A
+four-color-72,A,four-color,72,312,,first boxed,burnt-sienna artemisia-green helvetia-blue yellow-orange,Burnt Sienna | Artemisia Green | Helvetia Blue | Yellow Orange,#9E5337 #768D7D #32598A #FF9820
+four-color-73,A,four-color,73,313,,first boxed,carmine black diamine-green yellow,Carmine | Black | Diamine Green | Yellow,#B9042C #2C2726 #1F764C #FCD703
+four-color-74,A,four-color,74,314,,first boxed,dusky-madder-violet deep-lyons-blue eosine-pink hays-russet,Dusky Madder Violet | Deep Lyons Blue | Eosine Pink | Hay's Russet,#442C42 #303792 #F3797F #804838
+four-color-75,A,four-color,75,315,,first boxed,golden-yellow eupatorium-purple sulphur-yellow grenadine-pink,Golden Yellow | Eupatorium Purple | Sulphur Yellow | Grenadine Pink,#C98C29 #A65684 #F2E3AD #F86C56
+four-color-76,A,four-color,76,316,,first boxed,red-violet vandyke-red dull-viridian-green violet,Red Violet | Vandyke Red | Dull Viridian Green | Violet,#562C57 #853638 #3E8D68 #522F80
+four-color-77,A,four-color,77,317,,first boxed,turquoise-green light-pinkish-cinnamon lemon-yellow ecru,Turquoise Green | Light Pinkish Cinnamon | Lemon Yellow | Ecru,#A7DDBB #F6BB82 #F2DC25 #B69D7D
+four-color-78,A,four-color,78,318,,first boxed,light-brownish-olive deep-slate-green dusky-green blackish-olive,Light Brownish Olive | Deep Slate Green | Dusky Green | Blackish Olive,#786840 #38423F #2C4948 #585542
+four-color-79,A,four-color,79,319,,first boxed,apricot-yellow yellow-orange raw-sienna cossack-green,Apricot Yellow | Yellow Orange | Raw Sienna | Cossack Green,#F8CA0E #FF9820 #B07835 #4F7A4C
+four-color-80,A,four-color,80,320,,first boxed,oil-green coral-red light-glaucous-blue sulphur-yellow,Oil Green | Coral Red | Light Glaucous Blue | Sulphur Yellow,#718142 #E5756C #97B6BF #F2E3AD
+four-color-81,A,four-color,81,321,,first boxed,sulphur-yellow salvia-blue light-brown-drab deep-slate-olive,Sulphur Yellow | Salvia Blue | Light Brown Drab | Deep Slate Olive,#F2E3AD #9BA8CA #AE8E84 #49483C
+four-color-82,A,four-color,82,322,,first boxed,blue-violet eupatorium-purple brick-red spectrum-red,Blue Violet | Eupatorium Purple | Brick Red | Spectrum Red,#6F5EA0 #A65684 #965248 #D0012F
+four-color-83,A,four-color,83,323,,first boxed,cinnamon-buff citron-yellow black madder-brown,Cinnamon Buff | Citron Yellow | Black | Madder Brown,#F0B662 #B0AD35 #2C2726 #7E3A36
+four-color-84,A,four-color,84,324,,first boxed,pompeian-red aconite-violet olympic-blue neutral-gray,Pompeian Red | Aconite Violet | Olympic Blue | Neutral Gray,#A73C38 #9671B6 #5D7FA7 #A6A6A2
+four-color-85,A,four-color,85,325,,first boxed,deep-slate-green naples-yellow eugenia-red-usuhi yellow-ocher,Deep Slate Green | Naples Yellow | Eugenia Red | Yellow Ocher,#38423F #ECC772 #C04052 #CDA02D
+four-color-86,A,four-color,86,326,,first boxed,night-green sulphur-yellow peach-red yellow-green,Night Green | Sulphur Yellow | Peach Red | Yellow Green,#69C466 #F2E3AD #EC4C36 #8CC43E
+four-color-87,A,four-color,87,327,,first boxed,ecru eosine-pink grayish-lavender-usu raw-sienna,Ecru | Eosine Pink | Grayish Lavender | Raw Sienna,#B69D7D #F3797F #B29FA8 #B07835
+four-color-88,A,four-color,88,328,,first boxed,brick-red light-porcelain-green apricot-orange vandyke-brown,Brick Red | Light Porcelain Green | Apricot Orange | Vandyke Brown,#965248 #51978E #F6844D #664735
+four-color-89,A,four-color,89,329,,first boxed,slate-color cream-yellow grayish-lavender-usu cotinga-purple,Slate Color | Cream Yellow | Grayish Lavender | Cotinga Purple,#4A4B4F #F5B74A #B29FA8 #572B44
+four-color-90,A,four-color,90,330,,first boxed,nile-blue salvia-blue olive-buff green-blue,Nile Blue | Salvia Blue | Olive Buff | Green Blue,#B3CDC7 #9BA8CA #CAC191 #4E8990
+four-color-91,A,four-color,91,331,,first boxed,light-mauve violet indian-lake dull-violet-black,Light Mauve | Violet | Indian Lake | Dull Violet Black,#8562A8 #522F80 #AF4762 #323443
+four-color-92,A,four-color,92,332,,first boxed,deep-slate-olive dusky-green coral-red scarlet,Deep Slate Olive | Dusky Green | Coral Red | Scarlet,#49483C #2C4948 #E5756C #AC1E27
+four-color-93,A,four-color,93,333,,first boxed,cobalt-green lemon-yellow burnt-sienna blue,Cobalt Green | Lemon Yellow | Burnt Sienna | Blue,#6DC89A #F2DC25 #9E5337 #3155BF
+four-color-94,A,four-color,94,334,,first boxed,olive antwerp-blue yellow-green seashell-pink,Olive | Antwerp Blue | Yellow Green | Seashell Pink,#64573F #18658A #8CC43E #F3C6AF
+four-color-95,A,four-color,95,335,,first boxed,vandyke-red slate-color yellow-orange violet,Vandyke Red | Slate Color | Yellow Orange | Violet,#853638 #4A4B4F #FF9820 #522F80
+four-color-96,A,four-color,96,336,,first boxed,hays-russet eosine-pink pale-lemon-yellow blackish-olive,Hay's Russet | Eosine Pink | Pale Lemon Yellow | Blackish Olive,#804838 #F3797F #F8E58F #585542
+four-color-97,A,four-color,97,337,,first boxed,victoria-lake violet-carmine black laelia-pink,Victoria Lake | Violet Carmine | Black | Laelia Pink,#6C3D3B #693048 #2C2726 #BB8DA3
+four-color-98,A,four-color,98,338,,first boxed,orange-yellow-yamabuki grayish-lavender-usu dusky-green carmine-red,Orange Yellow | Grayish Lavender | Dusky Green | Carmine Red,#E8AB0A #B29FA8 #2C4948 #9B1835
+four-color-99,A,four-color,99,339,,first boxed,english-red ochraceous-salmon violet-blue light-glaucous-blue,English Red | Ochraceous Salmon | Violet Blue | Light Glaucous Blue,#C15227 #E1A166 #443F6E #97B6BF
+four-color-100,A,four-color,100,340,,first boxed,peach-red sea-green black neutral-gray,Peach Red | Sea Green | Black | Neutral Gray,#EC4C36 #37A990 #2C2726 #A6A6A2
+four-color-101,A,four-color,101,341,,first boxed,cossack-green light-glaucous-blue deep-slate-olive grenadine-pink,Cossack Green | Light Glaucous Blue | Deep Slate Olive | Grenadine Pink,#4F7A4C #97B6BF #49483C #F86C56
+four-color-102,A,four-color,102,342,,first boxed,deep-slate-olive cream-yellow corinthian-pink orange-citrine,Deep Slate Olive | Cream Yellow | Corinthian Pink | Orange Citrine,#49483C #F5B74A #F2A49E #8D6E39
+four-color-103,A,four-color,103,343,,first boxed,ivory-buff deep-grayish-olive vanderpoels-blue burnt-sienna,Ivory Buff | Deep Grayish Olive | Vanderpoel's Blue | Burnt Sienna,#D6BD8B #746A4E #2C5674 #9E5337
+four-color-104,A,four-color,104,344,,first boxed,aconite-violet cinnamon-buff black deep-lyons-blue,Aconite Violet | Cinnamon Buff | Black | Deep Lyons Blue,#9671B6 #F0B662 #2C2726 #303792
+four-color-105,A,four-color,105,345,,first boxed,blue-violet hays-russet nile-blue venice-green,Blue Violet | Hay's Russet | Nile Blue | Venice Green,#6F5EA0 #804838 #B3CDC7 #4EBEBA
+four-color-106,A,four-color,106,346,,first boxed,light-green-yellow rosolane-purple andover-green turquoise-green,Light Green Yellow | Rosolane Purple | Andover Green | Turquoise Green,#C0CC3A #AC3B95 #707C65 #A7DDBB
+four-color-107,A,four-color,107,347,,first boxed,sea-green helvetia-blue lilac olive-yellow,Sea Green | Helvetia Blue | Lilac | Olive Yellow,#37A990 #32598A #A480A1 #A1964C
+four-color-108,A,four-color,108,348,,first boxed,cotinga-purple cossack-green deep-slate-olive olive-buff,Cotinga Purple | Cossack Green | Deep Slate Olive | Olive Buff,#572B44 #4F7A4C #49483C #CAC191
+four-color-109,A,four-color,109,,,boxed,deep-lyons-blue black pomegranate-purple antwerp-blue,Deep Lyons Blue | Black | Pomegranate Purple | Antwerp Blue,#303792 #2C2726 #AC254E #18658A
+four-color-110,A,four-color,110,,,boxed,dark-slate-purple artemisia-green buffy-citrine orange-yellow-yamabuki,Dark Slate Purple | Artemisia Green | Buffy Citrine | Orange Yellow,#745663 #768D7D #957E4B #E8AB0A
+four-color-111,A,four-color,111,,,boxed,seashell-pink pale-kings-blue-kamenozoki eosine-pink vanderpoels-blue,Seashell Pink | Pale King's Blue | Eosine Pink | Vanderpoel's Blue,#F3C6AF #ABBCC4 #F3797F #2C5674
+four-color-112,A,four-color,112,,,boxed,lemon-yellow calamine-blue indian-lake black,Lemon Yellow | Calamine Blue | Indian Lake | Black,#F2DC25 #55BEC7 #AF4762 #2C2726
+four-color-113,A,four-color,113,,,boxed,pyrite-yellow light-pinkish-cinnamon dark-greenish-glaucous orange-rufous,Pyrite Yellow | Light Pinkish Cinnamon | Dark Greenish Glaucous | Orange Rufous,#C6B732 #F6BB82 #819E76 #BF6931
+four-color-114,A,four-color,114,,,boxed,golden-yellow spectrum-red nile-blue blue,Golden Yellow | Spectrum Red | Nile Blue | Blue,#C98C29 #D0012F #B3CDC7 #3155BF
+four-color-115,A,four-color,115,,,boxed,rosolane-purple sea-green antwerp-blue vandyke-brown,Rosolane Purple | Sea Green | Antwerp Blue | Vandyke Brown,#AC3B95 #37A990 #18658A #664735
+four-color-116,A,four-color,116,,,boxed,grayish-lavender-fuji light-glaucous-blue lemon-yellow citrine,Grayish Lavender | Light Glaucous Blue | Lemon Yellow | Citrine,#A2A3D1 #97B6BF #F2DC25 #9D8E47
+four-color-117,A,four-color,117,,,boxed,pyrite-yellow light-mauve light-glaucous-blue slate-color,Pyrite Yellow | Light Mauve | Light Glaucous Blue | Slate Color,#C6B732 #8562A8 #97B6BF #4A4B4F
+four-color-118,A,four-color,118,,,boxed,lemon-yellow glaucous-green orange antwerp-blue,Lemon Yellow | Glaucous Green | Orange | Antwerp Blue,#F2DC25 #A3B7A4 #FA4E15 #18658A
+four-color-119,A,four-color,119,,,boxed,lemon-yellow neutral-gray nile-blue madder-brown,Lemon Yellow | Neutral Gray | Nile Blue | Madder Brown,#F2DC25 #A6A6A2 #B3CDC7 #7E3A36
+four-color-120,A,four-color,120,,,boxed,violet vanderpoels-blue olympic-blue taupe-brown,Violet | Vanderpoel's Blue | Olympic Blue | Taupe Brown,#522F80 #2C5674 #5D7FA7 #6B4448
+plate-1,A,composition,1,,,first,apricot-yellow neutral-gray red chromium-green black helvetia-blue coral-red,Apricot Yellow | Neutral Gray | Red | Chromium Green | Black | Helvetia Blue | Coral Red,#F8CA0E #A6A6A2 #852130 #768B5F #2C2726 #32598A #E5756C
+plate-2,A,composition,2,,,first,dull-violet-black orange-rufous hermosa-pink green cream-yellow calamine-blue mineral-gray jasper-red,Dull Violet Black | Orange Rufous | Hermosa Pink | Green | Cream Yellow | Calamine Blue | Mineral Gray | Jasper Red,#323443 #BF6931 #F9B4B8 #23996E #F5B74A #55BEC7 #929085 #CD4F44
+card-1,B,monthly,1,,1,cased reprint,seashell-pink white sulphur-yellow glaucous-green grayish-lavender-usu,Seashell Pink | White | Sulphur Yellow | Glaucous Green | Grayish Lavender,#F3C6AF #F8F3E8 #F2E3AD #A3B7A4 #B29FA8
+card-2,B,monthly,2,,1,cased reprint,citron-yellow light-pinkish-cinnamon naples-yellow pale-burnt-lake raw-sienna pinkish-cinnamon citrine,Citron Yellow | Light Pinkish Cinnamon | Naples Yellow | Pale Burnt Lake | Raw Sienna | Pinkish Cinnamon | Citrine,#B0AD35 #F6BB82 #ECC772 #7E2E36 #B07835 #EAAF6D #9D8E47
+card-3,B,monthly,3,,1,cased reprint,vandyke-brown light-porcelain-green ecru dark-citrine deep-violet-plumbeous,Vandyke Brown | Light Porcelain Green | Ecru | Dark Citrine | Deep Violet Plumbeous,#664735 #51978E #B69D7D #8A793E #757681
+card-4,B,monthly,4,,1,cased reprint,burnt-sienna yellow-orange light-pinkish-cinnamon old-rose hermosa-pink red,Burnt Sienna | Yellow Orange | Light Pinkish Cinnamon | Old Rose | Hermosa Pink | Red,#9E5337 #FF9820 #F6BB82 #BA5C64 #F9B4B8 #852130
+card-5,B,monthly,5,,1,cased reprint,black spectrum-red ivory-buff dark-tyrian-blue cobalt-green warm-gray,Black | Spectrum Red | Ivory Buff | Dark Tyrian Blue | Cobalt Green | Warm Gray,#2C2726 #D0012F #D6BD8B #3F4B5D #6DC89A #A79B80
+card-6,B,monthly,6,,1,cased reprint,grayish-lavender-usu apricot-yellow old-rose deep-violet-plumbeous violet-blue maple,Grayish Lavender | Apricot Yellow | Old Rose | Deep Violet Plumbeous | Violet Blue | Maple,#B29FA8 #F8CA0E #BA5C64 #757681 #443F6E #BE9D68
+card-7,B,monthly,7,,2,cased reprint,light-glaucous-blue red venice-green white citrine,Light Glaucous Blue | Red | Venice Green | White | Citrine,#97B6BF #852130 #4EBEBA #F8F3E8 #9D8E47
+card-8,B,monthly,8,,2,cased reprint,lilac diamine-green sulphine-yellow dull-violet-black kronbergs-green,Lilac | Diamine Green | Sulphine Yellow | Dull Violet Black | Kronberg's Green,#A480A1 #1F764C #BF9F34 #323443 #87825C
+card-9,B,monthly,9,,2,cased reprint,dull-citrine deep-indigo english-red khaki andover-green yellow-ocher,Dull Citrine | Deep Indigo | English Red | Khaki | Andover Green | Yellow Ocher,#8E8157 #392F36 #C15227 #AD8442 #707C65 #CDA02D
+card-10,B,monthly,10,,2,cased reprint,white eugenia-red-usuhi victoria-lake mineral-gray maple,White | Eugenia Red | Victoria Lake | Mineral Gray | Maple,#F8F3E8 #C04052 #6C3D3B #929085 #BE9D68
+card-11,B,monthly,11,,2,cased,indian-lake fawn red spinel-red spectrum-red aconite-violet,Indian Lake | Fawn | Red | Spinel Red | Spectrum Red | Aconite Violet,#AF4762 #B49785 #852130 #D96483 #D0012F #9671B6
+card-12,B,monthly,12,,2,cased reprint,deep-lyons-blue dull-blue-violet ivory-buff khaki neutral-gray,Deep Lyons Blue | Dull Blue Violet | Ivory Buff | Khaki | Neutral Gray,#303792 #807098 #D6BD8B #AD8442 #A6A6A2
+card-13,B,monthly,13,,3,cased,deep-indigo green pale-lemon-yellow peach-red nile-blue,Deep Indigo | Green | Pale Lemon Yellow | Peach Red | Nile Blue,#392F36 #23996E #F8E58F #EC4C36 #B3CDC7
+card-14,B,monthly,14,,3,cased,seashell-pink carmine-red cameo-pink buffy-citrine pinkish-cinnamon nile-blue deep-slate-green,Seashell Pink | Carmine Red | Cameo Pink | Buffy Citrine | Pinkish Cinnamon | Nile Blue | Deep Slate Green,#F3C6AF #9B1835 #DEB0B1 #957E4B #EAAF6D #B3CDC7 #38423F
+card-15,B,monthly,15,,3,cased,scarlet cotinga-purple sudan-brown olive-buff eupatorium-purple flesh-color,Scarlet | Cotinga Purple | Sudan Brown | Olive Buff | Eupatorium Purple | Flesh Color,#AC1E27 #572B44 #9A6941 #CAC191 #A65684 #F19778
+card-16,B,monthly,16,,3,cased,dark-soft-violet light-glaucous-blue cerulean-blue grayish-lavender-usu helvetia-blue grayish-lavender-fuji deep-lyons-blue,Dark Soft Violet | Light Glaucous Blue | Cerulean Blue | Grayish Lavender | Helvetia Blue | Grayish Lavender | Deep Lyons Blue,#5C5882 #97B6BF #207EA5 #B29FA8 #32598A #A2A3D1 #303792
+card-17,B,monthly,17,,3,cased,light-glaucous-blue ocher-red dark-medici-blue vinaceous-cinnamon deep-indigo,Light Glaucous Blue | Ocher Red | Dark Medici Blue | Vinaceous Cinnamon | Deep Indigo,#97B6BF #A05B51 #5B6A6B #D29874 #392F36
+card-18,B,monthly,18,,3,cased,olive-ocher vanderpoels-blue chromium-green eugenia-red-hisame golden-yellow light-brownish-olive,Olive Ocher | Vanderpoel's Blue | Chromium Green | Eugenia Red | Golden Yellow | Light Brownish Olive,#BBA551 #2C5674 #768B5F #CC4F49 #C98C29 #786840
+card-19,B,monthly,19,,4,cased,ivory-buff deep-lyons-blue grayish-lavender-fuji,Ivory Buff | Deep Lyons Blue | Grayish Lavender,#D6BD8B #303792 #A2A3D1
+card-20,B,monthly,20,,4,cased,yellow cobalt-green hermosa-pink calamine-blue turquoise-green,Yellow | Cobalt Green | Hermosa Pink | Calamine Blue | Turquoise Green,#FCD703 #6DC89A #F9B4B8 #55BEC7 #A7DDBB
+card-21,B,monthly,21,,4,cased,helvetia-blue dull-violet-black raw-sienna sulphur-yellow spinel-red,Helvetia Blue | Dull Violet Black | Raw Sienna | Sulphur Yellow | Spinel Red,#32598A #323443 #B07835 #F2E3AD #D96483
+card-22,B,monthly,22,,4,cased,cobalt-green cinnamon-buff laelia-pink green,Cobalt Green | Cinnamon Buff | Laelia Pink | Green,#6DC89A #F0B662 #BB8DA3 #23996E
+card-23,B,monthly,23,,4,cased,grayish-lavender-usu citron-yellow pale-lemon-yellow light-glaucous-blue neutral-gray,Grayish Lavender | Citron Yellow | Pale Lemon Yellow | Light Glaucous Blue | Neutral Gray,#B29FA8 #B0AD35 #F8E58F #97B6BF #A6A6A2
+card-24,B,monthly,24,,4,cased,eosine-pink eugenia-red-hisame fawn olympic-blue olive-yellow,Eosine Pink | Eugenia Red | Fawn | Olympic Blue | Olive Yellow,#F3797F #CC4F49 #B49785 #5D7FA7 #A1964C
+card-25,B,monthly,25,,5,cased reprint,olympic-blue eosine-pink seashell-pink purple-drab,Olympic Blue | Eosine Pink | Seashell Pink | Purple Drab,#5D7FA7 #F3797F #F3C6AF #816466
+card-26,B,monthly,26,,5,cased reprint,dusky-madder-violet sulphur-yellow pyrite-yellow cinnamon-buff,Dusky Madder Violet | Sulphur Yellow | Pyrite Yellow | Cinnamon Buff,#442C42 #F2E3AD #C6B732 #F0B662
+card-27,B,monthly,27,,5,cased reprint,pansy-purple naples-yellow fawn corinthian-pink grenadine-pink,Pansy Purple | Naples Yellow | Fawn | Corinthian Pink | Grenadine Pink,#7E2D45 #ECC772 #B49785 #F2A49E #F86C56
+card-28,B,monthly,28,,5,cased reprint,fawn victoria-lake eosine-pink,Fawn | Victoria Lake | Eosine Pink,#B49785 #6C3D3B #F3797F
+card-29,B,monthly,29,,5,cased reprint,citrine pyrite-yellow naples-yellow blackish-olive artemisia-green,Citrine | Pyrite Yellow | Naples Yellow | Blackish Olive | Artemisia Green,#9D8E47 #C6B732 #ECC772 #585542 #768D7D
+card-30,B,monthly,30,,5,cased reprint,cameo-pink english-red deep-slate-green artemisia-green blackish-olive orange-citrine,Cameo Pink | English Red | Deep Slate Green | Artemisia Green | Blackish Olive | Orange Citrine,#DEB0B1 #C15227 #38423F #768D7D #585542 #8D6E39
+card-31,B,monthly,31,,6,cased reprint,orange deep-slate-green artemisia-green pale-kings-blue-kamenozoki,Orange | Deep Slate Green | Artemisia Green | Pale King's Blue,#FA4E15 #38423F #768D7D #ABBCC4
+card-32,B,monthly,32,,6,cased reprint,dull-violet-black pale-kings-blue-kamenozoki khaki,Dull Violet Black | Pale King's Blue | Khaki,#323443 #ABBCC4 #AD8442
+card-33,B,monthly,33,,6,cased reprint,vinaceous-cinnamon lemon-yellow laelia-pink white olive-buff salvia-blue,Vinaceous Cinnamon | Lemon Yellow | Laelia Pink | White | Olive Buff | Salvia Blue,#D29874 #F2DC25 #BB8DA3 #F8F3E8 #CAC191 #9BA8CA
+card-34,B,monthly,34,,6,cased reprint,victoria-lake night-green seashell-pink vandyke-brown,Victoria Lake | Night Green | Seashell Pink | Vandyke Brown,#6C3D3B #69C466 #F3C6AF #664735
+card-35,B,monthly,35,,6,cased reprint,dull-viridian-green pomegranate-purple flesh-color dark-perilla-purple light-brown-drab,Dull Viridian Green | Pomegranate Purple | Flesh Color | Dark Perilla Purple | Light Brown Drab,#3E8D68 #AC254E #F19778 #502F36 #AE8E84
+card-36,B,monthly,36,,6,cased reprint,pale-purplish-vinaceous calamine-blue deep-slate-green citron-yellow old-rose,Pale Purplish Vinaceous | Calamine Blue | Deep Slate Green | Citron Yellow | Old Rose,#F6D4D2 #55BEC7 #38423F #B0AD35 #BA5C64
+card-37,B,monthly,37,,7,cased reprint,helvetia-blue violet-blue neutral-gray,Helvetia Blue | Violet Blue | Neutral Gray,#32598A #443F6E #A6A6A2
+card-38,B,monthly,38,,7,cased reprint,white eosine-pink spectrum-red deep-indigo,White | Eosine Pink | Spectrum Red | Deep Indigo,#F8F3E8 #F3797F #D0012F #392F36
+card-39,B,monthly,39,,7,cased reprint,orange-rufous violet-blue blue-violet lilac grayish-lavender-usu,Orange Rufous | Violet Blue | Blue Violet | Lilac | Grayish Lavender,#BF6931 #443F6E #6F5EA0 #A480A1 #B29FA8
+card-40,B,monthly,40,,7,cased reprint,grape-green sulphur-yellow sea-green,Grape Green | Sulphur Yellow | Sea Green,#98A057 #F2E3AD #37A990
+card-41,B,monthly,41,,7,cased reprint,cobalt-green peacock-blue sepia white,Cobalt Green | Peacock Blue | Sepia | White,#6DC89A #1D88A0 #68573E #F8F3E8
+card-42,B,monthly,42,,7,cased reprint,cream-yellow orange oil-green lincoln-green,Cream Yellow | Orange | Oil Green | Lincoln Green,#F5B74A #FA4E15 #718142 #5B5E3E
+card-43,B,monthly,43,,8,cased reprint,night-green pale-cinnamon-pink ivory-buff laelia-pink,Night Green | Pale Cinnamon-Pink | Ivory Buff | Laelia Pink,#69C466 #E5D2BE #D6BD8B #BB8DA3
+card-44,B,monthly,44,,8,cased reprint,vanderpoels-blue light-glaucous-blue sea-foam-yellow mineral-gray,Vanderpoel's Blue | Light Glaucous Blue | Sea-foam Yellow | Mineral Gray,#2C5674 #97B6BF #E1D9B5 #929085
+card-45,B,monthly,45,,8,cased reprint,rosolane-purple dull-purplish-black cinnamon-buff peacock-blue,Rosolane Purple | Dull Purplish Black | Cinnamon Buff | Peacock Blue,#AC3B95 #393130 #F0B662 #1D88A0
+card-46,B,monthly,46,,8,cased reprint,pale-ecru-drab pale-kings-blue-aijiro grape-green pale-methyl-blue violet-ultramarine,Pale Ecru-Drab | Pale King's Blue | Grape Green | Pale Methyl Blue | Violet Ultramarine,#BEAFA6 #E3EAE0 #98A057 #6DA7B2 #4B3086
+card-47,B,monthly,47,,8,cased reprint,naples-yellow pale-methyl-blue coral-red eugenia-red-usuhi dull-purplish-black,Naples Yellow | Pale Methyl Blue | Coral Red | Eugenia Red | Dull Purplish Black,#ECC772 #6DA7B2 #E5756C #C04052 #393130
+card-48,B,monthly,48,,8,cased reprint,white vanderpoels-blue neutral-gray corinthian-pink,White | Vanderpoel's Blue | Neutral Gray | Corinthian Pink,#F8F3E8 #2C5674 #A6A6A2 #F2A49E
+card-49,B,monthly,49,,9,cased reprint,pale-ecru-drab cotinga-purple hermosa-pink hydrangea-red,Pale Ecru-Drab | Cotinga Purple | Hermosa Pink | Hydrangea Red,#BEAFA6 #572B44 #F9B4B8 #974F53
+card-50,B,monthly,50,,9,cased reprint,olive-buff dull-citrine light-brownish-olive,Olive Buff | Dull Citrine | Light Brownish Olive,#CAC191 #8E8157 #786840
+card-51,B,monthly,51,,9,cased reprint,blue dark-greenish-glaucous white dusky-green pistachio-green,Blue | Dark Greenish Glaucous | White | Dusky Green | Pistachio Green,#3155BF #819E76 #F8F3E8 #2C4948 #6E8C71
+card-52,B,monthly,52,,9,cased reprint,sulphine-yellow dull-violet-black blue,Sulphine Yellow | Dull Violet Black | Blue,#BF9F34 #323443 #3155BF
+card-53,B,monthly,53,,9,cased reprint,dusky-green cossack-green spectrum-red yellow-green,Dusky Green | Cossack Green | Spectrum Red | Yellow Green,#2C4948 #4F7A4C #D0012F #8CC43E
+card-54,B,monthly,54,,9,cased reprint,buffy-citrine pale-lemon-yellow light-brown-drab light-glaucous-blue,Buffy Citrine | Pale Lemon Yellow | Light Brown Drab | Light Glaucous Blue,#957E4B #F8E58F #AE8E84 #97B6BF
+card-55,B,monthly,55,,10,cased reprint,benzol-green sulphur-yellow dull-violet-black vandyke-red taupe-brown,Benzol Green | Sulphur Yellow | Dull Violet Black | Vandyke Red | Taupe Brown,#1E848F #F2E3AD #323443 #853638 #6B4448
+card-56,B,monthly,56,,10,cased reprint,ivory-buff flesh-color raw-sienna,Ivory Buff | Flesh Color | Raw Sienna,#D6BD8B #F19778 #B07835
+card-57,B,monthly,57,,10,cased reprint,deep-slate-olive red-orange light-brownish-olive orange-citrine,Deep Slate Olive | Red Orange | Light Brownish Olive | Orange Citrine,#49483C #CC3931 #786840 #8D6E39
+card-58,B,monthly,58,,10,cased reprint,victoria-lake light-glaucous-blue deep-indigo,Victoria Lake | Light Glaucous Blue | Deep Indigo,#6C3D3B #97B6BF #392F36
+card-59,B,monthly,59,,10,cased reprint,glaucous-green light-pinkish-cinnamon mars-brown-tobacco citron-yellow,Glaucous Green | Light Pinkish Cinnamon | Mars Brown Tobacco | Citron Yellow,#A3B7A4 #F6BB82 #76503A #B0AD35
+card-60,B,monthly,60,,10,cased reprint,apricot-orange seashell-pink ochraceous-salmon cinnamon-rufous fawn indian-lake,Apricot Orange | Seashell Pink | Ochraceous Salmon | Cinnamon Rufous | Fawn | Indian Lake,#F6844D #F3C6AF #E1A166 #BA774E #B49785 #AF4762
+card-61,B,monthly,61,,11,cased reprint,andover-green deep-indigo orange-rufous,Andover Green | Deep Indigo | Orange Rufous,#707C65 #392F36 #BF6931
+card-62,B,monthly,62,,11,cased reprint,cameo-pink lilac dusky-madder-violet grayish-lavender-fuji,Cameo Pink | Lilac | Dusky Madder Violet | Grayish Lavender,#DEB0B1 #A480A1 #442C42 #A2A3D1
+card-63,B,monthly,63,,11,cased reprint,slate-color glaucous-green pomegranate-purple sulphur-yellow pale-kings-blue-kamenozoki,Slate Color | Glaucous Green | Pomegranate Purple | Sulphur Yellow | Pale King's Blue,#4A4B4F #A3B7A4 #AC254E #F2E3AD #ABBCC4
+card-64,B,monthly,64,,11,cased reprint,red-orange black dark-medici-blue ivory-buff,Red Orange | Black | Dark Medici Blue | Ivory Buff,#CC3931 #2C2726 #5B6A6B #D6BD8B
+card-65,B,monthly,65,,11,cased reprint,dull-viridian-green lincoln-green etruscan-red,Dull Viridian Green | Lincoln Green | Etruscan Red,#3E8D68 #5B5E3E #BA594A
+card-66,B,monthly,66,,11,cased reprint,corinthian-pink spectrum-red pale-lemon-yellow pinkish-cinnamon yellow,Corinthian Pink | Spectrum Red | Pale Lemon Yellow | Pinkish Cinnamon | Yellow,#F2A49E #D0012F #F8E58F #EAAF6D #FCD703
+card-67,B,monthly,67,,12,cased reprint,orange-rufous yellow-ocher dull-violet-black artemisia-green,Orange Rufous | Yellow Ocher | Dull Violet Black | Artemisia Green,#BF6931 #CDA02D #323443 #768D7D
+card-68,B,monthly,68,,12,cased reprint,indian-lake vanderpoels-blue dark-greenish-glaucous sulphur-yellow olive-ocher,Indian Lake | Vanderpoel's Blue | Dark Greenish Glaucous | Sulphur Yellow | Olive Ocher,#AF4762 #2C5674 #819E76 #F2E3AD #BBA551
+card-69,B,monthly,69,,12,cased reprint,black jasper-red pale-kings-blue-aijiro,Black | Jasper Red | Pale King's Blue,#2C2726 #CD4F44 #E3EAE0
+card-70,B,monthly,70,,12,cased reprint,sulphine-yellow cossack-green dull-violet-black pale-turtle-green,Sulphine Yellow | Cossack Green | Dull Violet Black | Pale Turtle Green,#BF9F34 #4F7A4C #323443 #BCC598
+card-71,B,monthly,71,,12,cased reprint,fawn sudan-brown slate-color pale-kings-blue-kamenozoki mineral-gray,Fawn | Sudan Brown | Slate Color | Pale King's Blue | Mineral Gray,#B49785 #9A6941 #4A4B4F #ABBCC4 #929085
+card-72,B,monthly,72,,12,cased reprint,salvia-blue pale-lemon-yellow sepia jasper-red neutral-gray,Salvia Blue | Pale Lemon Yellow | Sepia | Jasper Red | Neutral Gray,#9BA8CA #F8E58F #68573E #CD4F44 #A6A6A2

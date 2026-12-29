@@ -1,0 +1,53 @@
+---
+import Gripper from "./Gripper.astro";
+---
+
+<div class="scene" aria-hidden="true">
+  <Gripper />
+</div>
+
+<style>
+  .scene {
+    --s: min(100vw / 1300, 0.45px);
+    --from: calc(50% - 2160 * var(--s));
+    position: relative;
+    --x-grip: 2235;
+    --y-grip: 632;
+    --size: 0.626;
+    height: calc(1047 * var(--s));
+    pointer-events: none;
+  }
+
+  .scene::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: auto;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+
+  @media (min-width: 760px) {
+    .scene {
+      --s: var(--p);
+      --from: calc(100% - 3200 * var(--s) - clamp(0px, (100vw - 3200 * var(--s)) * 0.4, 600 * var(--s)));
+      --x-grip: 2385;
+      --y-grip: 925;
+      --size: 0.839;
+      position: absolute;
+      inset: 0 0 auto;
+      height: calc(1498 * var(--s));
+    }
+
+    .scene::before {
+      left: calc(var(--from) + 1484 * var(--s));
+    }
+  }
+
+  @media (min-width: 760px) and (max-width: 1199px) {
+    .scene {
+      --x-grip: 2430;
+      --size: 0.807;
+    }
+  }
+</style>

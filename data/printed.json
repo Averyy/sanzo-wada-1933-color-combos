@@ -1,0 +1,571 @@
+{
+ "default_kanji": {
+  "ochraceous-salmon": "疑冬色"
+ },
+ "default_english": {
+  "Antwerp Blue": "Antwarp Blue",
+  "Flesh Color": "Fresh Color",
+  "Kronberg's Green": "Kronbergs Green",
+  "Light Glaucous Blue": "Light Claucous Blue",
+  "Pale King's Blue": "Pale Kings Blue",
+  "Rosolane Purple": "Rosolanc Purple",
+  "Vanderpoel's Blue": "Vandar Poel's Blue",
+  "Victoria Lake": "Vistoris Lake",
+  "Light Brownish Olive": "Light Browish Olive"
+ },
+ "boxed": {
+  "pair-3-left": {
+   "kana": "うすたまごろい"
+  },
+  "pair-3-right": {
+   "english": "Law Sienna"
+  },
+  "pair-5-left": {
+   "kanji": "萠木色"
+  },
+  "pair-13-left": {
+   "english": "Law Sienna"
+  },
+  "pair-32-right": {
+   "kanji": "欵冬色"
+  },
+  "pair-33-left": {
+   "english": "Law sienna"
+  },
+  "pair-49-left": {
+   "english": "Pale King's Blue"
+  },
+  "pair-60-left": {
+   "kanji": "濃縹"
+  },
+  "pair-61-right": {
+   "kana": "ひわいろ"
+  },
+  "pair-63-left": {
+   "kana": "くりかわいろ"
+  },
+  "pair-70-right": {
+   "english": "Raw Sienna"
+  },
+  "pair-72-left": {
+   "english": "Pale King's Blue"
+  },
+  "pair-75-left": {
+   "english": "Pale King's Blue"
+  },
+  "pair-84-left": {
+   "english": "Seahell Pink"
+  },
+  "pair-86-left": {
+   "english": "Raw Sienna"
+  },
+  "pair-88-right": {
+   "english": "Seahell Pink"
+  },
+  "pair-93-left": {
+   "kana": "ふかがはねずみ"
+  },
+  "pair-99-right": {
+   "english": "Cerulian Blue"
+  },
+  "pair-103-left": {
+   "english": "Dasky Madder Violet"
+  },
+  "pair-119-right": {
+   "kana": "ふかがはねずみ"
+  },
+  "triple-10-right": {
+   "english": "Law Sienna"
+  },
+  "triple-11-right": {
+   "english": "Law Sienna"
+  },
+  "triple-32-middle": {
+   "kana": "ふかがはねずみ"
+  },
+  "triple-45-left": {
+   "kana": "くりかわいろ"
+  },
+  "triple-47-left": {
+   "english": "Pale King's Blue"
+  },
+  "triple-51-left": {
+   "english": "Capucin Yellow"
+  },
+  "triple-62-middle": {
+   "english": "Raw Sienna"
+  },
+  "triple-65-right": {
+   "kana": "すずめちや"
+  },
+  "triple-84-middle": {
+   "kana": "ふかがはねずみ"
+  },
+  "fourfold-3-top": {
+   "english": "Law Sienna"
+  },
+  "fourfold-7-top": {
+   "english": "Law Sienna"
+  },
+  "fourfold-12-bottom": {
+   "english": "Law Sienna"
+  },
+  "fourfold-15-bottom": {
+   "english": "Law Sienna"
+  },
+  "fourfold-24-left": {
+   "english": "Cerulian Blue"
+  },
+  "fourfold-28-bottom": {
+   "english": "Law Sienna"
+  },
+  "fourfold-29-right": {
+   "english": "Law Sienna"
+  },
+  "fourfold-37-top": {
+   "kana": "こうばいろ"
+  },
+  "fourfold-39-top": {
+   "english": "Raw sienna"
+  },
+  "fourfold-51-bottom": {
+   "english": "Light Green",
+   "kana": "ひわいろ"
+  },
+  "fourfold-53-top": {
+   "english": "Raw Sienna"
+  },
+  "fourfold-56-right": {
+   "english": "Sulpher Yellow"
+  },
+  "fourfold-58-right": {
+   "english": "Law Sienna"
+  },
+  "fourfold-74-top": {
+   "english": "Dasky Madder Violet"
+  },
+  "fourfold-78-top": {
+   "kana": "うぐひずちや",
+   "english": "Light Blowish Olive"
+  },
+  "fourfold-79-right": {
+   "english": "Law Sienna"
+  },
+  "fourfold-85-bottom": {
+   "english": "Orange Yellow"
+  },
+  "fourfold-87-bottom": {
+   "english": "Law Sienna"
+  },
+  "fourfold-102-bottom": {
+   "kana": "ぎんすゝたけ"
+  },
+  "fourfold-116-left": {
+   "kana": "ふかがはねずみ"
+  },
+  "fourfold-120-left": {
+   "english": "Vander Poel's Blue"
+  }
+ },
+ "first": {
+  "pair-1-right": {
+   "english": "Cerulian Blue"
+  },
+  "pair-3-right": {
+   "english": "Law Sienna"
+  },
+  "pair-5-left": {
+   "kanji": "萠木色"
+  },
+  "pair-13-left": {
+   "english": "Law Sienna"
+  },
+  "pair-18-left": {
+   "english": "Dasky Madder Violet"
+  },
+  "pair-24-right": {
+   "kana": "けんぽういろ"
+  },
+  "pair-33-left": {
+   "english": "Law Sienna"
+  },
+  "pair-50-left": {
+   "english": "Dasky Madder Violet"
+  },
+  "pair-53-right": {
+   "english": "Dasky Madder Violet"
+  },
+  "pair-54-right": {
+   "kana": "ふかがはねずみ"
+  },
+  "pair-59-right": {
+   "kana": "うすくれない"
+  },
+  "pair-60-left": {
+   "kanji": "濃縹"
+  },
+  "pair-61-right": {
+   "kana": "ひわいろ"
+  },
+  "pair-63-left": {
+   "kana": "くりかわいろ"
+  },
+  "pair-63-right": {
+   "english": "Cerulian Blue"
+  },
+  "pair-64-right": {
+   "kana": "ふたあい"
+  },
+  "pair-70-right": {
+   "english": "Law Sienna"
+  },
+  "pair-72-left": {
+   "english": "Pale King's Blue"
+  },
+  "pair-75-left": {
+   "english": "Pale King's Blue"
+  },
+  "pair-82-right": {
+   "english": "Dasky Madder Violet"
+  },
+  "pair-84-left": {
+   "english": "Seahell Pink"
+  },
+  "pair-86-left": {
+   "english": "Law Sienna"
+  },
+  "pair-88-right": {
+   "english": "Seahell Pink"
+  },
+  "pair-93-left": {
+   "kana": "ふかがはねずみ"
+  },
+  "pair-94-left": {
+   "kana": "みるあい"
+  },
+  "pair-99-right": {
+   "english": "Cerulian Blue"
+  },
+  "pair-103-left": {
+   "english": "Dasky Madder Violet"
+  },
+  "pair-119-right": {
+   "kana": "ふかがはねずみ"
+  },
+  "triple-1-middle": {
+   "kanji": "欵冬色"
+  },
+  "triple-3-right": {
+   "english": "Lemon Yellew"
+  },
+  "triple-5-left": {
+   "english": "Cerulian Blue"
+  },
+  "triple-10-right": {
+   "english": "Law Sienna"
+  },
+  "triple-11-right": {
+   "english": "Law Sienna"
+  },
+  "triple-13-middle": {
+   "kana": "べにゑびちや"
+  },
+  "triple-14-left": {
+   "kana": "うすくれない"
+  },
+  "triple-15-right": {
+   "kana": "もゑぎいろ"
+  },
+  "triple-16-middle": {
+   "kana": "くれない"
+  },
+  "triple-21-right": {
+   "kana": "かわくさいろ"
+  },
+  "triple-23-middle": {
+   "english": "Blue Bird"
+  },
+  "triple-27-middle": {
+   "kana": "べにゑびちや"
+  },
+  "triple-28-middle": {
+   "english": "Cerulian Blue"
+  },
+  "triple-32-middle": {
+   "kana": "ふかがはねずみ"
+  },
+  "triple-34-right": {
+   "english": "Blue Bird"
+  },
+  "triple-45-left": {
+   "kana": "くりかわいろ"
+  },
+  "triple-47-left": {
+   "english": "Pale King Blue"
+  },
+  "triple-51-left": {
+   "english": "Capucin Yellow"
+  },
+  "triple-56-right": {
+   "english": "Seahell Pink"
+  },
+  "triple-62-middle": {
+   "english": "Law Sienna"
+  },
+  "triple-65-right": {
+   "kana": "すずめちや"
+  },
+  "triple-69-right": {
+   "kana": "せいさいちや"
+  },
+  "triple-84-middle": {
+   "kana": "ふかがはねずみ"
+  },
+  "triple-107-left": {
+   "english": "Cerulian Blue"
+  },
+  "triple-120-middle": {
+   "english": "Cerulian Blue"
+  },
+  "fourfold-3-top": {
+   "english": "Law Sienna"
+  },
+  "fourfold-7-top": {
+   "english": "Law Sienna"
+  },
+  "fourfold-12-bottom": {
+   "english": "Law Sienna"
+  },
+  "fourfold-15-bottom": {
+   "english": "Law Sienna"
+  },
+  "fourfold-24-left": {
+   "english": "Cerulian Blue"
+  },
+  "fourfold-28-bottom": {
+   "english": "Law Sienna"
+  },
+  "fourfold-29-right": {
+   "english": "Law Sienna"
+  },
+  "fourfold-37-top": {
+   "kana": "こうばいろ"
+  },
+  "fourfold-39-top": {
+   "english": "Law sienna"
+  },
+  "fourfold-41-bottom": {
+   "position": "右"
+  },
+  "fourfold-42-right": {
+   "position": "下"
+  },
+  "fourfold-49-bottom": {
+   "english": "Light Green",
+   "kana": "ひわいろ"
+  },
+  "fourfold-51-bottom": {
+   "english": "Light Green",
+   "kana": "ひわいろ"
+  },
+  "fourfold-53-top": {
+   "english": "Law Sienna"
+  },
+  "fourfold-56-right": {
+   "english": "Sulpher Yellow"
+  },
+  "fourfold-58-right": {
+   "english": "Law Sienna"
+  },
+  "fourfold-64-top": {
+   "english": "Benzo Green"
+  },
+  "fourfold-74-top": {
+   "english": "Dasky Madder Violet"
+  },
+  "fourfold-77-left": {
+   "english": "Light Pinkish Cinnamo"
+  },
+  "fourfold-78-top": {
+   "english": "Light Blowish Olive"
+  },
+  "fourfold-79-right": {
+   "english": "Law Sienna"
+  },
+  "fourfold-85-bottom": {
+   "english": "Orange Yellow"
+  },
+  "fourfold-87-bottom": {
+   "english": "Law Sienna"
+  },
+  "fourfold-102-bottom": {
+   "kana": "ぎんすゝたけ"
+  }
+ },
+ "cards": {
+  "card-4-accent4": {
+   "kanji": "鵇色"
+  },
+  "card-7-main": {
+   "kana": "ふかがはねずみ",
+   "english": "Light Glaucous Blue"
+  },
+  "card-8-accent3": {
+   "kanji": "褐色"
+  },
+  "card-14-accent4": {
+   "english": "Pinkinh Cinnamon"
+  },
+  "card-15-main": {
+   "kana": "くれなゐ(裝束の)",
+   "kanji": "紅"
+  },
+  "card-15-accent5": {
+   "kana": "かきいろ(裝束の)",
+   "kanji": "柿色"
+  },
+  "card-16-accent1": {
+   "kana": "ふかがはねずみ",
+   "english": "Light Glaucous Blue"
+  },
+  "card-17-main": {
+   "kana": "ふかがはねずみ",
+   "english": "Light Glaucous Blue"
+  },
+  "card-18-accent3": {
+   "kana": "ひざめいろ"
+  },
+  "card-20-main": {
+   "kanji": "黃色"
+  },
+  "card-21-accent1": {
+   "kana": "かちいろ(かちんいろ)"
+  },
+  "card-21-accent3": {
+   "english": "Sulpur Yellow"
+  },
+  "card-23-accent3": {
+   "kana": "ふかがはねずみ",
+   "english": "Light Glaucous Blue"
+  },
+  "card-24-main": {
+   "kanji": "淡紅"
+  },
+  "card-24-accent1": {
+   "kana": "ひざめいろ"
+  },
+  "card-26-accent3": {
+   "kana": "とうもろこしいろ"
+  },
+  "card-31-accent3": {
+   "english": "Pale King's Blue"
+  },
+  "card-32-main": {
+   "kana": "かちいろ(かちんいろ)"
+  },
+  "card-32-accent1": {
+   "english": "Pale King's Blue"
+  },
+  "card-32-accent2": {
+   "english": "Tawny Olive"
+  },
+  "card-34-accent1": {
+   "english": "Light Green",
+   "kanji": "鶸萠黃"
+  },
+  "card-35-accent2": {
+   "kana": "かきいろ(裝束の)",
+   "kanji": "柿色"
+  },
+  "card-41-accent2": {
+   "kana": "けんぽういろ"
+  },
+  "card-43-main": {
+   "kana": "ひわもえぎ"
+  },
+  "card-44-main": {
+   "english": "Vander Poel's Blue"
+  },
+  "card-44-accent1": {
+   "kana": "ふかがはねずみ",
+   "english": "Light Glaucous Blue"
+  },
+  "card-46-accent1": {
+   "english": "Pale King's Blue"
+  },
+  "card-47-accent3": {
+   "kana": "うすひ(うすあけ)"
+  },
+  "card-48-accent1": {
+   "english": "Vander Poel's Blue"
+  },
+  "card-50-accent2": {
+   "english": "Light Brownish Olive"
+  },
+  "card-52-accent1": {
+   "kanji": "褐色"
+  },
+  "card-53-accent1": {
+   "kanji": "萠木色"
+  },
+  "card-54-accent3": {
+   "kana": "ふかがはねずみ",
+   "english": "Light Glaucous Blue"
+  },
+  "card-55-main": {
+   "english": "Green Blue"
+  },
+  "card-55-accent2": {
+   "kanji": "褐色、勝色"
+  },
+  "card-55-accent4": {
+   "kanji": "濃色"
+  },
+  "card-56-accent1": {
+   "kanji": "柿色"
+  },
+  "card-57-accent2": {
+   "english": "Light Brownish Olive"
+  },
+  "card-58-accent1": {
+   "kana": "ふかがはねずみ",
+   "english": "Light Glaucous Blue"
+  },
+  "card-59-accent2": {
+   "english": "Mars Brown"
+  },
+  "card-60-accent2": {
+   "kanji": "欵冬色"
+  },
+  "card-63-accent1": {
+   "kanji": "裏羽色"
+  },
+  "card-63-accent4": {
+   "english": "Pale King's Blue"
+  },
+  "card-65-accent2": {
+   "kana": "すずめちや"
+  },
+  "card-66-accent4": {
+   "kanji": "黃色"
+  },
+  "card-67-accent2": {
+   "kanji": "勝色"
+  },
+  "card-69-accent2": {
+   "english": "Pale King's Blue"
+  },
+  "card-70-accent1": {
+   "kanji": "萠木色"
+  },
+  "card-70-accent2": {
+   "kanji": "勝色"
+  },
+  "card-71-accent3": {
+   "english": "Pale King's Blue"
+  },
+  "card-72-accent2": {
+   "kana": "けんぽういろ"
+  }
+ }
+}

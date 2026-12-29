@@ -1,0 +1,191 @@
+.prose {
+  max-width: calc(692px + 2 * var(--margin));
+  margin: 0 auto;
+  padding: 40px var(--margin) 0;
+  font-size: 17px;
+  line-height: 26px;
+}
+
+.head:has(+ .prose) p {
+  font-size: 17px;
+  line-height: 26px;
+}
+
+.prose section + section {
+  margin-top: 36px;
+}
+
+.prose h2 {
+  font: 700 26px/1.2 var(--display);
+}
+
+.prose h2 + * {
+  margin-top: 12px;
+}
+
+.prose p,
+.prose li {
+  text-wrap: pretty;
+}
+
+.prose p + *,
+.prose ul + *,
+.prose pre + *,
+.prose table + *,
+.prose blockquote + * {
+  margin-top: 14px;
+}
+
+.prose ul {
+  list-style: "\2013\00a0\00a0";
+  padding-left: 20px;
+}
+
+.prose ul li::marker {
+  color: var(--soft);
+}
+
+.prose li + li {
+  margin-top: 12px;
+}
+
+.prose a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+.prose a:hover {
+  text-decoration-thickness: 2px;
+}
+
+.prose p [lang] {
+  white-space: nowrap;
+}
+
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.prose * + table {
+  margin-top: 24px;
+}
+
+.prose th,
+.prose td {
+  padding: 12px 12px 12px 0;
+  border-bottom: 1px solid var(--frame);
+  text-align: left;
+  vertical-align: top;
+}
+
+.prose :is(th, td)[style*="right"] {
+  padding-right: 0;
+  text-align: right;
+}
+
+.prose :is(th, td):last-child {
+  padding-right: 0;
+}
+
+.prose th {
+  font-family: var(--action);
+  font-weight: 800;
+}
+
+.prose thead:not(:has(th:not(:empty))) {
+  display: none;
+}
+
+.prose pre {
+  position: relative;
+  min-height: 58px;
+  padding: 16px 92px 16px 14px;
+  color: var(--light);
+  background: var(--ink);
+  font: 500 17px/26px var(--text);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.prose pre button {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 78px;
+  height: 48px;
+  color: var(--light);
+  background: var(--blue);
+  font: 800 17px/1 var(--action);
+}
+
+.prose pre button:hover {
+  background: #4469d8;
+}
+
+.prose code {
+  font: inherit;
+}
+
+.prose em {
+  font: italic 400 1.14em/1 var(--display);
+}
+
+.prose blockquote {
+  margin-inline: 0;
+  color: var(--soft);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+@media (min-width: 1000px) {
+  .prose {
+    max-width: calc(669 * var(--u) + 2 * var(--margin));
+    padding-top: calc(46 * var(--u));
+    font-size: max(16px, calc(18.4 * var(--u)));
+    line-height: 1.576;
+  }
+
+  .head:has(+ .prose) p {
+    font-size: max(16px, calc(20.3 * var(--u)));
+    line-height: 1.527;
+  }
+
+  .prose section + section {
+    margin-top: calc(44 * var(--u));
+  }
+
+  .prose h2 {
+    font-size: calc(32 * var(--u));
+  }
+
+  .prose h2 + * {
+    margin-top: calc(12 * var(--u));
+  }
+
+  .prose p + *,
+  .prose pre + *,
+  .prose table + * {
+    margin-top: calc(13.5 * var(--u));
+  }
+
+  .prose pre {
+    min-height: calc(56 * var(--u));
+    padding: calc(15 * var(--u)) calc(100 * var(--u)) calc(15 * var(--u)) calc(14.5 * var(--u));
+    font-size: max(14.5px, calc(17.4 * var(--u)));
+    line-height: 1.466;
+  }
+
+  .prose pre button {
+    bottom: 5px;
+    width: calc(76 * var(--u));
+    height: auto;
+    font-size: max(14.5px, calc(17.4 * var(--u)));
+  }
+
+  .prose blockquote {
+    font-size: max(14.5px, calc(16.5 * var(--u)));
+    line-height: 1.424;
+  }
+}
