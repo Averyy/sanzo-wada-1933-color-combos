@@ -141,5 +141,6 @@ uv run pytest
 | `data/` | readings made by hand (names, labels, page index, damaged chips), the meanings and families of the names, chart references and stored measurements |
 | `site/` | the website |
 | `plugin/` | the skill for AI agents, packed as a plugin for Claude, ChatGPT, Codex and Antigravity |
+| `tools/pack/` | makes the packages for the plugin directories: `node tools/pack/pack.mjs <folder>` |
 | `sources/` | library records, scans and published spectra |
 | `src/wada/` | the code |

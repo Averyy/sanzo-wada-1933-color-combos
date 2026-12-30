@@ -15,7 +15,7 @@
         "shortDescription": "Color combinations from 1933",
         "longDescription": "Choose colors for a website, app, brand, poster, slides or chart from the 436 color combinations of Sanzo Wada's Haishoku Sokan (1933-35), the book behind A Dictionary of Color Combinations.\n\nStart from a brand color, a mood, a month or a number from the modern book. You get a whole combination with its hex values, and the contrast of its colors for readable text. A brand color stays exactly as it is, and its partners come from the book.\n\nThe values were measured from the original paper as it looks today, so they are not the exact colors of 1933. All data is included, and no account is needed.",
         "developerName": "Averyy",
-        "category": "Design",
+        "category": "Creativity",
         "capabilities": ["Find color combinations", "Match a brand color", "Check text contrast"],
         "websiteURL": "https://www.wada1933.com",
         "supportURL": "https://github.com/Averyy/sanzo-wada-1933-color-combos/issues",
