@@ -59,7 +59,7 @@ def test_the_two_combinations_that_changed_between_editions(wada):
 
 
 def test_the_skill_carries_the_same_colors(wada):
-    table = lambda name: list(csv.DictReader((catalogue.ROOT / "skills" / "sanzo-wada-colors" / "references" / f"{name}.csv").open(encoding="utf-8")))
+    table = lambda name: list(csv.DictReader((catalogue.ROOT / "plugin" / "skills" / "sanzo-wada-colors" / "references" / f"{name}.csv").open(encoding="utf-8")))
     assert {c["id"]: c["hex"] for c in table("colors")} == {c["id"]: c["hex"] for c in wada["colors"]}
     carried = {c["id"]: (c["colors"].split(), c["hexes"].split()) for c in table("combinations")}
     assert carried == {c["id"]: ([s["color"] for s in c["colors"]], [s["hex"] for s in c["colors"]]) for c in wada["combinations"]}

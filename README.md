@@ -111,7 +111,7 @@ The first command writes `viewer/`. The second serves it at `http://localhost:84
 
 ## The website
 
-`site/` is www.wada1933.com, made with Astro. It takes everything from `dataset/` and `skills/`, so a corrected color appears on every page after the next build.
+`site/` is www.wada1933.com, made with Astro. It takes everything from `dataset/` and `plugin/`, so a corrected color appears on every page after the next build.
 
 ```sh
 uv run wada paper        # photographs of the original pages, into site/public/paper/
@@ -121,7 +121,7 @@ npm run dev
 npm test                 # after npm run build
 ```
 
-It runs on Vercel. The project's Root Directory is `site`, with files outside that folder included, because the pages are made from `dataset/` and `skills/`. Vercel Web Analytics is loaded by `site/src/layouts/Page.astro` and has to be turned on in the project. The largest pictures exist as AVIF with a WebP copy for older browsers.
+It runs on Vercel. The project's Root Directory is `site`, with files outside that folder included, because the pages are made from `dataset/` and `plugin/`. Vercel Web Analytics is loaded by `site/src/layouts/Page.astro` and has to be turned on in the project. The largest pictures exist as AVIF with a WebP copy for older browsers.
 
 Browsers keep everything under `/_astro/` and `/paper/` for a year. Both get a new name when their content changes. Pages, Markdown and data keep their names, so they are checked on every visit.
 
@@ -140,6 +140,6 @@ uv run pytest
 | --- | --- |
 | `data/` | readings made by hand (names, labels, page index, damaged chips), the meanings and families of the names, chart references and stored measurements |
 | `site/` | the website |
-| `skills/` | the skill for AI agents |
+| `plugin/` | the skill for AI agents, packed as a plugin for Claude, ChatGPT, Codex and Antigravity |
 | `sources/` | library records, scans and published spectra |
 | `src/wada/` | the code |

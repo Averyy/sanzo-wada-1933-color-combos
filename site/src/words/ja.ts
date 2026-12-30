@@ -2,7 +2,7 @@ import type { Color, Combination, List } from "../lib/book";
 import { TOTAL, onBlack, onWhite } from "../lib/book";
 import { english, full, label, name, printed, shortMeaning, spellings } from "../lib/japanese";
 import names from "../data/names.ja.json";
-import { BLACK, WHITE, ratio } from "../../../skills/sanzo-wada-colors/scripts/wada.mjs";
+import { BLACK, WHITE, ratio } from "../../../plugin/skills/sanzo-wada-colors/scripts/wada.mjs";
 import type { Words } from "../lib/language";
 
 type Paint = { name: string; hex: string };

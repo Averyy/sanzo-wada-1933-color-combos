@@ -3,7 +3,7 @@ import math
 
 from wada import catalogue, color
 
-FOLDER = catalogue.ROOT / "skills" / "sanzo-wada-colors" / "references"
+FOLDER = catalogue.ROOT / "plugin" / "skills" / "sanzo-wada-colors" / "references"
 
 
 def _table(name, header, rows):

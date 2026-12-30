@@ -1,7 +1,7 @@
 import { families } from "./families";
 import { isHex, isShortHex, isUnfinished } from "./hex";
 import { words as say } from "./words";
-import { closest, nearest, readHex, readsAlone, toLab } from "../../../skills/sanzo-wada-colors/scripts/wada.mjs";
+import { closest, nearest, readHex, readsAlone, toLab } from "../../../plugin/skills/sanzo-wada-colors/scripts/wada.mjs";
 
 interface Paint {
   id: number;

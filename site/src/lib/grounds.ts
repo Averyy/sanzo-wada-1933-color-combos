@@ -1,4 +1,4 @@
-import { BLACK, WHITE, grounds, ratio } from "../../../skills/sanzo-wada-colors/scripts/wada.mjs";
+import { BLACK, WHITE, grounds, ratio } from "../../../plugin/skills/sanzo-wada-colors/scripts/wada.mjs";
 import { rows } from "./markdown";
 
 const list = (some: any[]) => some.map(k => `${k.name} ${ratio(k.ratio)}`).join(", ") || "none";

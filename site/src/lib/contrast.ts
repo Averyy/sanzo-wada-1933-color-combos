@@ -1,4 +1,4 @@
-import { BLACK, LARGE, WHITE, contrast } from "../../../skills/sanzo-wada-colors/scripts/wada.mjs";
+import { BLACK, LARGE, WHITE, contrast } from "../../../plugin/skills/sanzo-wada-colors/scripts/wada.mjs";
 import type { Combination, Pair } from "./book";
 import type { Words } from "./language";
 

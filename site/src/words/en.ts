@@ -1,7 +1,7 @@
 import { type Color, type Combination, type List, MONTH_NAMES, TOTAL, capital, kinds, onBlack, onWhite, sentence } from "../lib/book";
 import { describeCombination, origin } from "../lib/documents";
 import { typeset } from "../lib/typeset";
-import { BLACK, WHITE, ratio } from "../../../skills/sanzo-wada-colors/scripts/wada.mjs";
+import { BLACK, WHITE, ratio } from "../../../plugin/skills/sanzo-wada-colors/scripts/wada.mjs";
 
 const COUNT = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
 const one = (value: number, single: string, several: string) => (value === 1 ? single : several);

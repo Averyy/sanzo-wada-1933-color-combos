@@ -1,6 +1,6 @@
-import colorTable from "../../../skills/sanzo-wada-colors/references/colors.csv?raw";
-import combinationTable from "../../../skills/sanzo-wada-colors/references/combinations.csv?raw";
-import { BLACK, FAR, LARGE, MOODS, TEXT, WHITE, closeness, contrast, css, cut, label, library, pick, place, ratio, readHex, readable, toOklch } from "../../../skills/sanzo-wada-colors/scripts/wada.mjs";
+import colorTable from "../../../plugin/skills/sanzo-wada-colors/references/colors.csv?raw";
+import combinationTable from "../../../plugin/skills/sanzo-wada-colors/references/combinations.csv?raw";
+import { BLACK, FAR, LARGE, MOODS, TEXT, WHITE, closeness, contrast, css, cut, label, library, pick, place, ratio, readHex, readable, toOklch } from "../../../plugin/skills/sanzo-wada-colors/scripts/wada.mjs";
 import { groundsText } from "./grounds";
 import { address, document, page, rows } from "./markdown";
 import { FIRST, RULES, ruleList } from "./rules";

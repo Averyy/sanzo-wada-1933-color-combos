@@ -1,4 +1,4 @@
-import { BLACK, MOODS, WHITE, css, cut, ratio, strongest } from "../../../skills/sanzo-wada-colors/scripts/wada.mjs";
+import { BLACK, MOODS, WHITE, css, cut, ratio, strongest } from "../../../plugin/skills/sanzo-wada-colors/scripts/wada.mjs";
 import { type Color, type Combination, type List, MOST, type Pair, TOTAL, colors, combinations, kinds, lists, neighbors, onBlack, onWhite, partners, sentence, twins, withColor } from "./book";
 import { groundsText } from "./grounds";
 import { address, document, page, rows } from "./markdown";

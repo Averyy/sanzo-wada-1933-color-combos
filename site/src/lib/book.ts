@@ -1,7 +1,7 @@
 import dataset from "../../../dataset/wada.json?raw";
-import colorTable from "../../../skills/sanzo-wada-colors/references/colors.csv?raw";
-import combinationTable from "../../../skills/sanzo-wada-colors/references/combinations.csv?raw";
-import { BLACK, FAMILIES, LARGE, MONTHS, MOODS, TEXT, WHITE, contrast, deltaE, label, library, portion, readable, strongest } from "../../../skills/sanzo-wada-colors/scripts/wada.mjs";
+import colorTable from "../../../plugin/skills/sanzo-wada-colors/references/colors.csv?raw";
+import combinationTable from "../../../plugin/skills/sanzo-wada-colors/references/combinations.csv?raw";
+import { BLACK, FAMILIES, LARGE, MONTHS, MOODS, TEXT, WHITE, contrast, deltaE, label, library, portion, readable, strongest } from "../../../plugin/skills/sanzo-wada-colors/scripts/wada.mjs";
 
 const full = JSON.parse(dataset);
 const extra = new Map<string, any>([...full.colors, ...full.combinations].map((entry: any) => [entry.id, entry]));

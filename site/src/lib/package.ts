@@ -8,7 +8,7 @@ interface File {
   data: Buffer;
 }
 
-const sources = import.meta.glob("../../../skills/sanzo-wada-colors/**/*.{md,mjs,csv}", { query: "?raw", import: "default", eager: true }) as Record<string, string>;
+const sources = import.meta.glob("../../../plugin/skills/sanzo-wada-colors/**/*.{md,mjs,csv}", { query: "?raw", import: "default", eager: true }) as Record<string, string>;
 export const files: File[] = Object.entries(sources)
   .map(([path, text]) => ({ path: path.split(`${NAME}/`)[1], data: Buffer.from(text, "utf8") }))
   .sort((a, b) => (a.path < b.path ? -1 : 1));

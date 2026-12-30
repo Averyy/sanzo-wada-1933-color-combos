@@ -1,4 +1,4 @@
-import { FAMILIES } from "../../../skills/sanzo-wada-colors/scripts/wada.mjs";
+import { FAMILIES } from "../../../plugin/skills/sanzo-wada-colors/scripts/wada.mjs";
 import { capital, colors } from "./book";
 
 const PAINTS: Record<string, string> = {

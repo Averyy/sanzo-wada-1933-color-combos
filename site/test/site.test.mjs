@@ -6,12 +6,12 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { contrast } from "../../skills/sanzo-wada-colors/scripts/wada.mjs";
+import { contrast } from "../../plugin/skills/sanzo-wada-colors/scripts/wada.mjs";
 
 const OUTPUT = fileURLToPath(new URL("../.vercel/output", import.meta.url));
 const OUT = join(OUTPUT, "static");
 const LIVE = join(OUTPUT, "functions/_render.func");
-const SKILL = fileURLToPath(new URL("../../skills/sanzo-wada-colors", import.meta.url));
+const SKILL = fileURLToPath(new URL("../../plugin/skills/sanzo-wada-colors", import.meta.url));
 const read = path => readFileSync(join(OUT, path), "utf8");
 const isFile = path => existsSync(path) && statSync(path).isFile();
 const files = readdirSync(OUT, { recursive: true }).filter(path => isFile(join(OUT, path)));

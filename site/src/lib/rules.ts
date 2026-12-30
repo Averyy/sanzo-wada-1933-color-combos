@@ -1,4 +1,4 @@
-import { BLACK, WHITE } from "../../../skills/sanzo-wada-colors/scripts/wada.mjs";
+import { BLACK, WHITE } from "../../../plugin/skills/sanzo-wada-colors/scripts/wada.mjs";
 
 export const RULES = [
   "Keep the combination whole and use its exact values. If you need more colors, take a combination that has more.",

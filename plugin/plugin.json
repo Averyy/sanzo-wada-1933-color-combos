@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "wada-1933",
+  "version": "1.0.0",
+  "description": "Picks color combinations from Sanzo Wada's Haishoku Sokan (1933-35) for any design: 436 combinations and 171 named colors, measured from the original paper.",
+  "author": { "name": "Averyy", "url": "https://github.com/Averyy" },
+  "homepage": "https://www.wada1933.com",
+  "repository": "https://github.com/Averyy/sanzo-wada-1933-color-combos",
+  "license": "MIT-0",
+  "keywords": ["color", "palette", "design", "sanzo-wada", "japanese-colors", "contrast", "accessibility"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Sanzo Wada Colors",
+        "shortDescription": "Color combinations from 1933",
+        "longDescription": "Choose colors for a website, app, brand, poster, slides or chart from the 436 color combinations of Sanzo Wada's Haishoku Sokan (1933-35), the book behind A Dictionary of Color Combinations.\n\nStart from a brand color, a mood, a month or a number from the modern book. You get a whole combination with its hex values, and the contrast of its colors for readable text. A brand color stays exactly as it is, and its partners come from the book.\n\nThe values were measured from the original paper as it looks today, so they are not the exact colors of 1933. All data is included, and no account is needed.",
+        "developerName": "Averyy",
+        "category": "Design",
+        "capabilities": ["Find color combinations", "Match a brand color", "Check text contrast"],
+        "websiteURL": "https://www.wada1933.com",
+        "supportURL": "https://github.com/Averyy/sanzo-wada-1933-color-combos/issues",
+        "privacyPolicyURL": "https://github.com/Averyy/sanzo-wada-1933-color-combos/blob/main/plugin/PRIVACY.md",
+        "defaultPrompt": [
+          "What goes with my brand color #0E7C66?",
+          "Pick three calm color combinations for a tea shop.",
+          "Use combination 135 from A Dictionary of Color Combinations for my slides."
+        ],
+        "brandColor": "#3155BF",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "publication": { "release_notes": "First release." }
+    }
+  }
+}

@@ -3,11 +3,11 @@ import { spawnSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
-import { contrast, deltaE, library, toLab } from "../../skills/sanzo-wada-colors/scripts/wada.mjs";
+import { contrast, deltaE, library, toLab } from "../../plugin/skills/sanzo-wada-colors/scripts/wada.mjs";
 
-const COMMAND = fileURLToPath(new URL("../../skills/sanzo-wada-colors/scripts/pick.mjs", import.meta.url));
+const COMMAND = fileURLToPath(new URL("../../plugin/skills/sanzo-wada-colors/scripts/pick.mjs", import.meta.url));
 const run = (...options) => spawnSync("node", [COMMAND, ...options], { encoding: "utf8" });
-const table = name => readFileSync(new URL(`../../skills/sanzo-wada-colors/references/${name}.csv`, import.meta.url), "utf8");
+const table = name => readFileSync(new URL(`../../plugin/skills/sanzo-wada-colors/references/${name}.csv`, import.meta.url), "utf8");
 const { combinations } = library(table("colors"), table("combinations"));
 const pick = (...options) => JSON.parse(run(...options, "--json").stdout);
 
