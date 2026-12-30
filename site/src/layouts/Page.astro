@@ -2,7 +2,8 @@
 import Analytics from "@vercel/analytics/astro";
 import Footer from "../components/Footer.astro";
 import Header from "../components/Header.astro";
-import share from "../art/share.jpg";
+import shareEnglish from "../art/share.jpg";
+import shareJapanese from "../art/share-ja.jpg";
 import action from "../fonts/BricolageGrotesque-ExtraBold.woff2?url";
 import text from "../fonts/Archivo-Medium.woff2?url";
 import title from "../fonts/BigShouldersDisplay-Black.woff2?url";
@@ -25,6 +26,7 @@ interface Props {
 const { title: heading, description, path, data = false, about = [], unlisted = false } = Astro.props;
 const { lang, w, to } = language(Astro.url);
 const graph = unlisted ? about : [...about, page(path, heading, lang)];
+const share = lang === "ja" ? shareJapanese : shareEnglish;
 const fonts = lang === "ja" ? [headings, title, text] : [title, text, action];
 const twin = path === "/" ? "/index" : path;
 ---
@@ -70,11 +72,11 @@ const twin = path === "/" ? "/index" : path;
 </head>
 <body>
 <a class="skip" href="#content">{w.skip}</a>
-<Header />
+<Header switchable={!unlisted} />
 <main id="content">
 <slot />
 </main>
-<Footer switchable={!unlisted} />
+<Footer />
 <Analytics />
 </body>
 </html>

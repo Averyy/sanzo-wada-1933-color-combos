@@ -17,8 +17,8 @@ export const en = {
   copyThis: (name: string) => `Copy ${name}`,
   copyColors: (label: string) => `Copy the colors of ${label}`,
 
-  header: { mark: "配色總鑑, Wada 1933, home", main: "Main", home: "Home", combinations: "Combinations", colors: "Colors", about: "About", agents: "For AI agents" },
-  footer: { more: "More", method: "How the colors were measured", other: "日本語" },
+  header: { mark: "配色總鑑, Wada 1933, home", main: "Main", home: "Home", combinations: "Combinations", colors: "Colors", about: "About", agents: "For AI agents", language: "Language" },
+  footer: { more: "More", method: "How the colors were measured" },
 
   color: (c: Pick<Color, "id" | "english">) => c.english,
   label: (c: Combination) => c.label,

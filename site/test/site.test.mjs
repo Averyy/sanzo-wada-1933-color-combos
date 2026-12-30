@@ -120,7 +120,7 @@ test("every page exists in both languages, and each names the other", () => {
       const page = read(file);
       assert.ok(page.includes(`<html lang="${lang}"`), file);
       assert.ok(page.includes(`<link rel="canonical" href="${own}"`), file);
-      assert.ok(page.includes(`href="${new URL(other).pathname}" lang="${lang === "en" ? "ja" : "en"}"`), file);
+      assert.ok(page.includes(`href="${new URL(other).pathname}" hreflang="${lang === "en" ? "ja" : "en"}"`), file);
     }
   }
 });

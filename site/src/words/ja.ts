@@ -61,8 +61,8 @@ export const ja: Words = {
   copyThis: name => `${name}をコピー`,
   copyColors: label => `${label}の色をコピー`,
 
-  header: { mark: "配色總鑑、Wada 1933、ホーム", main: "メイン", home: "ホーム", combinations: "配色", colors: "色", about: "本について", agents: "AIエージェント" },
-  footer: { more: "その他", method: "測色の方法", other: "English" },
+  header: { mark: "配色總鑑、Wada 1933、ホーム", main: "メイン", home: "ホーム", combinations: "配色", colors: "色", about: "本について", agents: "AIエージェント", language: "言語" },
+  footer: { more: "その他", method: "測色の方法" },
 
   color: name,
   label,

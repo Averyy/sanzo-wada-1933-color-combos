@@ -1,8 +1,14 @@
 ---
-import { language } from "../lib/language";
+import { language, original, translated } from "../lib/language";
 import Arrow from "./Arrow.astro";
 
-const { w, to } = language(Astro.url);
+const { lang, w, to } = language(Astro.url);
+const { switchable = true } = Astro.props;
+const same = switchable ? original(Astro.url.pathname) : "/";
+const languages = [
+  { code: "en", short: "EN", name: "English" },
+  { code: "ja", short: "JP", name: "日本語" },
+] as const;
 const here = Astro.url.pathname;
 const current = (path: string) => (here === path || (path !== to("/") && here.startsWith(`${path}/`)) ? (here === path ? "page" : "true") : undefined);
 const links = [
@@ -19,6 +25,9 @@ const links = [
     {links.map(({ path, name }) => <a href={path} aria-current={current(path)}>{name}</a>)}
     <a class="go" href={to("/agents")} aria-current={current(to("/agents"))}>{w.header.agents} <Arrow /></a>
   </nav>
+  <div class="languages" role="group" aria-label={w.header.language}>
+    {languages.map(({ code, short, name }) => <a href={translated(same, code)} hreflang={code} aria-label={`${short}, ${name}`} aria-current={code === lang ? "true" : undefined}>{short}</a>)}
+  </div>
 </header>
 
 <style>
@@ -62,6 +71,35 @@ const links = [
     color: var(--blue);
   }
 
+  .languages {
+    position: absolute;
+    right: 0;
+    bottom: 6px;
+    display: flex;
+  }
+
+  .languages a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 30px;
+    min-height: 44px;
+    color: var(--blue);
+    font-size: 15px;
+    line-height: 1.25;
+  }
+
+  .languages a:last-child {
+    justify-content: flex-end;
+  }
+
+  .languages [aria-current] {
+    color: var(--ink);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.4em;
+  }
+
   nav [aria-current] {
     text-decoration: underline;
     text-decoration-thickness: 1px;
@@ -76,9 +114,23 @@ const links = [
     }
   }
 
+  @media (max-width: 429.98px) {
+    nav {
+      column-gap: 13px;
+    }
+  }
+
   @media (max-width: 379.98px) {
     nav {
-      column-gap: 14px;
+      column-gap: 12px;
+    }
+
+    .languages a {
+      justify-content: flex-end;
+    }
+
+    .languages [aria-current] {
+      display: none;
     }
   }
 
@@ -114,7 +166,18 @@ const links = [
       line-height: calc(44 * var(--u));
     }
 
+    .languages {
+      position: static;
+      margin: calc(2 * var(--u)) 0 0 calc(34 * var(--u));
+    }
+
+    .languages a {
+      min-width: calc(34 * var(--u));
+      font-size: calc(17 * var(--u));
+    }
+
     nav {
+      margin-left: auto;
       flex-wrap: nowrap;
       column-gap: calc(45.5 * var(--u));
       margin-top: calc(2 * var(--u));
