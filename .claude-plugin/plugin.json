@@ -1,0 +1,26 @@
+{
+  "name": "wada-1933",
+  "displayName": "Sanzo Wada Colors",
+  "version": "1.0.0",
+  "description": "Picks color combinations from Sanzo Wada's Haishoku Sokan (1933-35) for any design: 436 combinations and 171 named colors, measured from the original paper.",
+  "author": {
+    "name": "Averyy",
+    "url": "https://github.com/Averyy"
+  },
+  "homepage": "https://www.wada1933.com",
+  "repository": "https://github.com/Averyy/sanzo-wada-1933-color-combos",
+  "license": "MIT-0",
+  "keywords": [
+    "color",
+    "palette",
+    "design",
+    "sanzo-wada",
+    "japanese-colors",
+    "contrast",
+    "accessibility"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://www.wada1933.com/agents",
+  "supportUrl": "https://github.com/Averyy/sanzo-wada-1933-color-combos/issues",
+  "privacyPolicyUrl": "https://github.com/Averyy/sanzo-wada-1933-color-combos/blob/main/plugin/PRIVACY.md"
+}
