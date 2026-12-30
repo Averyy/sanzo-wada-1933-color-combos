@@ -88,6 +88,8 @@ Good to know:
 
 Every page of [www.wada1933.com](https://www.wada1933.com) is also Markdown, every color and combination is also JSON, and `/llms.txt` is where an agent starts. `/near/0E7C66.md` answers what goes with a brand color, for any six digits. The skill can be installed from there as well, with `npx skills add www.wada1933.com`.
 
+The pages also exist in Japanese under [`/ja`](https://www.wada1933.com/ja). Their words are in `site/src/words/ja.ts`, `site/src/text/ja/` and `site/src/data/names.ja.json`. After changing a Japanese heading, run `site/fonts/make.py <folder with the TTF files> --japanese-pages`, so the heading font has every character. Data, Markdown and the skill are in English only.
+
 ## How far to trust a color
 
 - A single chip is typically within 2 ΔE (CIEDE2000) of the value given for its name, and nine in ten are within 4.1.

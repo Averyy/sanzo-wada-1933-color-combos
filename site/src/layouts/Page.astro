@@ -6,8 +6,12 @@ import share from "../art/share.jpg";
 import action from "../fonts/BricolageGrotesque-ExtraBold.woff2?url";
 import text from "../fonts/Archivo-Medium.woff2?url";
 import title from "../fonts/BigShouldersDisplay-Black.woff2?url";
+import { language, translated } from "../lib/language";
 import { address } from "../lib/markdown";
+import { page } from "../lib/schema";
 import "../styles/site.css";
+import japanese from "../styles/japanese.css?inline";
+import headings from "../fonts/ShipporiMinchoB1-ExtraBold-Japanese.woff2?url";
 
 interface Props {
   title: string;
@@ -19,11 +23,14 @@ interface Props {
 }
 
 const { title: heading, description, path, data = false, about = [], unlisted = false } = Astro.props;
+const { lang, w, to } = language(Astro.url);
+const graph = unlisted ? about : [...about, page(path, heading, lang)];
+const fonts = lang === "ja" ? [headings, title, text] : [title, text, action];
 const twin = path === "/" ? "/index" : path;
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang={lang}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -37,32 +44,37 @@ const twin = path === "/" ? "/index" : path;
   <meta name="robots" content="noindex">
 ) : (
   <>
-    <link rel="canonical" href={address(path)}>
+    <link rel="canonical" href={address(to(path))}>
+    <link rel="alternate" hreflang="en" href={address(path)}>
+    <link rel="alternate" hreflang="ja" href={address(translated(path, "ja"))}>
+    <link rel="alternate" hreflang="x-default" href={address(path)}>
     <link rel="alternate" type="text/markdown" href={address(`${twin}.md`)}>
     {data && <link rel="alternate" type="application/json" href={address(`${twin}.json`)}>}
   </>
 )}
-{[title, text, action].map(font => <link rel="preload" href={font} as="font" type="font/woff2" crossorigin>)}
+{fonts.map(font => <link rel="preload" href={font} as="font" type="font/woff2" crossorigin>)}
 <link rel="describedby" type="text/plain" href={address("/llms.txt")}>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Wada 1933">
+<meta property="og:locale" content={w.locale}>
 <meta property="og:title" content={heading}>
 <meta property="og:description" content={description}>
 <meta property="og:image" content={address(share.src)}>
 <meta property="og:image:width" content={String(share.width)}>
 <meta property="og:image:height" content={String(share.height)}>
-<meta property="og:image:alt" content="Sanzo Wada’s 436 color combinations. A robot gripper holds a strip of three colors and wears the same three.">
+<meta property="og:image:alt" content={w.share}>
 <meta name="twitter:card" content="summary_large_image">
-{!unlisted && <meta property="og:url" content={address(path)}>}
-{about.length > 0 && <script is:inline type="application/ld+json" set:html={JSON.stringify({ "@context": "https://schema.org", "@graph": about }).replaceAll("<", "\\u003c")} />}
+{!unlisted && <meta property="og:url" content={address(to(path))}>}
+{graph.length > 0 && <script is:inline type="application/ld+json" set:html={JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replaceAll("<", "\\u003c")} />}
+{lang === "ja" && <style is:inline set:html={japanese} />}
 </head>
 <body>
-<a class="skip" href="#content">Skip to the content</a>
+<a class="skip" href="#content">{w.skip}</a>
 <Header />
 <main id="content">
 <slot />
 </main>
-<Footer />
+<Footer switchable={!unlisted} />
 <Analytics />
 </body>
 </html>

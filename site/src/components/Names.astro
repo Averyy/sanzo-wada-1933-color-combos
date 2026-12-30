@@ -1,4 +1,6 @@
 ---
+import { parts } from "../lib/japanese";
+import { language } from "../lib/language";
 import { typeset } from "../lib/typeset";
 
 interface Props {
@@ -7,8 +9,15 @@ interface Props {
 }
 
 const { names, and = false } = Astro.props;
+const { lang } = language(Astro.url);
 const last = names.length - 1;
 const text = (name: string, i: number) => `${and && i && i === last ? "and " : ""}${typeset(name)}${i < last && !(and && i === last - 1) ? "," : ""}`;
+const between = and && last === 1 ? "と" : "、";
 ---
 
-{names.map((name, i) => <>{i > 0 && " "}<span class="whole">{text(name, i)}</span></>)}
+{lang === "ja"
+  ? names.map((name, i) => {
+      const [plain, extra] = parts(name);
+      return <span class="whole">{plain}{extra && <small>{extra}</small>}{i < last && between}</span>;
+    })
+  : names.map((name, i) => <>{i > 0 && " "}<span class="whole">{text(name, i)}</span></>)}

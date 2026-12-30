@@ -8,7 +8,7 @@ export const getStaticPaths = (() => [
   { params: { page: "index" }, props: { text: guide() } },
   { params: { page: "combinations" }, props: { text: combinationsDocument() } },
   { params: { page: "colors" }, props: { text: colorsDocument() } },
-  ...Object.keys(prose).map(name => ({ params: { page: name }, props: { text: proseDocument(name) } })),
+  ...Object.keys(prose.en).map(name => ({ params: { page: name }, props: { text: proseDocument(name) } })),
   ...[...byNumber].map(([number, combination]) => ({ params: { page: String(number) }, props: { text: combinationDocument(combination) } })),
 ]) satisfies GetStaticPaths;
 

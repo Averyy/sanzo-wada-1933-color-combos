@@ -1,13 +1,14 @@
 ---
-import CombinationPage from "../../components/CombinationPage.astro";
-import ListPage from "../../components/ListPage.astro";
-import { type Combination, type List, combinations, lists } from "../../lib/book";
+import CombinationPage from "../../../components/CombinationPage.astro";
+import ListPage from "../../../components/ListPage.astro";
+import { inBoth } from "../../../lib/language";
+import { type Combination, type List, combinations, lists } from "../../../lib/book";
 
 export function getStaticPaths() {
-  return [
+  return inBoth<{ params: { id: string }; props: Props }>([
     ...combinations.map(combination => ({ params: { id: combination.id }, props: { combination, list: undefined } })),
     ...lists.map(list => ({ params: { id: list.id }, props: { list, combination: undefined } })),
-  ];
+  ]);
 }
 
 interface Props {

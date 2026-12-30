@@ -1,9 +1,10 @@
 ---
 import { css } from "../../../skills/sanzo-wada-colors/scripts/wada.mjs";
 import Page from "../layouts/Page.astro";
-import { MONTH_NAMES, type Combination, onBlack, onWhite, partners } from "../lib/book";
+import { type Combination, onBlack, onWhite, partners } from "../lib/book";
 import { textContrast } from "../lib/contrast";
-import { describeCombination, origin } from "../lib/documents";
+import { kana } from "../lib/japanese";
+import { language } from "../lib/language";
 import { picture } from "../lib/paper";
 import { combinationThing, trail } from "../lib/schema";
 import { typeset } from "../lib/typeset";
@@ -17,60 +18,59 @@ interface Props {
 }
 
 const { combination: c } = Astro.props;
+const { lang, w, to } = language(Astro.url);
+const say = w.combination;
 const path = `/combinations/${c.id}`;
-const names = c.colors.map(k => k.english);
 const tall = Boolean(c.month) || c.type === "plate";
 const pair = c.colors.length === 2;
-const source = c.month ? ["Sanzo Wada's Haishoku Sōkan, monthly series (1934-35)."] : c.type === "plate" ? ["Sanzo Wada's Haishoku Sōkan, first edition (1933-34)."] : origin(c);
-const contrasts = textContrast(c);
+const contrasts = textContrast(c, w.contrast);
 const samples = contrasts.flatMap(group => group.pairs).length;
 const related = partners(c).slice(0, 8).map(r => r.combination);
-const title = c.month ? `${MONTH_NAMES[c.month - 1]} colors by Sanzo Wada: ${c.label.split(",")[0].toLowerCase()} of the monthly series` : `${c.title} | Sanzo Wada ${c.number ? `no. ${c.number}` : c.label.toLowerCase()}`;
 const legible = (hex: string) => (onWhite(hex) > onBlack(hex) ? WHITE : BLACK);
 ---
 
-<Page title={title} description={describeCombination(c)} path={path} data about={[trail(["Combinations", "/combinations"], [c.label, path]), combinationThing(c)]}>
+<Page title={say.title(c)} description={say.description(c)} path={path} data about={[trail(lang, [w.combinations.trail, "/combinations"], [w.label(c), path]), combinationThing(c, lang)]}>
   <div class:list={["block opening", { tall, plate: c.type === "plate" }]}>
     <div class="words">
-      <h1 class:list={{ long: !tall && !pair }}>{tall ? c.label : <Names names={names} and />}</h1>
-      <p class="source">{source.map((line, i) => <>{i > 0 && " "}<span>{typeset(line)}</span></>)}</p>
+      <h1 class:list={{ long: !tall && !pair }}>{tall ? w.label(c) : <Names names={c.colors.map(w.color)} and />}</h1>
+      <p class="source">{say.source(c).map((line, i) => <>{i > 0 && lang === "en" && " "}<span>{typeset(line)}</span></>)}</p>
       <div class="actions">
-        <button class="copy" type="button" data-copy={c.colors.map(k => k.hex).join(", ")} aria-label="Copy hex values"><span data-word>Copy hex</span></button>
-        <button class="copy" type="button" data-copy={css(c)} aria-label="Copy CSS"><span data-word>Copy CSS</span></button>
+        <button class="copy" type="button" data-copy={c.colors.map(k => k.hex).join(", ")} aria-label={say.copyHex[1]}><span data-word>{say.copyHex[0]}</span></button>
+        <button class="copy" type="button" data-copy={css(c)} aria-label={say.copyCss[1]}><span data-word>{say.copyCss[0]}</span></button>
       </div>
       <div class="strip" aria-hidden="true">
-        {c.colors.map(k => <a href={`/colors/${k.id}`} tabindex="-1" style={`flex-grow: ${k.share ?? 1}; color: ${legible(k.hex)}; background: ${k.hex}`}>{k.share && `${k.share}%`}</a>)}
+        {c.colors.map(k => <a href={to(`/colors/${k.id}`)} tabindex="-1" style={`flex-grow: ${k.share ?? 1}; color: ${legible(k.hex)}; background: ${k.hex}`}>{k.share && `${k.share}%`}</a>)}
       </div>
-      <ul class:list={["paints", pair ? "pair" : "rows"]} aria-label="The colors">
+      <ul class:list={["paints", pair ? "pair" : "rows"]} aria-label={say.colors}>
         {c.colors.map(k => (
           <li>
-            {!pair && <a class="chip" href={`/colors/${k.id}`} style={`--color:${k.hex}`} tabindex="-1" aria-hidden="true"></a>}
+            {!pair && <a class="chip" href={to(`/colors/${k.id}`)} style={`--color:${k.hex}`} tabindex="-1" aria-hidden="true"></a>}
             <div class="who">
-              <h2><a href={`/colors/${k.id}`}>{typeset(k.english)}</a></h2>
-              <p><span lang="ja">{k.japanese}</span> {typeset(k.meaning)}</p>
+              <h2><a href={to(`/colors/${k.id}`)}>{typeset(w.color(k))}</a></h2>
+              {lang === "ja" ? <p>{kana(k)} <span class="whole" lang="en">{typeset(k.english)}</span></p> : <p><span lang="ja">{k.japanese}</span> {typeset(k.meaning)}</p>}
             </div>
             <div class="values">
-              <button class="copy" type="button" data-copy={k.hex} aria-label={`Copy ${k.hex}`}><span data-word>{k.hex}</span></button>
+              <button class="copy" type="button" data-copy={k.hex} aria-label={w.copyThis(k.hex)}><span data-word>{k.hex}</span></button>
               <p>oklch({k.oklch})</p>
             </div>
-            {k.share && <p class="share">{k.share}%<span> of the strip</span></p>}
+            {k.share && <p class="share">{say.share[0] && <span>{say.share[0]}</span>}{k.share}%{say.share[1] && <span>{say.share[1]}</span>}</p>}
           </li>
         ))}
       </ul>
     </div>
     <figure>
-      <img {...picture(c.id)} sizes={tall ? "(min-width: 760px) 32vw, 72vw" : "(min-width: 760px) 42vw, 92vw"} alt={`${c.label} in the original book: ${names.join(", ")}`} fetchpriority="high" decoding="sync">
-      <figcaption aria-label="The original page at the National Diet Library">{c.scans.map((s, i) => <>{i > 0 && " "}<a href={s.url}>{typeset(s.edition)}</a></>)}</figcaption>
+      <img {...picture(c.id)} sizes={tall ? "(min-width: 760px) 32vw, 72vw" : "(min-width: 760px) 42vw, 92vw"} alt={say.alt(c)} fetchpriority="high" decoding="sync">
+      <figcaption aria-label={say.original}>{c.scans.map((s, i) => <>{i > 0 && " "}<a href={s.url}>{typeset(say.edition(s.edition))}</a></>)}</figcaption>
     </figure>
   </div>
   <section class="block contrast">
-    <h2>Text contrast</h2>
+    <h2>{say.contrast}</h2>
     {contrasts.map(({ words, pairs }) => (
       <>
         {words.map(line => <p>{typeset(line)}</p>)}
         {pairs.length > 0 && (
           <ul class:list={["proofs", { halves: samples === 2 }]}>
-            {pairs.map(({ colors: [ground, text], ratio: value }) => <li style={`color: ${text.hex}; background: ${ground.hex}`}><span>{typeset(text.name)} on {typeset(ground.name)}</span> <span>{ratio(value)}</span></li>)}
+            {pairs.map(({ colors: [ground, text], ratio: value }) => <li style={`color: ${text.hex}; background: ${ground.hex}`}><span>{typeset(say.on(w.contrast.paint(text), w.contrast.paint(ground)))}</span> <span>{ratio(value)}</span></li>)}
           </ul>
         )}
       </>
@@ -78,7 +78,7 @@ const legible = (hex: string) => (onWhite(hex) > onBlack(hex) ? WHITE : BLACK);
   </section>
   {related.length > 0 && (
     <section class="block">
-      <h2>Others that share two or more of its colors</h2>
+      <h2>{say.related}</h2>
       <Sheets items={related} first={0} />
     </section>
   )}
@@ -160,7 +160,7 @@ const legible = (hex: string) => (onWhite(hex) > onBlack(hex) ? WHITE : BLACK);
     line-height: 20px;
   }
 
-  .paints [lang] {
+  .paints [lang="ja"] {
     margin-right: 0.3em;
     font-size: 1.1em;
     white-space: nowrap;

@@ -1,14 +1,15 @@
 ---
-import Sheets from "../../components/Sheets.astro";
-import Page from "../../layouts/Page.astro";
-import { type Color, colors, neighbors, onBlack, onWhite, twins, withColor } from "../../lib/book";
-import { BLACK, WHITE, ratio } from "../../../../skills/sanzo-wada-colors/scripts/wada.mjs";
-import { colorThing, trail } from "../../lib/schema";
-import { typeset } from "../../lib/typeset";
-import "../../styles/plain.css";
+import Sheets from "../../../components/Sheets.astro";
+import Page from "../../../layouts/Page.astro";
+import { type Color, colors, neighbors, twins, withColor } from "../../../lib/book";
+import { kana, parts } from "../../../lib/japanese";
+import { inBoth, language } from "../../../lib/language";
+import { colorThing, trail } from "../../../lib/schema";
+import { typeset } from "../../../lib/typeset";
+import "../../../styles/plain.css";
 
 export function getStaticPaths() {
-  return colors.map(color => ({ params: { id: color.id }, props: { color } }));
+  return inBoth(colors.map(color => ({ params: { id: color.id }, props: { color } })));
 }
 
 interface Props {
@@ -16,47 +17,48 @@ interface Props {
 }
 
 const { color: c } = Astro.props;
+const { lang, w, to } = language(Astro.url);
+const say = w.colorPage;
 const path = `/colors/${c.id}`;
 const found = withColor(c.id);
-const lines = [c.varies, c.meaning.toLowerCase() !== c.english.toLowerCase() && `The Japanese name means ${c.meaning}.`, c.note].filter(Boolean) as string[];
-const count = `${found.length} ${found.length === 1 ? "combination" : "combinations"}`;
+const lines = say.lines(c);
+const [plain, extra] = parts(w.color(c));
 ---
 
 <Page
-  title={`${c.english} ${c.japanese} ${c.hex}: a color by Sanzo Wada`}
-  description={`${c.english} is ${c.hex}. Its Japanese name ${c.japanese} (${c.reading}) says "${c.meaning}". See the ${count} Sanzo Wada made with it.`}
+  title={say.title(c)}
+  description={say.description(c, found.length)}
   path={path}
   data
-  about={[trail(["Colors", "/colors"], [c.english, path]), colorThing(c)]}
+  about={[trail(lang, [w.colors.trail, "/colors"], [w.color(c), path]), colorThing(c, lang)]}
 >
   <div class="block opening">
     <i class="chip" style={`--color:${c.hex}`}></i>
     <div class="words">
-      <h1>{typeset(c.english)} <span class:list={["whole", { many: c.japanese.length > 5 }]}><ruby lang="ja">{c.japanese}<rp> (</rp><rt lang="ja-Latn">{c.reading}</rt><rp>)</rp></ruby></span></h1>
-      {lines.length > 0 && <p>{typeset(lines.join(" "))}</p>}
-      {twins(c).map(t => <p>The book calls two different colors {typeset(c.english)}. The other one is <a href={`/colors/${t.id}`}><span lang="ja">{t.japanese}</span> {t.hex}</a>.</p>)}
+      {lang === "ja" ? <h1><ruby class:list={{ many: plain.length > 5 }}>{plain}<rp>（</rp><rt>{kana(c)}</rt><rp>）</rp></ruby>{extra && <small>{extra}</small>}</h1> : <h1>{typeset(c.english)} <span class:list={["whole", { many: c.japanese.length > 5 }]}><ruby lang="ja">{c.japanese}<rp> (</rp><rt lang="ja-Latn">{c.reading}</rt><rp>)</rp></ruby></span></h1>}
+      {lang === "ja" && <p class="english" lang="en">{typeset(c.english)}</p>}
+      {lines && <p>{typeset(lines)}</p>}
+      {twins(c).map(t => <p>{say.twin(c)[0]}<a href={to(`/colors/${t.id}`)}>{lang === "ja" ? w.color(t) : <span lang="ja">{t.japanese}</span>} {t.hex}</a>{say.twin(c)[1]}</p>)}
     </div>
     <dl>
-      <div><dt>Hex</dt><dd><button class="copy" type="button" data-copy={c.hex} aria-label={`Copy ${c.hex}`}><span data-word>{c.hex}</span></button></dd></div>
-      <div><dt>OKLCH</dt><dd>{c.oklch}</dd></div>
-      <div><dt>Lab D50</dt><dd>{c.lab50.join(" ")}</dd></div>
-      <div><dt>With White <span>{WHITE}</span></dt><dd>{ratio(onWhite(c.hex))}</dd></div>
-      <div><dt>With Black <span>{BLACK}</span></dt><dd>{ratio(onBlack(c.hex))}</dd></div>
+      {say.values(c).map(({ name, detail, value, copy }) => (
+        <div><dt>{name}{detail && <> <span>{detail}</span></>}</dt><dd>{copy ? <button class="copy" type="button" data-copy={value} aria-label={w.copyThis(value)}><span data-word>{value}</span></button> : value}</dd></div>
+      ))}
     </dl>
   </div>
   <section class="block">
-    <h2>{count} with {typeset(c.english)}</h2>
+    <h2>{typeset(say.used(c, found.length))}</h2>
     <Sheets items={found} first={0} />
   </section>
   <section class="block">
-    <h2>Closest colors to {typeset(c.english)}</h2>
-    <p class="closer">A smaller ΔE means a closer match.</p>
-    <ul class="chips closest">{neighbors(c).map(({ color, distance }) => <li><a href={`/colors/${color.id}`}><i class="chip" style={`--color:${color.hex}`}></i><b>{typeset(color.english)}</b><span class="line"><span>{color.hex}</span> <span>{distance.toFixed(1)} ΔE</span></span></a></li>)}</ul>
+    <h2>{typeset(say.closest(c))}</h2>
+    <p class="closer">{say.closer}</p>
+    <ul class="chips closest">{neighbors(c).map(({ color, distance }) => <li><a href={to(`/colors/${color.id}`)}><i class="chip" style={`--color:${color.hex}`}></i><b>{typeset(w.color(color))}</b><span class="line"><span>{color.hex}</span> <span>{lang === "ja" ? `ΔE ${distance.toFixed(1)}` : `${distance.toFixed(1)} ΔE`}</span></span></a></li>)}</ul>
   </section>
 </Page>
 
 <script>
-  import "../../scripts/copy";
+  import "../../../scripts/copy";
 </script>
 
 <style>

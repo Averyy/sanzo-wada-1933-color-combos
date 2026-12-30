@@ -1,28 +1,33 @@
 ---
-import Arrow from "../components/Arrow.astro";
-import CopyCommand from "../components/CopyCommand.astro";
-import CopySquares from "../components/CopySquares.astro";
-import Crane from "../components/Crane.astro";
-import Editions from "../components/Editions.astro";
-import Opening from "../components/Opening.astro";
-import Tin from "../components/Tin.astro";
-import Page from "../layouts/Page.astro";
-import { art, avif } from "../lib/art";
-import { TOTAL } from "../lib/book";
-import { palette } from "../lib/home";
-import { picture } from "../lib/paper";
-import { book, dataset, painter, website } from "../lib/schema";
-import { typeset } from "../lib/typeset";
-import "../styles/sheets.css";
+import Arrow from "../../components/Arrow.astro";
+import CopyCommand from "../../components/CopyCommand.astro";
+import CopySquares from "../../components/CopySquares.astro";
+import Crane from "../../components/Crane.astro";
+import Editions from "../../components/Editions.astro";
+import Opening from "../../components/Opening.astro";
+import Tin from "../../components/Tin.astro";
+import Page from "../../layouts/Page.astro";
+import { art, avif } from "../../lib/art";
+import { TOTAL } from "../../lib/book";
+import { palette } from "../../lib/home";
+import { LANGUAGES, language } from "../../lib/language";
+import { picture } from "../../lib/paper";
+import { book, dataset, painter, website } from "../../lib/schema";
+import { typeset } from "../../lib/typeset";
+import "../../styles/sheets.css";
+
+export const getStaticPaths = () => LANGUAGES;
+
+const { lang, w, to } = language(Astro.url);
 
 const turn = ([id, ...order]: [string, ...number[]]) => {
-  const { combination, names, hexes } = palette(id);
+  const { combination, hexes } = palette(id);
   const [tin, drawing, second] = order.map(i => hexes[i]);
   const { src, srcset } = picture(id);
   return {
-    path: `/combinations/${id}`,
-    label: combination.label,
-    names: names.join(", "),
+    path: to(`/combinations/${id}`),
+    label: w.label(combination),
+    names: w.names(combination),
     copy: hexes.join(", "),
     paint: `--tin:${tin};--drawing:${drawing}${second ? `;--second:${second}` : ""}`,
     src,
@@ -31,48 +36,44 @@ const turn = ([id, ...order]: [string, ...number[]]) => {
 };
 const tins = [
   {
-    tea: "Sencha",
     left: 256,
     turns: [["two-color-84", 0, 1], ["two-color-22", 1, 0], ["two-color-49", 0, 1], ["two-color-55", 1, 0], ["two-color-19", 0, 1], ["two-color-46", 0, 1], ["two-color-99", 0, 1], ["two-color-61", 1, 0]],
   },
   {
-    tea: "Hojicha",
     left: 281,
     turns: [["two-color-113", 1, 0], ["two-color-104", 1, 0], ["two-color-2", 0, 1], ["two-color-88", 0, 1], ["two-color-112", 0, 1], ["two-color-94", 0, 1], ["two-color-80", 1, 0], ["two-color-42", 0, 1]],
   },
   {
-    tea: "Genmaicha",
     left: 306,
     turns: [["three-color-19", 1, 0, 2], ["three-color-27", 0, 1, 2], ["three-color-70", 1, 0, 2], ["three-color-34", 1, 0, 2], ["three-color-6", 1, 0, 2], ["three-color-95", 1, 2, 0], ["three-color-31", 1, 0, 2], ["three-color-57", 1, 2, 0]],
   },
-].map(({ tea, left, turns }) => ({ tea, left, turns: (turns as [string, ...number[]][]).map(turn) }));
-const request = "Read https://www.wada1933.com/llms.txt and pick the colors for my design from it.";
+].map(({ left, turns }, i) => ({ tea: w.home.teas[i], left, turns: (turns as [string, ...number[]][]).map(turn) }));
 ---
 
 <Page
-  title="Sanzo Wada's color combinations, measured from the 1933-35 original"
-  description={`All ${TOTAL.combinations} color combinations from Haishoku Sōkan, the book behind A Dictionary of Color Combinations. Hex values from the original paper, for you and your AI agent.`}
+  title={w.home.title}
+  description={w.home.description}
   path="/"
-  about={[website(), dataset(), book(), painter()]}
+  about={[website(lang), dataset(lang), book(lang), painter(lang)]}
 >
   <div class="home">
     <section class="offer">
-      <h1>Sanzo Wada’s <br class="tall"><span>{TOTAL.combinations}</span> <br class="wide">color <br class="tall">combinations</h1>
-      <p class="lead">{typeset("Measured from the original 1933-35 paper")}</p>
+      {lang === "ja" ? <h1>和田三造の<br><span>{TOTAL.combinations}</span>の配色</h1> : <h1>Sanzo Wada’s <br class="tall"><span>{TOTAL.combinations}</span> <br class="wide">color <br class="tall">combinations</h1>}
+      <p class="lead">{typeset(w.home.lead)}</p>
       <Opening />
       <div class="install">
         <CopyCommand text="npx skills add www.wada1933.com" />
         <div class="paste">
-          <p>Nothing to install: paste <a href="/llms.txt">www.wada1933.com/llms.txt</a> into any chat.</p>
+          <p>{w.home.paste[0]}<a href="/llms.txt">www.wada1933.com/llms.txt</a>{w.home.paste[1]}</p>
           <CopySquares text="www.wada1933.com/llms.txt" />
         </div>
       </div>
     </section>
 
-    <section class="shop" aria-label="Three combinations at work">
+    <section class="shop" aria-label={w.home.shop}>
       <picture>
         <source {...avif("home-counter")} sizes="100vw">
-        <img class="counter" {...art("home-counter")} sizes="100vw" alt="Three tea tins on a wooden counter, each printed only in the colors of the combination below it" loading="lazy" decoding="async">
+        <img class="counter" {...art("home-counter")} sizes="100vw" alt={w.home.counter} loading="lazy" decoding="async">
       </picture>
       <ul>
         {tins.map(({ tea, left, turns, turns: [first] }, i) => (
@@ -83,7 +84,7 @@ const request = "Read https://www.wada1933.com/llms.txt and pick the colors for 
                 <img {...art(`home-tin-${i + 1}`)} sizes="100vw" alt="" loading="lazy" decoding="async">
               </picture>
               <Tin tin={i + 1} second={first.paint.includes("--second")} />
-              <p><b>{tea}</b> <i>Tea</i></p>
+              <p><b>{tea[0]}</b> <i>{tea[1]}</i></p>
             </div>
             <div class="tag">
               <a class="paper" href={first.path} tabindex="-1" aria-hidden="true">
@@ -91,7 +92,7 @@ const request = "Read https://www.wada1933.com/llms.txt and pick the colors for 
               </a>
               <div class="row">
                 <h2><a href={first.path}>{first.label}</a></h2>
-                <button class="copy" type="button" data-copy={first.copy} aria-label={`Copy the colors of ${first.label}`}><span data-word>Copy</span></button>
+                <button class="copy" type="button" data-copy={first.copy} aria-label={w.copyColors(first.label)}><span data-word>{w.copy}</span></button>
               </div>
               <p class="names">{first.names}</p>
             </div>
@@ -101,29 +102,29 @@ const request = "Read https://www.wada1933.com/llms.txt and pick the colors for 
     </section>
 
     <section class="source">
-      <h2 class="title">Haishoku Sōkan <span lang="ja">配色總鑑</span></h2>
-      <p class="behind">The book behind A Dictionary of Color Combinations</p>
+      <h2 class="title">{lang === "en" && "Haishoku Sōkan "}<span lang="ja">配色總鑑</span></h2>
+      <p class="behind">{w.home.behind}</p>
       <Editions heading="h3" />
-      <a class="go" href="/about">About the book <Arrow /></a>
+      <a class="go" href={to("/about")}>{w.home.about} <Arrow /></a>
     </section>
 
     <section class="ending">
       <Crane />
       <div>
-        <h2 class="title">Give your agent <br>an eye for color.</h2>
+        {lang === "ja" ? <h2 class="title">エージェントに、<br>色を見る目を。</h2> : <h2 class="title">Give your agent <br>an eye for color.</h2>}
         <div class="request">
-          <p>{request}</p>
-          <CopySquares text={request} name="the request" />
+          <p>{w.home.request}</p>
+          <CopySquares text={w.home.request} name={w.home.requestName} />
         </div>
-        <a class="go" href="/agents">For AI agents <Arrow /></a>
+        <a class="go" href={to("/agents")}>{w.header.agents} <Arrow /></a>
       </div>
     </section>
   </div>
 </Page>
 
 <script>
-  import "../scripts/copy";
-  import "../scripts/tins";
+  import "../../scripts/copy";
+  import "../../scripts/tins";
 </script>
 
 <style>

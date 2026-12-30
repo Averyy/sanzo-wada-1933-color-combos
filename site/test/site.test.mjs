@@ -19,7 +19,8 @@ const pages = files.filter(path => path.endsWith(".html"));
 const site = new URL(read("sitemap.xml").match(/<loc>(.+?)<\/loc>/)[1]).origin;
 const { routes } = JSON.parse(readFileSync(join(OUTPUT, "config.json"), "utf8"));
 
-const routeFor = path => routes.find(route => route.src && route.dest !== "/404.html" && !route.continue && !route.has && new RegExp(route.src).test(path));
+const CATCH_ALL = "/ja/nothing-here/at-all";
+const routeFor = path => routes.find(route => route.src && route.dest !== "/404.html" && !(route.dest === "_render" && new RegExp(route.src).test(CATCH_ALL)) && !route.continue && !route.has && new RegExp(route.src).test(path));
 const served = link => {
   const path = decodeURIComponent(link.replace(/[?#].*$/, ""));
   const plain = path.replace(/^\/|\/$/g, "");
@@ -105,4 +106,31 @@ test("the skill arrives complete and works", () => {
     assert.deepEqual(readFileSync(join(folder, skill.name, path)), original, path);
   }
   assert.match(execFileSync("node", ["scripts/pick.mjs", "--show", "242"], { cwd: folder, encoding: "utf8" }), /Eosine Pink .+#F3797F/);
+});
+
+test("every page exists in both languages, and each names the other", () => {
+  const alternates = path => Object.fromEntries([...read(path).matchAll(/<link rel="alternate" hreflang="(.+?)" href="(.+?)"/g)].map(([, lang, href]) => [lang, href]));
+  const english = pages.filter(path => path !== "404.html" && !path.startsWith("ja/"));
+  assert.equal(pages.filter(path => path.startsWith("ja/")).length, english.length);
+  for (const path of english) {
+    const plain = `/${path.replace(/\/?index\.html$/, "")}`;
+    const [en, ja] = [`${site}${plain}`, `${site}/ja${plain === "/" ? "" : plain}`];
+    for (const [file, lang, own, other] of [[path, "en", en, ja], [join("ja", path), "ja", ja, en]]) {
+      assert.deepEqual(alternates(file), { en, ja, "x-default": en }, file);
+      const page = read(file);
+      assert.ok(page.includes(`<html lang="${lang}"`), file);
+      assert.ok(page.includes(`<link rel="canonical" href="${own}"`), file);
+      assert.ok(page.includes(`href="${new URL(other).pathname}" lang="${lang === "en" ? "ja" : "en"}"`), file);
+    }
+  }
+});
+
+test("links on Japanese pages stay in Japanese, and an unknown address there is a real 404", async () => {
+  const leaving = new Set();
+  for (const path of pages.filter(name => name.startsWith("ja/")))
+    for (const [tag, link] of read(path).matchAll(/<a [^>]*href="(\/[^"#.]*)"[^>]*>/g)) if (!/^\/ja(\/|$)/.test(link) && !tag.includes('hreflang="en"')) leaving.add(`${link} in ${path}`);
+  assert.deepEqual([...leaving].slice(0, 10), []);
+  const answer = await ask("/ja/nothing-here");
+  assert.equal(answer.status, 404);
+  assert.match(await answer.text(), /<html lang="ja"/);
 });

@@ -1,9 +1,14 @@
 ---
-import Prose from "../components/Prose.astro";
-import { dataset } from "../lib/schema";
+import Prose from "../../components/Prose.astro";
+import { dataset } from "../../lib/schema";
+import { LANGUAGES, language } from "../../lib/language";
+
+export const getStaticPaths = () => LANGUAGES;
+
+const { lang } = language(Astro.url);
 ---
 
-<Prose name="method" about={[dataset()]} />
+<Prose name="method" about={[dataset(lang)]} />
 
 <style is:global>
   .prose.method table {

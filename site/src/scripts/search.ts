@@ -1,5 +1,6 @@
 import { families } from "./families";
 import { isHex, isShortHex, isUnfinished } from "./hex";
+import { words as say } from "./words";
 import { closest, nearest, readHex, readsAlone, toLab } from "../../../skills/sanzo-wada-colors/scripts/wada.mjs";
 
 interface Paint {
@@ -39,6 +40,9 @@ const kinds = form.querySelectorAll("[name=size]").length;
 const family = families(form);
 
 const paints: Paint[] = (JSON.parse(document.getElementById("colors")!.textContent!) as string[][]).map(([english, hex, japanese], id) => ({ id, english, hex, japanese, lab: toLab(hex) }));
+const read = (text: string) => text.normalize("NFKC").trim();
+const plain = (text: string) => read(text).toLowerCase().replace(/[‘’]/g, "'").replace(/[\u30a1-\u30f6]/g, letter => String.fromCharCode(letter.charCodeAt(0) - 0x60));
+const familyNames = new Map([...form.querySelectorAll<HTMLInputElement>("[name=family][data-name]")].map(input => [input.value, input.dataset.name]));
 const items: Item[] = [...list.children].map((child, at) => {
   const element = child as HTMLElement;
   const { place, size, colors, families: parts, moods, number = "", text } = element.dataset;
@@ -52,26 +56,26 @@ const items: Item[] = [...list.children].map((child, at) => {
     colors: used,
     families: new Map(parts!.split(" ").map(part => part.split(":")).map(([name, share]) => [name, Number(share)])),
     number,
-    own: label.match(/\d+/)![0],
+    own: label.match(/\d+/g)!.at(-1)!,
     text: text !== undefined,
-    words: [label, ...used.map(({ english, japanese }) => `${english} ${japanese}`), parts, moods].join(" ").toLowerCase(),
+    words: plain([label, ...used.map(({ english, japanese }) => `${english} ${japanese}`), parts, ...parts!.split(" ").map(part => familyNames.get(part.split(":")[0])), moods].join(" ")),
   };
 });
 
 const chosen = (name: string) => [...form.querySelectorAll<HTMLInputElement>(`[name=${name}]:checked`)].map(input => input.value).filter(Boolean);
 function asked(text: string): Answer {
   const reads = (item: Item) => item.text;
-  const number = text.match(/^(?:no\.?\s*)?(\d{1,3})$/i)?.[1];
+  const number = text.match(/^(?:no\.?\s*)?(\d{1,3})番?$/i)?.[1];
   if (isHex(text)) {
     const hex = readHex(text)!;
     const [{ color }] = nearest(hex, paints, 1);
     const near = new Map<HTMLElement, { distance: number; text: boolean }>(closest(items, hex).map((c: any) => [c.element, { distance: c.distance, text: readsAlone(c) }]));
-    return { rank: item => near.get(item.element)?.distance, reads: item => near.get(item.element)!.text, color: { hex, paint: `${color.english}, ${color.hex}` } };
+    return { rank: item => near.get(item.element)?.distance, reads: item => near.get(item.element)!.text, color: { hex, paint: say.paint(color.english, color.hex) } };
   }
   if (number) return { rank: item => (item.number === String(Number(number)) ? 0 : item.own === String(Number(number)) ? 1 : undefined), reads };
-  if (text.length < 2 || isUnfinished(text)) return { rank: () => 0, reads };
-  const words = text.toLowerCase().replace(/[‘’]/g, "'").split(/[\s,]+/).filter(Boolean);
-  return { rank: item => (words.every(word => item.words.includes(word)) ? 0 : undefined), reads };
+  if ((text.length < 2 && !/\p{Script=Han}/u.test(text)) || isUnfinished(text)) return { rank: () => 0, reads };
+  const words = plain(text).split(/[\s,、]+/).filter(Boolean);
+  return { rank: item => (words.every(word => (/^\d+[月番色]/.test(word) ? new RegExp(`(?<!\\d)${word.replace(/[\\^$.*+?()[\]{}|/]/g, "\\$&")}`, "u").test(item.words) : item.words.includes(word))) ? 0 : undefined), reads };
 }
 
 let moved: Item[] = [];
@@ -90,8 +94,8 @@ function show() {
   cancelAnimationFrame(waiting);
   clearTimeout(pause);
   waiting = 0;
-  const text = field.value.trim();
-  field.setCustomValidity(isUnfinished(text) ? "A hex value has three or six digits, such as #0E7C66." : "");
+  const text = read(field.value);
+  field.setCustomValidity(isUnfinished(text) ? say.unfinished : "");
   const sizes = chosen("size");
   const readable = chosen("text").length > 0;
   const part = family.chosen();
@@ -108,9 +112,9 @@ function show() {
   });
   frame.classList.toggle("color", Boolean(color));
   if (color) frame.style.setProperty("--brand", color.hex);
-  const number = results.length ? `${results.length} ${results.length === 1 ? "combination" : "combinations"}.` : "Nothing in the book has all of that.";
+  const number = results.length ? say.results(results.length) : say.nothing;
   found.parentElement!.hidden = all;
-  found.textContent = all ? "" : color && results.length ? `${number} The closest paint is ${color.paint}.` : number;
+  found.textContent = all ? "" : color && results.length ? say.closest(number, color.paint) : number;
   remember(text, sizes, readable, part);
 }
 
@@ -150,7 +154,7 @@ form.addEventListener("submit", event => {
 });
 field.addEventListener("input", () => {
   clearTimeout(pause);
-  if (isShortHex(field.value.trim())) pause = window.setTimeout(change, 700);
+  if (isShortHex(read(field.value))) pause = window.setTimeout(change, 700);
   else soon();
 });
 document.querySelector("[data-reset]")!.addEventListener("click", () => {

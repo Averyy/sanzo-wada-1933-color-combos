@@ -1,5 +1,6 @@
 ---
 import { art } from "../lib/art";
+import { language } from "../lib/language";
 import { typeset } from "../lib/typeset";
 
 interface Props {
@@ -7,11 +8,9 @@ interface Props {
 }
 
 const { heading: Heading } = Astro.props;
-const editions = [
-  { image: art("book-album"), alt: "The first of the six albums: indigo cloth with the title in gold brush writing, and two labels of the library", title: "First edition, 1933-34", text: "Six albums" },
-  { image: art("book-box"), alt: "The first of the twelve boxes: ochre paper with a white drawing of flowers and fruit", title: "Boxed edition, 1934-35", text: "Twelve boxes of loose cards" },
-  { image: art("book-card"), alt: "A card for January: a long lavender strip on an eyelet, with narrow bands of yellow, rose, gray, violet and maple", title: "Monthly series, 1934-35", text: "Six cards for every month" },
-];
+const { w } = language(Astro.url);
+const images = [art("book-album"), art("book-box"), art("book-card")];
+const editions = w.editions.map((edition, i) => ({ ...edition, image: images[i] }));
 ---
 
 <ul class="editions">

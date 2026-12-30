@@ -1,0 +1,132 @@
+@font-face {
+  font-family: "Shippori Japanese";
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("../fonts/ShipporiMinchoB1-ExtraBold-Japanese.woff2") format("woff2");
+}
+
+html:lang(ja) {
+  --sans: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Noto Sans CJK JP", "Yu Gothic Medium", "Yu Gothic", Meiryo, sans-serif;
+  --mincho: "Shippori Japanese", "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif;
+  --display: "Old Standard", var(--mincho);
+  --heavy: "Big Shoulders", var(--mincho);
+  --japanese: var(--mincho);
+  --text: "Archivo", var(--sans);
+  --action: "Archivo", var(--sans);
+  line-break: strict;
+}
+
+html:lang(ja) :is(h1, h2, h3, .head p, .lead, .behind, .paste, .request p) {
+  word-break: auto-phrase;
+}
+
+html:lang(ja) h1 {
+  line-height: 1.14;
+}
+
+html:lang(ja) .home h1 {
+  font-size: min((100vw - 2 * var(--margin)) / 5.4, 104px);
+  line-height: 1.08;
+}
+
+html:lang(ja) h1 .whole {
+  display: inline-block;
+}
+
+html:lang(ja) h1 small {
+  margin-left: -0.2em;
+  font-size: 0.62em;
+}
+
+html:lang(ja) .sheets small {
+  font-size: 0.86em;
+}
+
+html:lang(ja) .head h1 {
+  font-size: clamp(32px, 10.4vw, 70px);
+}
+
+html:lang(ja) h1 ruby {
+  font-family: inherit;
+  white-space: nowrap;
+}
+
+html:lang(ja) h1 ruby.many {
+  font-size: 0.72em;
+}
+
+html:lang(ja) .opening .words .english {
+  color: var(--soft);
+}
+
+html:lang(ja) .chips .line {
+  align-content: start;
+}
+
+html:lang(ja) .chips .line .english {
+  flex-basis: 100%;
+  margin-left: 0;
+}
+
+html:lang(ja) .families .all {
+  font-size: 13px;
+}
+
+html:lang(ja) .home .ending h2 {
+  font-size: calc((100vw - 2 * var(--margin)) / 8.2);
+  line-height: 1.24;
+}
+
+html:lang(ja) .prose.method th:first-child {
+  width: 34%;
+  white-space: normal;
+}
+
+@media (max-width: 859.98px) {
+  html:lang(ja) .prose.agents pre:has(.language-text) {
+    padding: 14px 92px 14px 14px;
+    line-height: 26px;
+  }
+}
+
+@media (max-width: 559.98px) {
+  html:lang(ja) body > footer {
+    justify-content: flex-start;
+  }
+
+  html:lang(ja) body > footer p {
+    order: 3;
+    flex-basis: 100%;
+  }
+}
+
+@media (max-width: 399.98px) {
+  html:lang(ja) .opening dt {
+    font-size: 15px;
+  }
+
+  html:lang(ja) .opening dt span {
+    font-size: 14px;
+  }
+
+  html:lang(ja) .home .editions h3 {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 760px) {
+  html:lang(ja) .home h1 {
+    font-size: calc(176 * var(--p));
+  }
+
+  html:lang(ja) .home .ending h2 {
+    font-size: calc(150 * var(--p));
+  }
+}
+
+@media (min-width: 1000px) {
+  html:lang(ja) .head h1 {
+    font-size: calc(68 * var(--u));
+    line-height: 1.2;
+  }
+}

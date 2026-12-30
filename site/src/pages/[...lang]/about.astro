@@ -1,23 +1,24 @@
 ---
-import Page from "../layouts/Page.astro";
-import { art, avif } from "../lib/art";
-import { prose, sections } from "../lib/prose";
-import { book, painter, trail } from "../lib/schema";
-import "../styles/prose.css";
+import Page from "../../layouts/Page.astro";
+import { art, avif } from "../../lib/art";
+import { LANGUAGES, language } from "../../lib/language";
+import { prose, sections } from "../../lib/prose";
+import { book, painter, trail } from "../../lib/schema";
+import "../../styles/prose.css";
 
-const { frontmatter } = prose.about;
+export const getStaticPaths = () => LANGUAGES;
+
+const { lang, w, to } = language(Astro.url);
+const { frontmatter } = prose[lang].about;
 const wide = art("book-cloth-wide");
-const covers = [
-  { image: art("book-album"), alt: "The first of the six albums: indigo cloth with the title in gold brush writing, and two labels of the library" },
-  { image: art("book-box"), alt: "The first of the twelve boxes: ochre paper with a white drawing of flowers and fruit" },
-  { image: art("book-card"), alt: "A card for January: a long lavender strip on an eyelet, with narrow bands of yellow, rose, gray, violet and maple" },
-];
-const parts = await sections("about");
+const images = [art("book-album"), art("book-box"), art("book-card")];
+const covers = w.editions.map(({ alt }, i) => ({ alt, image: images[i] }));
+const parts = await sections("about", lang);
 const at = parts.findIndex(({ id }) => id === "three-editions");
 const [opening, ...editions] = parts[at].html.split(/(?=<h3[ >])/);
 ---
 
-<Page title={frontmatter.title} description={frontmatter.description} path="/about" about={[trail(["About", "/about"]), book(), painter()]}>
+<Page title={frontmatter.title} description={frontmatter.description} path="/about" about={[trail(lang, [w.about.trail, "/about"]), book(lang), painter(lang)]}>
   <section class="open">
     <picture class="cloth">
       <source media="(min-width: 1000px)" {...avif("book-cloth-wide")} sizes="126vw" width={wide.width} height={wide.height}>
@@ -26,16 +27,16 @@ const [opening, ...editions] = parts[at].html.split(/(?=<h3[ >])/);
       <img class="ground" {...art("book-cloth-tall")} sizes="180vw" alt="" fetchpriority="high" decoding="sync">
     </picture>
     <div class="words">
-      <h1>Haishoku Sōkan <span lang="ja">配色總鑑</span></h1>
-      <p class="lead">The book behind <span>A Dictionary of Color Combinations.</span></p>
+      <h1>{lang === "en" && "Haishoku Sōkan "}<span lang="ja">配色總鑑</span></h1>
+      <p class="lead">{w.about.lead[0]}{lang === "en" && " "}<span>{w.about.lead[1]}</span></p>
       <p>{frontmatter.intro}</p>
-      <p>{frontmatter.paperback} <span class="wide">Replace 135 with your number in <a href="/135">www.wada1933.com/135</a></span></p>
+      <p>{frontmatter.paperback} <span class="wide">{w.about.number[0]}<a href={to("/135")}>www.wada1933.com{to("/135")}</a>{w.about.number[1]}</span></p>
       <p class="ways">
-        <a href="#three-editions"><span class="wide">See the original pages</span><span class="narrow">Original pages</span></a>
-        <a href="/method">How we measured them</a>
+        <a href="#three-editions"><span class="wide">{w.about.pages}</span><span class="narrow">{w.about.pagesShort}</span></a>
+        <a href={to("/method")}>{w.about.method}</a>
       </p>
     </div>
-    <img class="spread" {...art("book-spread")} sizes="(min-width: 1000px) 44vw, 92vw" alt="The first edition lying open at four-color combinations 59 to 62, with chips of painted paper in printed frames on yellowed pages" fetchpriority="high" decoding="sync">
+    <img class="spread" {...art("book-spread")} sizes="(min-width: 1000px) 44vw, 92vw" alt={w.about.spread} fetchpriority="high" decoding="sync">
   </section>
   <article>
     <div class="prose about">

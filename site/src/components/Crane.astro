@@ -4,13 +4,15 @@ import relief from "../art/home-crane-relief-1329.webp";
 import shadow from "../art/home-crane-shadow-664.webp";
 import shape from "../art/home-crane-shape-1329.webp";
 import { palette } from "../lib/home";
+import { language } from "../lib/language";
 import { toLab } from "../../../skills/sanzo-wada-colors/scripts/wada.mjs";
 
+const { w, to } = language(Astro.url);
 const turns = ["two-color-84", "two-color-22", "two-color-113", "three-color-108", "two-color-69", "two-color-104", "two-color-101", "two-color-109", "two-color-53", "three-color-87", "three-color-112", "two-color-61"].map(id => {
   const { combination, hexes } = palette(id);
   const byLight = [...hexes].sort((a, b) => toLab(b)[0] - toLab(a)[0]);
   const [wing, tip] = [byLight[0], byLight.at(-1)!];
-  return { path: `/combinations/${id}`, label: combination.label, wing, tip, ground: byLight.length > 2 ? byLight[1] : tip };
+  return { path: to(`/combinations/${id}`), label: w.label(combination), wing, tip, ground: byLight.length > 2 ? byLight[1] : tip };
 });
 const [first] = turns;
 ---

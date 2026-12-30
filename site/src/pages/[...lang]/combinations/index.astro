@@ -1,17 +1,22 @@
 ---
-import Families from "../../components/Families.astro";
-import Lists from "../../components/Lists.astro";
-import Sheets from "../../components/Sheets.astro";
-import Page from "../../layouts/Page.astro";
-import { TOTAL, colors, combinations, lists } from "../../lib/book";
-import { trail } from "../../lib/schema";
+import Families from "../../../components/Families.astro";
+import Lists from "../../../components/Lists.astro";
+import Sheets from "../../../components/Sheets.astro";
+import Page from "../../../layouts/Page.astro";
+import { colors, combinations, lists } from "../../../lib/book";
+import { LANGUAGES, language } from "../../../lib/language";
+import { trail } from "../../../lib/schema";
 
+export const getStaticPaths = () => LANGUAGES;
+
+const { lang, w, to } = language(Astro.url);
+const say = w.combinations;
 const shapes = [
-  { id: "two-color", name: "Two colors" },
-  { id: "three-color", name: "Three colors" },
-  { id: "four-color", name: "Four colors" },
-  { id: "card", name: "Months" },
-].map(s => ({ ...s, count: combinations.filter(c => (c.month ? "card" : c.type) === s.id).length }));
+  "two-color",
+  "three-color",
+  "four-color",
+  "card",
+].map(id => ({ id, name: say.shape[id], count: combinations.filter(c => (c.month ? "card" : c.type) === id).length }));
 const opening = ["two-color-1", "three-color-15", "four-color-112", "card-38"];
 const rest = shapes.map(({ id }) => combinations.filter(c => (c.month ? "card" : c.type) === id && !opening.includes(c.id)));
 const mixed = [
@@ -19,50 +24,47 @@ const mixed = [
   ...rest[0].flatMap((_, i) => rest.flatMap(kind => kind[i] ?? [])),
   ...combinations.filter(c => c.type === "plate"),
 ];
-const ways = [
-  { title: "By mood", kind: "mood" },
-  { title: "By month", kind: "month" },
-].map(({ title, kind }) => ({ title, found: lists.filter(l => l.kind === kind) }));
+const ways = (["mood", "month"] as const).map(kind => ({ title: w.kinds[kind], found: lists.filter(l => l.kind === kind) }));
 const readable = combinations.filter(c => c.pairs.some(p => !p.added)).length;
 ---
 
 <Page
-  title={`All ${TOTAL.combinations} color combinations by Sanzo Wada, with hex values`}
-  description={`Every combination from Haishoku Sōkan (1933-35), the book behind A Dictionary of Color Combinations. Find one by color, mood, month or number, with hex values measured from the original paper.`}
+  title={say.title}
+  description={say.description}
   path="/combinations"
-  about={[trail(["Combinations", "/combinations"])]}
+  about={[trail(lang, [say.trail, "/combinations"])]}
 >
-  <h1 class="hidden">{TOTAL.combinations} color combinations by Sanzo Wada</h1>
+  <h1 class="hidden">{say.heading}</h1>
   <div class="table">
     <div class="rail">
-    <form class="tools" autocomplete="off" role="search" action="/combinations">
-      <h2>Filter</h2>
+    <form class="tools" autocomplete="off" role="search" action={to("/combinations")}>
+      <h2>{say.filter}</h2>
       <label class="field">
-        <span>Your color</span>
-        <span class="box"><input type="search" name="q" placeholder="Name or hex value" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></span>
+        <span>{say.yours}</span>
+        <span class="box"><input type="search" name="q" placeholder={say.placeholder} autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></span>
       </label>
       <Families />
       <fieldset class="shapes">
-        <legend class="hidden">Number of colors</legend>
+        <legend class="hidden">{say.shapes}</legend>
         {shapes.map(({ id, name, count }) => (
           <label class="check"><input type="checkbox" name="size" value={id}><span>{name}</span><output data-for={id}>{count}</output></label>
         ))}
-        <label class="check"><input type="checkbox" name="text" value="1"><span>For text</span><output data-for="text">{readable}</output></label>
+        <label class="check"><input type="checkbox" name="text" value="1"><span>{say.text}</span><output data-for="text">{readable}</output></label>
       </fieldset>
     </form>
     <div class="ways">
       {ways.map(({ title, found }) => (
         <nav aria-label={title}>
-          <h2>{title} <span>{found[0].combinations.length} each</span></h2>
-          <ul>{found.map(l => <li><a href={`/combinations/${l.id}`}>{l.name}</a></li>)}</ul>
+          <h2>{title} <span>{say.each(found[0].combinations.length)}</span></h2>
+          <ul>{found.map(l => <li><a href={to(`/combinations/${l.id}`)}>{w.list(l).name}</a></li>)}</ul>
         </nav>
       ))}
     </div>
     </div>
-    <section class="page" aria-label="The combinations" tabindex="-1">
+    <section class="page" aria-label={say.found} tabindex="-1">
       <div class="found" hidden>
         <p role="status" data-found></p>
-        <button type="button" data-reset>Show all {TOTAL.combinations}</button>
+        <button type="button" data-reset>{say.reset}</button>
       </div>
       <Sheets items={mixed} search />
     </section>
@@ -70,10 +72,10 @@ const readable = combinations.filter(c => c.pairs.some(p => !p.added)).length;
   <Lists />
 </Page>
 
-<script is:inline type="application/json" id="colors" set:html={JSON.stringify(colors.map(c => [c.english, c.hex, `${c.japanese} ${c.reading}`]))} />
+<script is:inline type="application/json" id="colors" set:html={JSON.stringify(colors.map(c => [w.color(c), c.hex, w.search(c)]))} />
 <script>
-  import "../../scripts/copy";
-  import "../../scripts/search";
+  import "../../../scripts/copy";
+  import "../../../scripts/search";
 </script>
 
 <style>
@@ -304,7 +306,7 @@ const readable = combinations.filter(c => c.pairs.some(p => !p.added)).length;
       overflow-y: auto;
       overscroll-behavior: contain;
       padding: 30px 0 36px var(--margin);
-      background: var(--paper) url("../../art/table-paper.webp") 0 0 / 800px 800px;
+      background: var(--paper) url("../../../art/table-paper.webp") 0 0 / 800px 800px;
       scrollbar-width: thin;
       scrollbar-color: rgb(130 85 56 / 0.45) transparent;
     }

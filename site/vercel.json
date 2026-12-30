@@ -10,6 +10,18 @@
       "statusCode": 307
     },
     {
+      "source": "/ja",
+      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
+      "destination": "/llms.txt",
+      "statusCode": 307
+    },
+    {
+      "source": "/ja/:path([^.]+)",
+      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
+      "destination": "/:path.md",
+      "statusCode": 307
+    },
+    {
       "source": "/:path([^.]+)",
       "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
       "destination": "/:path.md",

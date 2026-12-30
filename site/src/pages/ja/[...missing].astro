@@ -1,0 +1,17 @@
+---
+import Page from "../../layouts/Page.astro";
+import "../../styles/plain.css";
+
+export const prerender = false;
+
+Astro.response.status = 404;
+---
+
+<Page title="ページが見つかりません" description="このアドレスにはページがありません。" path="/404" unlisted>
+  <div class="head">
+    <h1><span class="whole">ページが</span><span class="whole">見つかりません</span></h1>
+    <p>配色のページは<a href="/ja/combinations/two-color-5">/ja/combinations/two-color-5</a>のようなアドレスです。<a href="/ja/135">/ja/135</a>のように、『配色事典』の番号でも開けます。</p>
+    <p><a href="/ja/combinations">すべての配色</a></p>
+    <p><a href="/ja/colors">すべての色</a></p>
+  </div>
+</Page>

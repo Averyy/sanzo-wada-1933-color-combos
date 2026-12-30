@@ -1,14 +1,17 @@
 ---
+import { language } from "../lib/language";
+
 interface Props {
   text: string;
 }
 
 const { text } = Astro.props;
+const { w } = language(Astro.url);
 ---
 
 <div class="command">
   <code>{text}</code>
-  <button type="button" data-copy={text} aria-label={`Copy ${text}`}>Copy</button>
+  <button type="button" data-copy={text} aria-label={w.copyThis(text)}>{w.copy}</button>
 </div>
 
 <style>

@@ -1,3 +1,5 @@
+import { words as say } from "./words";
+
 const SHOWN = 1600;
 const waiting = new WeakMap<HTMLElement, number>();
 let said: HTMLElement | null = null;
@@ -38,9 +40,9 @@ document.addEventListener("click", async event => {
   const words = button.querySelector<HTMLElement>("[data-word]") ?? button;
   const before = button.dataset.before ?? (button.dataset.before = words.textContent ?? "");
   const done = await copy(button.dataset.copy!);
-  words.textContent = done ? "Copied" : "Press again";
+  words.textContent = done ? say.copied : say.again;
   button.toggleAttribute("data-done", done);
-  announce(done ? `Copied ${button.dataset.copy}` : "Copying failed");
+  announce(done ? say.copyDone(button.dataset.copy!) : say.failed);
   if (done) button.dispatchEvent(new CustomEvent("copied", { bubbles: true }));
   window.clearTimeout(waiting.get(button));
   waiting.set(

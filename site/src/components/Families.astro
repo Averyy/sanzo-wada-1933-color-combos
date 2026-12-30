@@ -1,12 +1,15 @@
 ---
 import { families } from "../lib/families";
+import { language } from "../lib/language";
+
+const { w } = language(Astro.url);
 ---
 
 <fieldset class="families">
-  <legend>Select a color:<span data-family></span></legend>
+  <legend>{w.combinations.choose}<span data-family></span></legend>
   <div>
-    <label class="all" title="All"><input type="radio" name="family" value="" checked><span>All</span></label>
-    {families.map(({ id, name, fill }) => (
+    <label class="all" title={w.combinations.all}><input type="radio" name="family" value="" checked><span>{w.combinations.all}</span></label>
+    {families.map(({ id, fill }) => ({ id, fill, name: w.family(id) })).map(({ id, name, fill }) => (
       <label title={name} style={`--fill:${fill}`}><input type="radio" name="family" value={id} data-name={name}><span class="hidden">{name}</span></label>
     ))}
   </div>

@@ -1,3 +1,5 @@
+import { words } from "./words";
+
 interface Turn {
   path: string;
   label: string;
@@ -47,7 +49,7 @@ function show(tin: Tin) {
   tin.tag.querySelector(".names")!.textContent = turn.names;
   const button = tin.tag.querySelector<HTMLElement>("[data-copy]")!;
   button.dataset.copy = turn.copy;
-  button.setAttribute("aria-label", `Copy the colors of ${turn.label}`);
+  button.setAttribute("aria-label", words.copyColors(turn.label));
 
   const before = [...tin.paper.querySelectorAll("img")];
   const next = picture(turn, before[0]);

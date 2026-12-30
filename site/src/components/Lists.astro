@@ -1,12 +1,15 @@
 ---
 import { kinds, lists } from "../lib/book";
+import { language } from "../lib/language";
+
+const { w, to } = language(Astro.url);
 ---
 
-<nav class="lists" aria-label="More ways into the book">
-  {kinds.map(({ kind, title }) => (
+<nav class="lists" aria-label={w.combinations.more}>
+  {kinds.map(({ kind }) => (
     <section class={kind}>
-      <h2>{title}</h2>
-      <ul>{lists.filter(l => l.kind === kind).map(l => <li><a href={`/combinations/${l.id}`}>{l.name}</a> <span>{l.combinations.length}</span></li>)}</ul>
+      <h2>{w.kinds[kind]}</h2>
+      <ul>{lists.filter(l => l.kind === kind).map(l => <li><a href={to(`/combinations/${l.id}`)}>{w.list(l).name}</a> <span>{l.combinations.length}</span></li>)}</ul>
     </section>
   ))}
 </nav>

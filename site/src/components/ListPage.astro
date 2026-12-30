@@ -1,6 +1,7 @@
 ---
 import Page from "../layouts/Page.astro";
 import type { List } from "../lib/book";
+import { language } from "../lib/language";
 import { listThing, trail } from "../lib/schema";
 import { typeset } from "../lib/typeset";
 import Lists from "./Lists.astro";
@@ -12,18 +13,20 @@ interface Props {
 }
 
 const { list } = Astro.props;
+const { lang, w } = language(Astro.url);
 const path = `/combinations/${list.id}`;
+const { name, title, summary } = w.list(list);
 ---
 
 <Page
-  title={`${list.title} by Sanzo Wada, with hex values`}
-  description={`${list.summary} From Haishoku Sōkan (1933-35), the book behind A Dictionary of Color Combinations.`}
+  title={w.combinations.listTitle(list)}
+  description={w.combinations.listDescription(list)}
   path={path}
-  about={[trail(["Combinations", "/combinations"], [list.name, path]), listThing(list)]}
+  about={[trail(lang, [w.combinations.trail, "/combinations"], [name, path]), listThing(list, lang, title)]}
 >
   <div class="head">
-    <h1>{typeset(list.title)}</h1>
-    <p>{typeset(list.summary)}</p>
+    <h1>{typeset(title)}</h1>
+    <p>{typeset(summary)}</p>
   </div>
   <div class="block"><Sheets items={list.combinations} /></div>
   <Lists />

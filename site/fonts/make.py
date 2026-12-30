@@ -1,4 +1,5 @@
 import csv
+import re
 import sys
 from pathlib import Path
 
@@ -23,6 +24,29 @@ FONTS = {
     "ShipporiMinchoB1-ExtraBold": "title",
     "ShipporiMinchoB1-Regular": "japanese",
 }
+JAPANESE_PAGES = {"ShipporiMinchoB1-ExtraBold-Japanese": "ShipporiMinchoB1-ExtraBold"}
+NOT_HEADINGS = re.compile("。|alt:|share:|counter:|spread:|copy|skip:|original:")
+
+
+def on_japanese_pages(path):
+    return "ja" in path.relative_to(SITE / "src").parts or path.stem in ("ja", "japanese")
+
+
+def headings():
+    used = set(TITLE + "、。・（）「」『』〜：？ ")
+    with (SITE.parent / "dataset" / "colors.csv").open(encoding="utf-8") as file:
+        for row in csv.DictReader(file):
+            used |= set(row["kanji_modern"])
+    for path in (SITE / "src").rglob("*"):
+        if not on_japanese_pages(path) or path.suffix not in (".astro", ".md", ".ts"):
+            continue
+        text = path.read_text(encoding="utf-8")
+        if path.suffix == ".md":
+            text = "".join(line for line in text.splitlines() if line.startswith(("#", "heading:")))
+        elif path.suffix == ".ts":
+            text = "".join(line for line in text.splitlines() if not NOT_HEADINGS.search(line))
+        used |= {c for c in text if ord(c) > 0x2E7F}
+    return "".join(sorted(used))
 
 
 def japanese():
@@ -31,7 +55,7 @@ def japanese():
         for row in csv.DictReader(file):
             used |= set(row["kana"] + row["kanji"] + row["kanji_modern"])
     for path in (SITE / "src").rglob("*"):
-        if path.suffix in (".astro", ".md", ".ts"):
+        if path.suffix in (".astro", ".md", ".ts") and not on_japanese_pages(path):
             used |= {c for c in path.read_text(encoding="utf-8") if ord(c) > 0x2E7F}
     return "".join(sorted(used)) + "、。・（）「」 "
 
@@ -67,7 +91,7 @@ def add_long_vowels(font):
                 table.cmap[ord(code)] = name
 
 
-def make(source, text):
+def make(source, text, name=None):
     font = TTFont(source)
     if any(c in text for c in LONG):
         add_long_vowels(font)
@@ -79,7 +103,7 @@ def make(source, text):
     cut = subset.Subsetter(options)
     cut.populate(text=text)
     cut.subset(font)
-    target = OUT / f"{source.stem}.woff2"
+    target = OUT / f"{name or source.stem}.woff2"
     font.flavor = "woff2"
     font.save(target)
     print(f"{target.name:36}{target.stat().st_size / 1000:7.1f} KB  missing: {missing or '-'}")
@@ -88,5 +112,9 @@ def make(source, text):
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     texts = {"latin": LATIN + "".join(LONG), "title": TITLE, "japanese": japanese()}
+    for name, source in JAPANESE_PAGES.items():
+        make(Path(sys.argv[1]) / f"{source}.ttf", headings(), name)
+    if "--japanese-pages" in sys.argv:
+        sys.exit()
     for name, kind in FONTS.items():
         make(Path(sys.argv[1]) / f"{name}.ttf", texts[kind])

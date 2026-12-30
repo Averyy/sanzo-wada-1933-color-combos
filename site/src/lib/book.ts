@@ -19,6 +19,7 @@ export type Color = (typeof book.colors)[number] & {
   note: string | null;
   varies: string | null;
   kana: string;
+  modern: string;
   measured: Record<string, { hex: string; chips: number }>;
   lab50: number[];
   place?: string | null;
@@ -73,7 +74,7 @@ export const capital = (word: string) => word[0].toUpperCase() + word.slice(1);
 
 export const colors: Color[] = book.colors.map((c: any) => {
   const more = extra.get(c.id);
-  return { ...c, note: more.meaning_note ?? null, varies: VARIES[c.id] ?? null, kana: more.kana, measured: more.copies, lab50: more.lab };
+  return { ...c, note: more.meaning_note ?? null, varies: VARIES[c.id] ?? null, kana: more.kana, modern: more.kanji_modern, measured: more.copies, lab50: more.lab };
 });
 const colorById = new Map(colors.map(c => [c.id, c]));
 

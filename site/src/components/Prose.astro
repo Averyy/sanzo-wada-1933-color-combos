@@ -1,5 +1,6 @@
 ---
 import Page from "../layouts/Page.astro";
+import { language } from "../lib/language";
 import { trail } from "../lib/schema";
 import { prose, sections } from "../lib/prose";
 import "../styles/plain.css";
@@ -11,28 +12,30 @@ interface Props {
 }
 
 const { name, about = [] } = Astro.props;
-const { frontmatter } = prose[name];
+const { lang } = language(Astro.url);
+const { frontmatter } = prose[lang][name];
 ---
 
-<Page title={frontmatter.title} description={frontmatter.description} path={`/${name}`} about={[trail([frontmatter.heading, `/${name}`]), ...about]}>
+<Page title={frontmatter.title} description={frontmatter.description} path={`/${name}`} about={[trail(lang, [frontmatter.heading, `/${name}`]), ...about]}>
   <div class="head">
     <h1>{frontmatter.heading}</h1>
     <p>{frontmatter.lead}</p>
   </div>
   <article class={`prose ${name}`}>
-    {(await sections(name)).map(({ html, id }) => <section class={id} set:html={html} />)}
+    {(await sections(name, lang)).map(({ html, id }) => <section class={id} set:html={html} />)}
   </article>
 </Page>
 
 <script>
   import "../scripts/copy";
+  import { words } from "../scripts/words";
 
   for (const block of document.querySelectorAll("article pre")) {
     const button = document.createElement("button");
     button.type = "button";
     button.dataset.copy = block.textContent!.trim().replace(/\s+/g, " ");
-    button.textContent = "Copy";
-    button.setAttribute("aria-label", `Copy ${button.dataset.copy}`);
+    button.textContent = words.copy;
+    button.setAttribute("aria-label", words.copyThis(button.dataset.copy));
     block.append(button);
   }
 </script>

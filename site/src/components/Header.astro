@@ -1,21 +1,23 @@
 ---
+import { language } from "../lib/language";
 import Arrow from "./Arrow.astro";
 
+const { w, to } = language(Astro.url);
 const here = Astro.url.pathname;
-const current = (path: string) => (here === path || here.startsWith(`${path}/`) ? (here === path ? "page" : "true") : undefined);
+const current = (path: string) => (here === path || (path !== to("/") && here.startsWith(`${path}/`)) ? (here === path ? "page" : "true") : undefined);
 const links = [
-  { path: "/", name: "Home" },
-  { path: "/combinations", name: "Combinations" },
-  { path: "/colors", name: "Colors" },
-  { path: "/about", name: "About" },
+  { path: to("/"), name: w.header.home },
+  { path: to("/combinations"), name: w.header.combinations },
+  { path: to("/colors"), name: w.header.colors },
+  { path: to("/about"), name: w.header.about },
 ];
 ---
 
 <header>
-  <a class="mark" href="/" lang="ja" aria-label="配色總鑑, Wada 1933, home">配色總鑑</a>
-  <nav aria-label="Main">
+  <a class="mark" href={to("/")} lang="ja" aria-label={w.header.mark}>配色總鑑</a>
+  <nav aria-label={w.header.main}>
     {links.map(({ path, name }) => <a href={path} aria-current={current(path)}>{name}</a>)}
-    <a class="go" href="/agents" aria-current={current("/agents")}>For AI agents <Arrow /></a>
+    <a class="go" href={to("/agents")} aria-current={current(to("/agents"))}>{w.header.agents} <Arrow /></a>
   </nav>
 </header>
 

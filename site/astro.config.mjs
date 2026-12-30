@@ -14,6 +14,6 @@ export default defineConfig({
   devToolbar: { enabled: false },
   markdown: { syntaxHighlight: false },
   image: { service: passthroughImageService() },
-  redirects: Object.fromEntries(combinations.filter(c => c.modern_number).map(c => [`/${c.modern_number}`, `/combinations/${c.id}`])),
+  redirects: Object.fromEntries(["", "/ja"].flatMap(start => combinations.filter(c => c.modern_number).map(c => [`${start}/${c.modern_number}`, `${start}/combinations/${c.id}`]))),
   vite: { server: { fs: { allow: [".."] } } },
 });

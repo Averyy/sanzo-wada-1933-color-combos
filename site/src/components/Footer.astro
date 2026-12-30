@@ -1,14 +1,20 @@
 ---
+import { language, original, translated } from "../lib/language";
+
+const { lang, w, to } = language(Astro.url);
+const other = lang === "ja" ? "en" : "ja";
+const { switchable = true } = Astro.props;
 const year = new Date().getFullYear();
 ---
 
 <footer>
   <p>© {year} Wada 1933</p>
-  <nav aria-label="More">
-    <a href="/method">How the colors were measured</a>
+  <nav aria-label={w.footer.more}>
+    <a href={to("/method")}>{w.footer.method}</a>
     <a href="/data/wada.json">wada.json</a>
     <a href="/data/colors.csv">colors.csv</a>
     <a href="/llms.txt">llms.txt</a>
+    <a href={translated(switchable ? original(Astro.url.pathname) : "/", other)} lang={other} hreflang={other}>{w.footer.other}</a>
   </nav>
 </footer>
 
