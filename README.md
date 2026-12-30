@@ -18,7 +18,7 @@
 Install the skill in Claude Code, Codex, Cursor and other coding agents:
 
 ```sh
-npx skills add Averyy/sanzo-wada-color-combinations
+npx skills add Averyy/sanzo-wada-1933-color-combos
 ```
 
 Then ask for a design, or for example:
