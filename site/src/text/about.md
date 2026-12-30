@@ -9,7 +9,7 @@ description: "What Sanzo Wada's Haishoku Sōkan is, how it differs from A Dictio
 
 ## Find a paperback number
 
-Replace 135 in [wada1933.com/135](/135) with the number in your copy.
+Replace 135 in [www.wada1933.com/135](/135) with the number in your copy.
 
 | Paperback | Haishoku Sōkan | |
 | --- | --- | ---: |

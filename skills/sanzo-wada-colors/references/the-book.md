@@ -24,6 +24,6 @@ The National Diet Library in Tokyo photographed its copies with a color chart be
 
 The values are the paper as it looks today. Fading and yellowing are not undone.
 
-- About the book: https://wada1933.com/about
-- The method, with its checks and limits: https://wada1933.com/method
-- All data: https://wada1933.com/data/wada.json
+- About the book: https://www.wada1933.com/about
+- The method, with its checks and limits: https://www.wada1933.com/method
+- All data: https://www.wada1933.com/data/wada.json

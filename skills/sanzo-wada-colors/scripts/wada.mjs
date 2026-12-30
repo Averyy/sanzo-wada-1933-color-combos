@@ -3,7 +3,7 @@ export const BLACK = "#2C2726";
 export const TEXT = 4.5;
 export const LARGE = 3;
 export const FAR = 10;
-export const SITE = "https://wada1933.com";
+export const SITE = "https://www.wada1933.com";
 export const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 
 const PLACES = {

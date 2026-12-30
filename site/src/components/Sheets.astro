@@ -33,7 +33,7 @@ const searched = (c: Combination) => search ? {
     return (
       <li {...searched(c)}>
         <a class:list={["paper", shape(c)]} href={`/combinations/${c.id}`} tabindex="-1" aria-hidden="true">
-          <img {...photo} sizes={c.type === "plate" ? "(min-width: 1000px) 240px, 60vw" : "(min-width: 1000px) 440px, 90vw"} alt="" loading={i < first ? "eager" : "lazy"} decoding={i < first ? "sync" : "async"}>
+          <img {...photo} sizes={c.type === "plate" ? "(min-width: 1000px) 240px, 60vw" : "(min-width: 1000px) 440px, 90vw"} alt="" loading={i < first ? "eager" : "lazy"} decoding={i < first ? "sync" : "async"} fetchpriority={i === 0 ? "high" : undefined}>
         </a>
         <a class="name" href={`/combinations/${c.id}`}>{c.label}</a>
         <button class="copy" type="button" data-copy={c.colors.map(k => k.hex).join(", ")} aria-label={`Copy the colors of ${c.label}`}><span data-word>Copy</span></button>

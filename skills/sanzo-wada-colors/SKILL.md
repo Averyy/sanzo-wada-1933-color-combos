@@ -28,7 +28,7 @@ Every combination is a finished decision by a painter. Take one of them whole in
    Conditions can be combined, and `--help` lists them all. Put other moods into these words first: premium can be dark or calm, fresh is light and cool, autumn is warm and earthy.
 3. **Choose for this job.** Read all the results and picture each one filling the screen. Take the one that fits what the product says, not simply the first. Run a mood again to see others. If the user wants a say, offer two or three that are really different, each with its colors and one sentence.
 
-Without Node, open `https://wada1933.com/near/RRGGBB.md` with the six digits of the brand color for RRGGBB. It lists every combination that goes with it, and each opens with the brand color in place. Or search `references/combinations.csv` directly. One row is one combination: `id`, `modern_number`, `month`, `colors` (ids from `references/colors.csv`), `hexes`, `shares` in percent for the monthly cards, and `contrast`, the best contrast between two of its colors. The colors stand in the printed order: left to right for two and three, then top, left, right, bottom for four, and the large field first for the cards.
+Without Node, open `https://www.wada1933.com/near/RRGGBB.md` with the six digits of the brand color for RRGGBB. It lists every combination that goes with it, and each opens with the brand color in place. Or search `references/combinations.csv` directly. One row is one combination: `id`, `modern_number`, `month`, `colors` (ids from `references/colors.csv`), `hexes`, `shares` in percent for the monthly cards, and `contrast`, the best contrast between two of its colors. The colors stand in the printed order: left to right for two and three, then top, left, right, bottom for four, and the large field first for the cards.
 
 ## Use it
 
@@ -39,12 +39,12 @@ Without Node, open `https://wada1933.com/near/RRGGBB.md` with the six digits of 
 - **Let the colors meet.** They were made as flat pieces of paper laid edge to edge. A gradient between two of them makes colors nobody chose.
 - **Make in-between tones from the set.** For a border, a hover state or a softer surface, mix two of its colors: `color-mix(in oklab, var(--diamine-green) 12%, #F8F3E8)`.
 - **A brand color stays exactly as it is.** It takes the place of the closest paint, and its partners come from the book. The script does this for you. If it says "only the same family" or "not close", tell the user that the book has nothing really near their color.
-- **Say what you used,** in one line with its link: "Four-color 2 from Sanzo Wada's *Haishoku Sōkan*, https://wada1933.com/combinations/four-color-2".
+- **Say what you used,** in one line with its link: "Four-color 2 from Sanzo Wada's *Haishoku Sōkan*, https://www.wada1933.com/combinations/four-color-2".
 
 ## Good to know
 
 - `modern_number` is the number in the modern *A Dictionary of Color Combinations*. When somebody says "combination 148", run `--show 148`. 88 combinations here are not in that book, among them the monthly cards.
 - Three English names stand for two colors each: Eugenia Red, Grayish Lavender and Pale King's Blue. Use the ids.
 - The values are the paper as it looks today, about ninety years old. Don't call them the original colors of 1933-35. Expect an error of about 3 ΔE, and more in the strongest reds and greens.
-- Every combination has a page with its original paper: https://wada1933.com/combinations/four-color-2, and the same address with `.md` at the end for plain text.
+- Every combination has a page with its original paper: https://www.wada1933.com/combinations/four-color-2, and the same address with `.md` at the end for plain text.
 - For questions about the book, its editions or how it was measured, read `references/the-book.md`.

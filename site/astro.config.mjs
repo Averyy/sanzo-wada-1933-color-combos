@@ -5,7 +5,7 @@ import { defineConfig, passthroughImageService } from "astro/config";
 const { combinations } = JSON.parse(readFileSync(new URL("../dataset/wada.json", import.meta.url), "utf8"));
 
 export default defineConfig({
-  site: process.env.SITE_URL ?? "https://wada1933.com",
+  site: process.env.SITE_URL ?? "https://www.wada1933.com",
   output: "static",
   adapter: vercel(),
   trailingSlash: "never",

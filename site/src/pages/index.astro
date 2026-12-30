@@ -46,7 +46,7 @@ const tins = [
     turns: [["three-color-19", 1, 0, 2], ["three-color-27", 0, 1, 2], ["three-color-70", 1, 0, 2], ["three-color-34", 1, 0, 2], ["three-color-6", 1, 0, 2], ["three-color-95", 1, 2, 0], ["three-color-31", 1, 0, 2], ["three-color-57", 1, 2, 0]],
   },
 ].map(({ tea, left, turns }) => ({ tea, left, turns: (turns as [string, ...number[]][]).map(turn) }));
-const request = "Read https://wada1933.com/llms.txt and pick the colors for my design from it.";
+const request = "Read https://www.wada1933.com/llms.txt and pick the colors for my design from it.";
 ---
 
 <Page
@@ -61,10 +61,10 @@ const request = "Read https://wada1933.com/llms.txt and pick the colors for my d
       <p class="lead">{typeset("Measured from the original 1933-35 paper")}</p>
       <Opening />
       <div class="install">
-        <CopyCommand text="npx skills add wada1933.com" />
+        <CopyCommand text="npx skills add www.wada1933.com" />
         <div class="paste">
-          <p>Nothing to install: paste <a href="/llms.txt">wada1933.com/llms.txt</a> into any chat.</p>
-          <CopySquares text="wada1933.com/llms.txt" />
+          <p>Nothing to install: paste <a href="/llms.txt">www.wada1933.com/llms.txt</a> into any chat.</p>
+          <CopySquares text="www.wada1933.com/llms.txt" />
         </div>
       </div>
     </section>
@@ -462,7 +462,7 @@ const request = "Read https://wada1933.com/llms.txt and pick the colors for my d
       z-index: 1;
       width: max-content;
       min-width: calc(1220 * var(--p));
-      max-width: calc(1350 * var(--p));
+      max-width: max(366px, 1350 * var(--p));
       margin-top: calc(139 * var(--p));
     }
 

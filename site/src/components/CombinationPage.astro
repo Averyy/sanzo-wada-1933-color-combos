@@ -35,8 +35,8 @@ const legible = (hex: string) => (onWhite(hex) > onBlack(hex) ? WHITE : BLACK);
       <h1 class:list={{ long: !tall && !pair }}>{tall ? c.label : <Names names={names} and />}</h1>
       <p class="source">{source.map((line, i) => <>{i > 0 && " "}<span>{typeset(line)}</span></>)}</p>
       <div class="actions">
-        <button class="copy" type="button" data-copy={c.colors.map(k => k.hex).join(", ")} aria-label="Copy all hex values"><span data-word>Copy hex</span></button>
-        <button class="copy" type="button" data-copy={css(c)} aria-label="Copy the CSS"><span data-word>Copy CSS</span></button>
+        <button class="copy" type="button" data-copy={c.colors.map(k => k.hex).join(", ")} aria-label="Copy hex values"><span data-word>Copy hex</span></button>
+        <button class="copy" type="button" data-copy={css(c)} aria-label="Copy CSS"><span data-word>Copy CSS</span></button>
       </div>
       <div class="strip" aria-hidden="true">
         {c.colors.map(k => <a href={`/colors/${k.id}`} tabindex="-1" style={`flex-grow: ${k.share ?? 1}; color: ${legible(k.hex)}; background: ${k.hex}`}>{k.share && `${k.share}%`}</a>)}

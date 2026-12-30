@@ -2,13 +2,13 @@
 heading: Give your agent an eye for color
 lead: Start with a brand color, a month or a mood. Your agent finds a combination in Sanzo Wada’s book and checks the contrast for text.
 title: "Sanzo Wada's color combinations for AI agents: skill, llms.txt and data"
-description: "Give your AI agent 436 color combinations from Sanzo Wada's Haishoku Sōkan. One line installs the skill in Claude Code, Codex, Cursor and others. Or paste wada1933.com/llms.txt into any chat."
+description: "Give your AI agent 436 color combinations from Sanzo Wada's Haishoku Sōkan. One line installs the skill in Claude Code, Codex, Cursor and others. Or paste www.wada1933.com/llms.txt into any chat."
 ---
 
 ## In a coding agent
 
 ```sh
-npx skills add wada1933.com
+npx skills add www.wada1933.com
 ```
 
 Install the skill in Claude Code, Codex, Cursor and other coding agents. It includes the colors and works offline.
@@ -23,14 +23,14 @@ Nothing to install. Paste this into the chat.
 
 ```text
 Pick colors for my design from
-https://wada1933.com/llms.txt
+https://www.wada1933.com/llms.txt
 ```
 
 For a brand color, paste this instead. Replace 0E7C66 with your six hex digits.
 
 ```text
 Pick colors for my design from
-https://wada1933.com/near/0E7C66.md
+https://www.wada1933.com/near/0E7C66.md
 ```
 
 ## Then ask

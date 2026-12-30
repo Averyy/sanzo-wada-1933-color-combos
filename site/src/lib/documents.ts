@@ -178,7 +178,7 @@ export const guide = () =>
     ruleList(RULES),
     "### If you can run commands",
     "This installs a skill that does all of this offline:",
-    "```sh\nnpx skills add wada1933.com\n```",
+    "```sh\nnpx skills add www.wada1933.com\n```",
     "### Formats",
     "Every page exists as Markdown and every color and combination also as JSON. Put `.md` or `.json` after its address.",
     ...kinds.flatMap(({ kind, title }) => [`## Combinations ${title.toLowerCase()}`, listLinks(kind)]),

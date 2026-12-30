@@ -1,12 +1,12 @@
 <p align="center">
-  <a href="https://wada1933.com"><img src="site/src/art/share.jpg" width="1200" alt="A robot hand holding a paper strip of mint, blue and yellow from Sanzo Wada's color combinations"></a>
+  <a href="https://www.wada1933.com"><img src="site/src/art/share.jpg" width="1200" alt="A robot hand holding a paper strip of mint, blue and yellow from Sanzo Wada's color combinations"></a>
 </p>
 
 # Sanzo Wada's 436 color combinations
 
 **Every color combination from *Haishoku Sōkan* (配色總鑑, 1933-35), the book behind *A Dictionary of Color Combinations*, as open data and as a skill for AI agents.** The colors were measured from photographs of four original copies in Japan's National Diet Library, not copied from a modern reprint.
 
-**[wada1933.com](https://wada1933.com)** | [Browse the combinations](https://wada1933.com/combinations) | [All colors](https://wada1933.com/colors) | [For AI agents](https://wada1933.com/agents) | [About the book](https://wada1933.com/about)
+**[www.wada1933.com](https://www.wada1933.com)** | [Browse the combinations](https://www.wada1933.com/combinations) | [All colors](https://www.wada1933.com/colors) | [For AI agents](https://www.wada1933.com/agents) | [About the book](https://www.wada1933.com/about)
 
 - **436 color combinations:** 121 of two colors, 120 of three, 121 of four, 72 monthly schemes of three to seven colors and 2 composition plates
 - **171 named colors** with hex, Lab and OKLCH values and their names in English and Japanese
@@ -27,7 +27,7 @@ Then ask for a design, or for example:
 - Pick three calm combinations for a tea shop.
 - Give me number 148 from A Dictionary of Color Combinations as CSS.
 
-The skill finds a combination for a brand color, a mood, a month or a color family, and checks which of its colors are readable as text. It works offline and needs only Node. In any other chat, paste [wada1933.com/llms.txt](https://wada1933.com/llms.txt).
+The skill finds a combination for a brand color, a mood, a month or a color family, and checks which of its colors are readable as text. It works offline and needs only Node. In any other chat, paste [www.wada1933.com/llms.txt](https://www.wada1933.com/llms.txt).
 
 ## Use the color data
 
@@ -86,7 +86,7 @@ Good to know:
 
 ## On the website
 
-Every page of [wada1933.com](https://wada1933.com) is also Markdown, every color and combination is also JSON, and `/llms.txt` is where an agent starts. `/near/0E7C66.md` answers what goes with a brand color, for any six digits. The skill can be installed from there as well, with `npx skills add wada1933.com`.
+Every page of [www.wada1933.com](https://www.wada1933.com) is also Markdown, every color and combination is also JSON, and `/llms.txt` is where an agent starts. `/near/0E7C66.md` answers what goes with a brand color, for any six digits. The skill can be installed from there as well, with `npx skills add www.wada1933.com`.
 
 ## How far to trust a color
 
@@ -109,7 +109,7 @@ The first command writes `viewer/`. The second serves it at `http://localhost:84
 
 ## The website
 
-`site/` is wada1933.com, made with Astro. It takes everything from `dataset/` and `skills/`, so a corrected color appears on every page after the next build.
+`site/` is www.wada1933.com, made with Astro. It takes everything from `dataset/` and `skills/`, so a corrected color appears on every page after the next build.
 
 ```sh
 uv run wada paper        # photographs of the original pages, into site/public/paper/
